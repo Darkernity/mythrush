@@ -1,0 +1,27 @@
+{
+  "fixture": "Envelope only. Synthetic domain, rules, match, pre and salts.",
+  "context": {
+    "chain": "b3e29c7a0259dfdd7bacd59261028c5c47b212309931db2d5bdb33956a073a71",
+    "rules": "ca42b3c4c6afa58da1c4aebc30f22688c86af4c248ef1d09c8d1c5a0eaedede2",
+    "match": "6b5f7344c12381c7f60ef9afa02e0860fd59a1ceaf7ad3f6ffb2a6b49f1a8e69",
+    "pre": "26fe3eee8c3c5b73960ace29aa4c69b8ed5fc01e14c3938a36bde6b1a43a76a9",
+    "seq": 1,
+    "phase": 3,
+    "round": 1,
+    "beat": 1
+  },
+  "packets": [
+    "00000100ff000000",
+    "00010000ff000000"
+  ],
+  "salts": [
+    "cbc8cba8522da4a5dbf73eeaa0235bca2ed0e08448a424a8cba6f41ba3e5056e",
+    "694bcf86fbfc08b8cf61dfa9fe24fddbaeb8b09025fc6b14ed7b58d796bb6d87"
+  ],
+  "commits": [
+    "33146636c85096a7d984a131a9ea942da4e0ecbde4db7826e4413e8e009da1c4",
+    "dd9762e9186aecfb7787cdb697c1383797937316e134db361e0a798296417d48"
+  ],
+  "lock": "df6a79a9f12a7ab230919f555b3db565b9df00b0f073cc77f77aa8af5a613866",
+  "verdict": "PASS"
+}

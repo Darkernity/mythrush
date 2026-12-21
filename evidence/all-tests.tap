@@ -1,0 +1,718 @@
+DISTRIBUTION {"Netdecker / Netdecker":{"games":80,"home":35,"boss":45,"early":0},"Counter / Netdecker":{"games":80,"home":61,"boss":19,"early":0},"Hoarder / Netdecker":{"games":80,"home":54,"boss":26,"early":0},"Netdecker / Counter":{"games":80,"home":13,"boss":67,"early":0},"Counter / Counter":{"games":80,"home":37,"boss":43,"early":0},"Hoarder / Counter":{"games":80,"home":32,"boss":48,"early":0},"Netdecker / Hoarder":{"games":80,"home":5,"boss":75,"early":0},"Counter / Hoarder":{"games":80,"home":33,"boss":47,"early":1},"Hoarder / Hoarder":{"games":80,"home":35,"boss":45,"early":0}}
+08/13 one, two, three stars { '8': [ 30, 36, 39 ], '13': [ 32, 39, 39 ] }
+extreme envelope { events: 81, raw: 145, runs: 2816, wounds: 70 }
+TAP version 13
+# Subtest: 18 entries and PNG bytes agree with source and canonical JSON
+ok 1 - 18 entries and PNG bytes agree with source and canonical JSON
+  ---
+  duration_ms: 22.586906
+  ...
+# Subtest: frozen market is intact and derives arena
+ok 2 - frozen market is intact and derives arena
+  ---
+  duration_ms: 1.010016
+  ...
+# Subtest: same seed matches every order, tick, price, gift, tax, receipt and winner
+ok 3 - same seed matches every order, tick, price, gift, tax, receipt and winner
+  ---
+  duration_ms: 106.288231
+  ...
+# Subtest: 2,310 tickets enumerate the published odds and 5 high choices
+ok 4 - 2,310 tickets enumerate the published odds and 5 high choices
+  ---
+  duration_ms: 7.77643
+  ...
+# Subtest: streak of three lows forces real manual pity then resets
+ok 5 - streak of three lows forces real manual pity then resets
+  ---
+  duration_ms: 1.154349
+  ...
+# Subtest: supply, paid refund, selected slot, heat, upgrade and Bonded once
+ok 6 - supply, paid refund, selected slot, heat, upgrade and Bonded once
+  ---
+  duration_ms: 0.733611
+  ...
+# Subtest: tax paid at lock, permutation invariant, hot 10 vs cold 0
+ok 7 - tax paid at lock, permutation invariant, hot 10 vs cold 0
+  ---
+  duration_ms: 1.646443
+  ...
+# Subtest: market seconds 8,10,20,30 and catch-up through 35 agree
+ok 8 - market seconds 8,10,20,30 and catch-up through 35 agree
+  ---
+  duration_ms: 21.630883
+  ...
+# Subtest: Guard preempts fast attack, cleans bleed, absorbs 18, cannot echo a beat
+ok 9 - Guard preempts fast attack, cleans bleed, absorbs 18, cannot echo a beat
+  ---
+  duration_ms: 4.905405
+  ...
+# Subtest: Fire > Shade > Sky > Tide > Fire, edges affect both strike and energy
+ok 10 - Fire > Shade > Sky > Tide > Fire, edges affect both strike and energy
+  ---
+  duration_ms: 0.697132
+  ...
+# Subtest: Brand is charged, matching rear gains 12 and 2 energy, mismatch only 4
+ok 11 - Brand is charged, matching rear gains 12 and 2 energy, mismatch only 4
+  ---
+  duration_ms: 0.56417
+  ...
+# Subtest: quick vs hold flips initiative, deterministic cost and next-beat reward
+ok 12 - quick vs hold flips initiative, deterministic cost and next-beat reward
+  ---
+  duration_ms: 6.418927
+  ...
+# Subtest: last skill replaces weather, bank preserves it, cleanse can clear it
+ok 13 - last skill replaces weather, bank preserves it, cleanse can clear it
+  ---
+  duration_ms: 1.584155
+  ...
+# Subtest: poison bypasses shield, burn does not, cleanse order, caps and armor
+ok 14 - poison bypasses shield, burn does not, cleanse order, caps and armor
+  ---
+  duration_ms: 0.843409
+  ...
+# Subtest: freeze limits the very next slot and suppresses ultimate
+ok 15 - freeze limits the very next slot and suppresses ultimate
+  ---
+  duration_ms: 0.441547
+  ...
+# Subtest: only permitted handles can resolve, multi-target handles confirm the full set
+ok 16 - only permitted handles can resolve, multi-target handles confirm the full set
+  ---
+  duration_ms: 1.052747
+  ...
+# Subtest: separate bot brains read pre-state only and actually buy different stocks
+ok 17 - separate bot brains read pre-state only and actually buy different stocks
+  ---
+  duration_ms: 16.764651
+  ...
+# Subtest: Boss seal, income, demo offers, recovery, inversion and cooldown
+ok 18 - Boss seal, income, demo offers, recovery, inversion and cooldown
+  ---
+  duration_ms: 9.574703
+  ...
+# Subtest: late charged Lion overflow reaches Gate in full. Gate death stops play
+ok 19 - late charged Lion overflow reaches Gate in full. Gate death stops play
+  ---
+  duration_ms: 0.734303
+  ...
+# Subtest: round receipt ties final value, energy, prices and ghost orders to the actual game
+ok 20 - round receipt ties final value, energy, prices and ghost orders to the actual game
+  ---
+  duration_ms: 8.517477
+  ...
+# Subtest: 00 Bloodmoon Alpha · Skill is a real cast with canonical payload
+ok 21 - 00 Bloodmoon Alpha · Skill is a real cast with canonical payload
+  ---
+  duration_ms: 0.795138
+  ...
+# Subtest: 00 Bloodmoon Alpha · Ultimate is a real cast with canonical payload
+ok 22 - 00 Bloodmoon Alpha · Ultimate is a real cast with canonical payload
+  ---
+  duration_ms: 0.352027
+  ...
+# Subtest: 01 Eclipse Fox King · Skill is a real cast with canonical payload
+ok 23 - 01 Eclipse Fox King · Skill is a real cast with canonical payload
+  ---
+  duration_ms: 7.015858
+  ...
+# Subtest: 01 Eclipse Fox King · Ultimate is a real cast with canonical payload
+ok 24 - 01 Eclipse Fox King · Ultimate is a real cast with canonical payload
+  ---
+  duration_ms: 0.489248
+  ...
+# Subtest: 02 Frostfang · Skill is a real cast with canonical payload
+ok 25 - 02 Frostfang · Skill is a real cast with canonical payload
+  ---
+  duration_ms: 0.331879
+  ...
+# Subtest: 02 Frostfang · Ultimate is a real cast with canonical payload
+ok 26 - 02 Frostfang · Ultimate is a real cast with canonical payload
+  ---
+  duration_ms: 0.325457
+  ...
+# Subtest: 03 Heavenly Qinglong · Skill is a real cast with canonical payload
+ok 27 - 03 Heavenly Qinglong · Skill is a real cast with canonical payload
+  ---
+  duration_ms: 0.37946
+  ...
+# Subtest: 03 Heavenly Qinglong · Ultimate is a real cast with canonical payload
+ok 28 - 03 Heavenly Qinglong · Ultimate is a real cast with canonical payload
+  ---
+  duration_ms: 0.344122
+  ...
+# Subtest: 04 Hellgate Cerberus · Skill is a real cast with canonical payload
+ok 29 - 04 Hellgate Cerberus · Skill is a real cast with canonical payload
+  ---
+  duration_ms: 1.039551
+  ...
+# Subtest: 04 Hellgate Cerberus · Ultimate is a real cast with canonical payload
+ok 30 - 04 Hellgate Cerberus · Ultimate is a real cast with canonical payload
+  ---
+  duration_ms: 0.385942
+  ...
+# Subtest: 05 Sunfall Lion · Skill is a real cast with canonical payload
+ok 31 - 05 Sunfall Lion · Skill is a real cast with canonical payload
+  ---
+  duration_ms: 0.347189
+  ...
+# Subtest: 05 Sunfall Lion · Ultimate is a real cast with canonical payload
+ok 32 - 05 Sunfall Lion · Ultimate is a real cast with canonical payload
+  ---
+  duration_ms: 0.407754
+  ...
+# Subtest: 06 Kunpeng · Skill is a real cast with canonical payload
+ok 33 - 06 Kunpeng · Skill is a real cast with canonical payload
+  ---
+  duration_ms: 0.413425
+  ...
+# Subtest: 06 Kunpeng · Ultimate is a real cast with canonical payload
+ok 34 - 06 Kunpeng · Ultimate is a real cast with canonical payload
+  ---
+  duration_ms: 0.354231
+  ...
+# Subtest: 07 Jörmungandr · Skill is a real cast with canonical payload
+ok 35 - 07 Jörmungandr · Skill is a real cast with canonical payload
+  ---
+  duration_ms: 0.330276
+  ...
+# Subtest: 07 Jörmungandr · Ultimate is a real cast with canonical payload
+ok 36 - 07 Jörmungandr · Ultimate is a real cast with canonical payload
+  ---
+  duration_ms: 0.353821
+  ...
+# Subtest: 08 Nidhogg · Skill is a real cast with canonical payload
+ok 37 - 08 Nidhogg · Skill is a real cast with canonical payload
+  ---
+  duration_ms: 0.312303
+  ...
+# Subtest: 08 Nidhogg · Ultimate is a real cast with canonical payload
+ok 38 - 08 Nidhogg · Ultimate is a real cast with canonical payload
+  ---
+  duration_ms: 0.328432
+  ...
+# Subtest: 09 Qilin · Skill is a real cast with canonical payload
+ok 39 - 09 Qilin · Skill is a real cast with canonical payload
+  ---
+  duration_ms: 0.395601
+  ...
+# Subtest: 09 Qilin · Ultimate is a real cast with canonical payload
+ok 40 - 09 Qilin · Ultimate is a real cast with canonical payload
+  ---
+  duration_ms: 0.330598
+  ...
+# Subtest: 10 Xuanwu · Skill is a real cast with canonical payload
+ok 41 - 10 Xuanwu · Skill is a real cast with canonical payload
+  ---
+  duration_ms: 6.158442
+  ...
+# Subtest: 10 Xuanwu · Ultimate is a real cast with canonical payload
+ok 42 - 10 Xuanwu · Ultimate is a real cast with canonical payload
+  ---
+  duration_ms: 0.431038
+  ...
+# Subtest: 11 Kraken · Skill is a real cast with canonical payload
+ok 43 - 11 Kraken · Skill is a real cast with canonical payload
+  ---
+  duration_ms: 0.302404
+  ...
+# Subtest: 11 Kraken · Ultimate is a real cast with canonical payload
+ok 44 - 11 Kraken · Ultimate is a real cast with canonical payload
+  ---
+  duration_ms: 0.338852
+  ...
+# Subtest: 12 Zhuque · Skill is a real cast with canonical payload
+ok 45 - 12 Zhuque · Skill is a real cast with canonical payload
+  ---
+  duration_ms: 0.299148
+  ...
+# Subtest: 12 Zhuque · Ultimate is a real cast with canonical payload
+ok 46 - 12 Zhuque · Ultimate is a real cast with canonical payload
+  ---
+  duration_ms: 0.292394
+  ...
+# Subtest: 13 Scorpius · Skill is a real cast with canonical payload
+ok 47 - 13 Scorpius · Skill is a real cast with canonical payload
+  ---
+  duration_ms: 0.381064
+  ...
+# Subtest: 13 Scorpius · Ultimate is a real cast with canonical payload
+ok 48 - 13 Scorpius · Ultimate is a real cast with canonical payload
+  ---
+  duration_ms: 6.159965
+  ...
+# Subtest: 14 Eikthyrnir · Skill is a real cast with canonical payload
+ok 49 - 14 Eikthyrnir · Skill is a real cast with canonical payload
+  ---
+  duration_ms: 3.465905
+  ...
+# Subtest: 14 Eikthyrnir · Ultimate is a real cast with canonical payload
+ok 50 - 14 Eikthyrnir · Ultimate is a real cast with canonical payload
+  ---
+  duration_ms: 0.645264
+  ...
+# Subtest: 15 Taotie · Skill is a real cast with canonical payload
+ok 51 - 15 Taotie · Skill is a real cast with canonical payload
+  ---
+  duration_ms: 0.330757
+  ...
+# Subtest: 15 Taotie · Ultimate is a real cast with canonical payload
+ok 52 - 15 Taotie · Ultimate is a real cast with canonical payload
+  ---
+  duration_ms: 0.344964
+  ...
+# Subtest: 16 Pegasus · Skill is a real cast with canonical payload
+ok 53 - 16 Pegasus · Skill is a real cast with canonical payload
+  ---
+  duration_ms: 0.373579
+  ...
+# Subtest: 16 Pegasus · Ultimate is a real cast with canonical payload
+ok 54 - 16 Pegasus · Ultimate is a real cast with canonical payload
+  ---
+  duration_ms: 4.390899
+  ...
+# Subtest: 17 Gullinbursti · Skill is a real cast with canonical payload
+ok 55 - 17 Gullinbursti · Skill is a real cast with canonical payload
+  ---
+  duration_ms: 0.4169
+  ...
+# Subtest: 17 Gullinbursti · Ultimate is a real cast with canonical payload
+ok 56 - 17 Gullinbursti · Ultimate is a real cast with canonical payload
+  ---
+  duration_ms: 0.382075
+  ...
+# Subtest: 18 Griffin · Skill is a real cast with canonical payload
+ok 57 - 18 Griffin · Skill is a real cast with canonical payload
+  ---
+  duration_ms: 0.311552
+  ...
+# Subtest: 18 Griffin · Ultimate is a real cast with canonical payload
+ok 58 - 18 Griffin · Ultimate is a real cast with canonical payload
+  ---
+  duration_ms: 0.295
+  ...
+# Subtest: 19 Yinglong · Skill is a real cast with canonical payload
+ok 59 - 19 Yinglong · Skill is a real cast with canonical payload
+  ---
+  duration_ms: 0.399919
+  ...
+# Subtest: 19 Yinglong · Ultimate is a real cast with canonical payload
+ok 60 - 19 Yinglong · Ultimate is a real cast with canonical payload
+  ---
+  duration_ms: 0.328212
+  ...
+# Subtest: 20 Hraesvelgr · Skill is a real cast with canonical payload
+ok 61 - 20 Hraesvelgr · Skill is a real cast with canonical payload
+  ---
+  duration_ms: 0.291753
+  ...
+# Subtest: 20 Hraesvelgr · Ultimate is a real cast with canonical payload
+ok 62 - 20 Hraesvelgr · Ultimate is a real cast with canonical payload
+  ---
+  duration_ms: 0.317913
+  ...
+# Subtest: 21 Baize · Skill is a real cast with canonical payload
+ok 63 - 21 Baize · Skill is a real cast with canonical payload
+  ---
+  duration_ms: 0.444203
+  ...
+# Subtest: 21 Baize · Ultimate is a real cast with canonical payload
+ok 64 - 21 Baize · Ultimate is a real cast with canonical payload
+  ---
+  duration_ms: 0.298596
+  ...
+# Subtest: shield cap, poison cap, Fox immunity & once-only ally cure
+ok 65 - shield cap, poison cap, Fox immunity & once-only ally cure
+  ---
+  duration_ms: 13.416941
+  ...
+# Subtest: gatekeeper, dark passive, shield reflection and combination bonus
+ok 66 - gatekeeper, dark passive, shield reflection and combination bonus
+  ---
+  duration_ms: 0.810197
+  ...
+# Subtest: fusion: matching Wolf, Qilin, Golden Spring, North & South and Ember can change results
+ok 67 - fusion: matching Wolf, Qilin, Golden Spring, North & South and Ember can change results
+  ---
+  duration_ms: 0.992272
+  ...
+# Subtest: full Four Symbols purge and charged Flood
+ok 68 - full Four Symbols purge and charged Flood
+  ---
+  duration_ms: 0.482364
+  ...
+# Subtest: hold is reachable for all BOT types and changes charged strikes
+ok 69 - hold is reachable for all BOT types and changes charged strikes
+  ---
+  duration_ms: 23.232261
+  ...
+# Subtest: static-art source guard rejects ancestor motion, canvas card draws and CSS keyframes
+ok 70 - static-art source guard rejects ancestor motion, canvas card draws and CSS keyframes
+  ---
+  duration_ms: 9.75816
+  ...
+# Subtest: 720 BOT vs BOT matches terminate, reconcile and cover every ordered pairing
+ok 71 - 720 BOT vs BOT matches terminate, reconcile and cover every ordered pairing
+  ---
+  duration_ms: 3790.901216
+  ...
+# Subtest: an AoE confirmation cannot select a faster affinity opponent
+ok 72 - an AoE confirmation cannot select a faster affinity opponent
+  ---
+  duration_ms: 1.176803
+  ...
+# Subtest: Undertow permits current intervention but binds next-round swaps only
+ok 73 - Undertow permits current intervention but binds next-round swaps only
+  ---
+  duration_ms: 0.652468
+  ...
+# Subtest: small healing excess gets the full Golden Spring bonus
+ok 74 - small healing excess gets the full Golden Spring bonus
+  ---
+  duration_ms: 0.319556
+  ...
+# Subtest: three burns reduce healing by 30% before shield ticks. Gate duty cannot stop poison
+ok 75 - three burns reduce healing by 30% before shield ticks. Gate duty cannot stop poison
+  ---
+  duration_ms: 0.513664
+  ...
+# Subtest: Wind swap, permanent spent flag, strike release and cooldown at three stars
+ok 76 - Wind swap, permanent spent flag, strike release and cooldown at three stars
+  ---
+  duration_ms: 0.395671
+  ...
+# Subtest: sole survivor tie breaks by energy then stable demo seed
+ok 77 - sole survivor tie breaks by energy then stable demo seed
+  ---
+  duration_ms: 0.206211
+  ...
+# Subtest: 22 distinct fields, all change the next beat, not the cast beat
+ok 78 - 22 distinct fields, all change the next beat, not the cast beat
+  ---
+  duration_ms: 17.85556
+  ...
+# Subtest: receipts recompute, price traces reconcile and a tampered event changes its hash
+ok 79 - receipts recompute, price traces reconcile and a tampered event changes its hash
+  ---
+  duration_ms: 4.157337
+  ...
+# Subtest: file save roundtrip keeps the tax book, low streak, collection and manual pity
+ok 80 - file save roundtrip keeps the tax book, low streak, collection and manual pity
+  ---
+  duration_ms: 6.585292
+  ...
+# Subtest: expiring sale never leaves a partly filled roster unable to lock, seed 16
+ok 81 - expiring sale never leaves a partly filled roster unable to lock, seed 16
+  ---
+  duration_ms: 2.471748
+  ...
+# Subtest: 3,000 markets lock after last-second fusions, Ember and repeated swaps during a sale
+ok 82 - 3,000 markets lock after last-second fusions, Ember and repeated swaps during a sale
+  ---
+  duration_ms: 3107.198356
+  ...
+# Subtest: 22 complete playable records with original media paths and elemental ring
+ok 83 - 22 complete playable records with original media paths and elemental ring
+  ---
+  duration_ms: 1.244441
+  ...
+# Subtest: new seals reachable by weighted tickets and by demo seeds. Five legal pity cores
+ok 84 - new seals reachable by weighted tickets and by demo seeds. Five legal pity cores
+  ---
+  duration_ms: 6.80026
+  ...
+# Subtest: 7,315 stable ranks. An old local save and a real 18-card BP2 ghost still load
+ok 85 - 7,315 stable ranks. An old local save and a real 18-card BP2 ghost still load
+  ---
+  duration_ms: 26.236358
+  ...
+# Subtest: shared draft price, heat, sale, bonded and every Echo Tax bracket reach all four
+ok 86 - shared draft price, heat, sale, bonded and every Echo Tax bracket reach all four
+  ---
+  duration_ms: 6.341881
+  ...
+# Subtest: BOT profiles contest the actual new offers, Counter deliberately answers each
+ok 87 - BOT profiles contest the actual new offers, Counter deliberately answers each
+  ---
+  duration_ms: 13.893254
+  ...
+# Subtest: Griffin Skill changes the next beat, then expires
+ok 88 - Griffin Skill changes the next beat, then expires
+  ---
+  duration_ms: 1.238209
+  ...
+# Subtest: Griffin Ultimate changes the next beat, then expires
+ok 89 - Griffin Ultimate changes the next beat, then expires
+  ---
+  duration_ms: 0.892783
+  ...
+# Subtest: Yinglong Skill changes the next beat, then expires
+ok 90 - Yinglong Skill changes the next beat, then expires
+  ---
+  duration_ms: 0.878657
+  ...
+# Subtest: Yinglong Ultimate changes the next beat, then expires
+ok 91 - Yinglong Ultimate changes the next beat, then expires
+  ---
+  duration_ms: 0.926217
+  ...
+# Subtest: Hraesvelgr Skill changes the next beat, then expires
+ok 92 - Hraesvelgr Skill changes the next beat, then expires
+  ---
+  duration_ms: 0.893334
+  ...
+# Subtest: Hraesvelgr Ultimate changes the next beat, then expires
+ok 93 - Hraesvelgr Ultimate changes the next beat, then expires
+  ---
+  duration_ms: 0.965852
+  ...
+# Subtest: Baize Skill changes the next beat, then expires
+ok 94 - Baize Skill changes the next beat, then expires
+  ---
+  duration_ms: 0.897924
+  ...
+# Subtest: Baize Ultimate changes the next beat, then expires
+ok 95 - Baize Ultimate changes the next beat, then expires
+  ---
+  duration_ms: 0.973286
+  ...
+# Subtest: Paid Escrow costs energy once, protects a taxed rear only, and ignores group damage
+ok 96 - Paid Escrow costs energy once, protects a taxed rear only, and ignores group damage
+  ---
+  duration_ms: 0.860291
+  ...
+# Subtest: dry first, flood later, three depths, wet-bank bonus, carry and consume on ultimate
+ok 97 - dry first, flood later, three depths, wet-bank bonus, carry and consume on ultimate
+  ---
+  duration_ms: 1.34397
+  ...
+# Subtest: north wind interrupts wind-up without refunding initiative. Quick casts and late shear can replace
+ok 98 - north wind interrupts wind-up without refunding initiative. Quick casts and late shear can replace
+  ---
+  duration_ms: 2.105194
+  ...
+# Subtest: Baize one paid read per match, no plan or numbers, control purge leaves poison and burn
+ok 99 - Baize one paid read per match, no plan or numbers, control purge leaves poison and burn
+  ---
+  duration_ms: 1.208803
+  ...
+# Subtest: all four fusions reached from normal buys, charged seals and matching rear actions
+ok 100 - all four fusions reached from normal buys, charged seals and matching rear actions
+  ---
+  duration_ms: 4.254672
+  ...
+# Subtest: simulation assertions for all ordered profiles, new vs old and 72 single substitutions per opponent
+ok 101 - simulation assertions for all ordered profiles, new vs old and 72 single substitutions per opponent
+  ---
+  duration_ms: 12983.56002
+  ...
+# Subtest: the same static shrine and unaltered relative artwork URL are used everywhere
+ok 102 - the same static shrine and unaltered relative artwork URL are used everywhere
+  ---
+  duration_ms: 0.915777
+  ...
+# Subtest: the demo quartet pays the exact bill and spends a real bonded ultimate on beat two
+ok 103 - the demo quartet pays the exact bill and spends a real bonded ultimate on beat two
+  ---
+  duration_ms: 4.208142
+  ...
+# Subtest: real paid lock enables escrow, an untaxed variant does not
+ok 104 - real paid lock enables escrow, an untaxed variant does not
+  ---
+  duration_ms: 6.760865
+  ...
+# Subtest: disadvantage is mapped for exactly one attack. Gale cuts even a charged Strike
+ok 105 - disadvantage is mapped for exactly one attack. Gale cuts even a charged Strike
+  ---
+  duration_ms: 1.376912
+  ...
+# Subtest: Qinglong 16 / 8 with partial healing, armor, shield, gate and no shared total
+ok 106 - Qinglong 16 / 8 with partial healing, armor, shield, gate and no shared total
+  ---
+  duration_ms: 6.070346
+  ...
+# Subtest: raw hits, gate loss, applied shield, absorbed shield, HP, ticks and blocked healing stay distinct
+ok 107 - raw hits, gate loss, applied shield, absorbed shield, HP, ticks and blocked healing stay distinct
+  ---
+  duration_ms: 0.350455
+  ...
+# Subtest: edited display rows retain identity, cost, CD, stats and source assets on all 22
+ok 108 - edited display rows retain identity, cost, CD, stats and source assets on all 22
+  ---
+  duration_ms: 2.034238
+  ...
+# Subtest: local draw commits once. Three consecutive low seals lead to five legal choices and zero inventory can reopen
+ok 109 - local draw commits once. Three consecutive low seals lead to five legal choices and zero inventory can reopen
+  ---
+  duration_ms: 15.562891
+  ...
+# Subtest: storage denied, quota failure and competing tabs retain the session without overwriting a newer inventory
+ok 110 - storage denied, quota failure and competing tabs retain the session without overwriting a newer inventory
+  ---
+  duration_ms: 5.420412
+  ...
+# Subtest: legacy profile read promotes an 18-card book without changing its storage key
+ok 111 - legacy profile read promotes an 18-card book without changing its storage key
+  ---
+  duration_ms: 1.06491
+  ...
+# Subtest: early lock equals every public tick through 35 including Hoarder and Counter
+ok 112 - early lock equals every public tick through 35 including Hoarder and Counter
+  ---
+  duration_ms: 25.090335
+  ...
+# Subtest: three personalities seal identical rival decisions for every legal human order, charge, depth and target
+ok 113 - three personalities seal identical rival decisions for every legal human order, charge, depth and target
+  ---
+  duration_ms: 446.217084
+  ...
+# Subtest: paid read spends once, intervention rejects lane binding and gifts cannot double-apply
+ok 114 - paid read spends once, intervention rejects lane binding and gifts cannot double-apply
+  ---
+  duration_ms: 2.845649
+  ...
+# Subtest: old and new BP2 read. Reject correctly checksummed malformed metadata as well as byte changes
+ok 115 - old and new BP2 read. Reject correctly checksummed malformed metadata as well as byte changes
+  ---
+  duration_ms: 4.945099
+  ...
+# Subtest: no external transport or fake randomness in pending adapters
+ok 116 - no external transport or fake randomness in pending adapters
+  ---
+  duration_ms: 0.448089
+  ...
+# Subtest: 66 FX anchors, durations, specific identities and readable local atlases
+ok 117 - 66 FX anchors, durations, specific identities and readable local atlases
+  ---
+  duration_ms: 9.693848
+  ...
+# Subtest: Boss baseline, fixed cohort and unseen range replay with original ordered profiles, margins and early endings
+ok 118 - Boss baseline, fixed cohort and unseen range replay with original ordered profiles, margins and early endings
+  ---
+  duration_ms: 6700.653435
+  ...
+# Subtest: current play stays DEMO and cannot inherit verification or a receipt from the archive
+ok 119 - current play stays DEMO and cannot inherit verification or a receipt from the archive
+  ---
+  duration_ms: 0.555073
+  ...
+# Subtest: PDA seeds, sizes and all three decoder field sets follow the supplied layout
+ok 120 - PDA seeds, sizes and all three decoder field sets follow the supplied layout
+  ---
+  duration_ms: 1.310797
+  ...
+# Subtest: verified devnet match, program, PDAs and Keeper agree with independent readback
+ok 121 - verified devnet match, program, PDAs and Keeper agree with independent readback
+  ---
+  duration_ms: 0.530055
+  ...
+# Subtest: VRF callback is separate from the L1 and ER steps and yields the recorded Worldborn ticket
+ok 122 - VRF callback is separate from the L1 and ER steps and yields the recorded Worldborn ticket
+  ---
+  duration_ms: 0.680901
+  ...
+# Subtest: every displayed signature and slot comes from the matching step or the independent callback
+ok 123 - every displayed signature and slot comes from the matching step or the independent callback
+  ---
+  duration_ms: 0.754891
+  ...
+# Subtest: only the three supplied Solana Explorer links are published, with the correct devnet targets
+ok 124 - only the three supplied Solana Explorer links are published, with the correct devnet targets
+  ---
+  duration_ms: 0.68529
+  ...
+# Subtest: registration, originals, native and synchronous SHA-256
+ok 125 - registration, originals, native and synchronous SHA-256
+  ---
+  duration_ms: 43.267627
+  ...
+# Subtest: 12 bytes, same seed, foreign source parity and guaranteed route
+ok 126 - 12 bytes, same seed, foreign source parity and guaranteed route
+  ---
+  duration_ms: 3.387575
+  ...
+# Subtest: carry identity, cap, exact sell and stock conservation
+ok 127 - carry identity, cap, exact sell and stock conservation
+  ---
+  duration_ms: 8.111067
+  ...
+# Subtest: fuse only pool, paid refunds and star cap, cannot spend stale quote
+ok 128 - fuse only pool, paid refunds and star cap, cannot spend stale quote
+  ---
+  duration_ms: 1.555441
+  ...
+# Subtest: scarcity, sale, O(1) reserve, scavenger and symmetric Echo Tax
+ok 129 - scarcity, sale, O(1) reserve, scavenger and symmetric Echo Tax
+  ---
+  duration_ms: 2.591697
+  ...
+# Subtest: one high-tier reposition in draft only, behind gets final look, no rescue payout
+ok 130 - one high-tier reposition in draft only, behind gets final look, no rescue payout
+  ---
+  duration_ms: 7.463678
+  ...
+# Subtest: one-shot read follows the print, mismatched pace costs energy
+ok 131 - one-shot read follows the print, mismatched pace costs energy
+  ---
+  duration_ms: 2.774833
+  ...
+# Subtest: all nine tempo pairs, held and quick, no edge for pass
+ok 132 - all nine tempo pairs, held and quick, no edge for pass
+  ---
+  duration_ms: 8.686918
+  ...
+# Subtest: a hidden packet, salt and arrival order cannot affect choices
+ok 133 - a hidden packet, salt and arrival order cannot affect choices
+  ---
+  duration_ms: 2.695463
+  ...
+# Subtest: session commitment vector, delayed reveals, retry and default once
+ok 134 - session commitment vector, delayed reveals, retry and default once
+  ---
+  duration_ms: 1.268445
+  ...
+# Subtest: scoped bridge rejects wrong seat, stale input and failed readback
+ok 135 - scoped bridge rejects wrong seat, stale input and failed readback
+  ---
+  duration_ms: 2.215231
+  ...
+# Subtest: first single hit, relay limits, soft cap and integer floor
+ok 136 - first single hit, relay limits, soft cap and integer floor
+  ---
+  duration_ms: 1.458165
+  ...
+# Subtest: 08 and 13 do not erase a two-star investment
+ok 137 - 08 and 13 do not erase a two-star investment
+  ---
+  duration_ms: 6.454895
+  ...
+# Subtest: worst combinations over every species, gift, pace and action remain bounded
+ok 138 - worst combinations over every species, gift, pace and action remain bounded
+  ---
+  duration_ms: 1418.05142
+  ...
+# Subtest: migrate without rewriting originals, new pity and corrupt record isolation
+ok 139 - migrate without rewriting originals, new pity and corrupt record isolation
+  ---
+  duration_ms: 3.819956
+  ...
+# Subtest: full match BP3, branch from snapshot, tamper rejection, settlement exactly once, legacy BP2 read only
+ok 140 - full match BP3, branch from snapshot, tamper rejection, settlement exactly once, legacy BP2 read only
+  ---
+  duration_ms: 46.529153
+  ...
+# Subtest: a former anchor keeps wounds and ultimate use while loaned as a material
+ok 141 - a former anchor keeps wounds and ultimate use while loaned as a material
+  ---
+  duration_ms: 0.738301
+  ...
+1..141
+# tests 141
+# suites 0
+# pass 141
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 29175.03382

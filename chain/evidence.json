@@ -1,0 +1,1514 @@
+{
+  "program": "Cjitf8v7LWiREmkSLoyg249PCQXS56MtwXKEep2NzejX",
+  "admin": "63yPyoC79kQNisR4dBPJNS8Gc9pANCXDzESeFVTPrH2u",
+  "matchId": 1,
+  "seed": 4512,
+  "game": "GL69bMVtoamGvLkoAhR64AGaAuuiUBHEWpBEy3ssXNod",
+  "book": "BtoBLycx8HvtaXYDUHhy1z5BE5d3oNF5YrnN1NqbhsqP",
+  "keeperPda": "8F7GjPUCaVgdYDKgxcCcFszzcR3t9UC1cDhGbvURTx6E",
+  "l1": "https://api.devnet.solana.com",
+  "er": "https://devnet-as.magicblock.app",
+  "status": "verified",
+  "steps": [
+    {
+      "network": "L1",
+      "name": "deploy",
+      "signature": "TSWWhJhoWroawmMfeq4f286TH5Ma9SJbQ1w9i67t6kiptxUSKD7aRJydQdrmjV6U61KkMr5EJgvjAhR5NSFEHXo",
+      "status": "finalized",
+      "submittedAt": 1797392640380,
+      "slot": 533571232,
+      "observedMs": 16
+    },
+    {
+      "network": "L1",
+      "name": "initialize_match",
+      "signature": "LB8SiGFdjA1cZ4HBvappkQu5TXpg3qJ6kdmtKisYLrspnScKjTRtZXBY9AFedxuRuEp1W6WARX5ZwohskDq7ZL8",
+      "status": "finalized",
+      "submittedAt": 1797392640456,
+      "slot": 533571275,
+      "observedMs": 1164
+    },
+    {
+      "network": "L1",
+      "name": "open_pack",
+      "signature": "2WTXVz2KZX2F94eDrffkujXQQA9dsK1FNUPLMb62RzueLZdtzdGWn3ycnaaFPd1FUfof9fJ2xR619NnrDks3Hiak",
+      "status": "finalized",
+      "submittedAt": 1797392641644,
+      "slot": 533571280,
+      "observedMs": 1170
+    },
+    {
+      "network": "L1",
+      "name": "delegate_match",
+      "signature": "5xTUf7nKLRrZu7fVCT8aaY432vKM5CsbijvPyUTdWKjqUfWU4CiPNutQJ2Qs4yrCncLeEmQ2ZSXG74wcPLJoagvT",
+      "status": "finalized",
+      "submittedAt": 1797392642835,
+      "slot": 533571284,
+      "observedMs": 1187
+    },
+    {
+      "network": "L1",
+      "name": "delegate_pack",
+      "signature": "5ctSrVNM9VjwiRMegwYWxDuyVmj161ufr5r36vbTxCR9rAPnE83JQZN5rJrXC3yDB6fN4HUzPRuBLmipSKpJmWp2",
+      "status": "finalized",
+      "submittedAt": 1797392644043,
+      "slot": 533571289,
+      "observedMs": 3637
+    },
+    {
+      "network": "ER",
+      "name": "request_pack",
+      "signature": "voGhSRntfiYRYewjH2zPaxuQsLeDvpRhiqLnsTnCrZT9tPdiMygbqhndRcNhE1J6XHh6SeTksG6JvJ1346gkscJ",
+      "status": "finalized",
+      "submittedAt": 1797392649373,
+      "slot": 1341622826,
+      "observedMs": 832
+    },
+    {
+      "network": "ER",
+      "name": "start_draft",
+      "signature": "371fBFVnfv3PMAZZQVA2evD5Foh6Mdk1n5RhL747z5QW948MBfuKcdduHt8hnjUxCmJyEiqZrVMJxgMiKA1vJQjJ",
+      "status": "finalized",
+      "submittedAt": 1797392650959,
+      "slot": 1341622949,
+      "observedMs": 477
+    },
+    {
+      "network": "ER",
+      "name": "buy_0_s0_id3",
+      "signature": "BKdx1cPwNMugUSUbXLvRz7zNR2AerDhMruMPmr4PZzcZpYoiFPmHGuio2Dcmm27AMp3UzHvPYj5DLG7oNpnvH5m",
+      "status": "finalized",
+      "submittedAt": 1797392651680,
+      "slot": 1341623021,
+      "observedMs": 476
+    },
+    {
+      "network": "ER",
+      "name": "buy_1_s1_id0",
+      "signature": "5B8ZiQVsgwxqZzLZpShWnefjVeUkUZFJCnnbHwf7aivK35nziSz7TYP7SWUmMKAs2YnYd2ZRKYDZNZBVpwNo7iFd",
+      "status": "finalized",
+      "submittedAt": 1797392652401,
+      "slot": 1341623093,
+      "observedMs": 477
+    },
+    {
+      "network": "ER",
+      "name": "buy_2_s0_id10",
+      "signature": "25So4Lqtoz8eLsFN7tFw4SWMDm82P8YhVa3TcTBGCM4hzq51Uu86YjXwr2jwBuePvZtVyWFNtqwrt2pjfVYd7Dfj",
+      "status": "finalized",
+      "submittedAt": 1797392653119,
+      "slot": 1341623165,
+      "observedMs": 477
+    },
+    {
+      "network": "ER",
+      "name": "buy_3_s1_id10",
+      "signature": "4jC31wdJz4koyw2Xsp9UghGEs6cYdn1cD18FTDxoSbHVx4PBZAx56McWvtjMHHWMCMd7oWmrpixrc5uKb5AS7Xti",
+      "status": "finalized",
+      "submittedAt": 1797392653842,
+      "slot": 1341623237,
+      "observedMs": 477
+    },
+    {
+      "network": "ER",
+      "name": "buy_4_s0_id12",
+      "signature": "72oHmYJrCnyXDoaS4BQD6mbWUXGrtLX67pPDxGWvFsExiePhWy4qdNjHtZFUpSbn9EyMJyXkHjmmU5t4rxascvW",
+      "status": "finalized",
+      "submittedAt": 1797392654561,
+      "slot": 1341623309,
+      "observedMs": 476
+    },
+    {
+      "network": "ER",
+      "name": "buy_5_s1_id7",
+      "signature": "536V3Swt7qrAsykvazswnvubmtgr3YFLcrFgWXUXe3rQTDrRWbSqri6vdosqj4dDKJV8VodLRjPh5UXgNSxshhz6",
+      "status": "finalized",
+      "submittedAt": 1797392655283,
+      "slot": 1341623381,
+      "observedMs": 476
+    },
+    {
+      "network": "ER",
+      "name": "buy_6_s0_id19",
+      "signature": "KsKUdyiXTKEK6oK1gRuxWy1AEF3B4BMxpsJcdDYCG1J16NCTFJ4VZ4DYAUpRJKgMWezrNSECxsRNVad3615pyde",
+      "status": "finalized",
+      "submittedAt": 1797392655999,
+      "slot": 1341623453,
+      "observedMs": 477
+    },
+    {
+      "network": "ER",
+      "name": "buy_7_s1_id5",
+      "signature": "67Pm2sVTCy5WneJAvztM8VeDHEoaYS3JoLvHamTFAPCb3a67iuMo4BCzNSY8mdAV1gbbwcreR1NcQhWQkTKHuxgF",
+      "status": "finalized",
+      "submittedAt": 1797392656721,
+      "slot": 1341623525,
+      "observedMs": 476
+    },
+    {
+      "network": "ER",
+      "name": "buy_8_s0_id3",
+      "signature": "4CYNbBPQWhaR96eQnH7wqLEkqVxieFbzSjBSSnHiURZuQqiRbzcbjCWmKCR7TtfUpLziZgPJ64p2nBL1VRmeUoj6",
+      "status": "finalized",
+      "submittedAt": 1797392657438,
+      "slot": 1341623597,
+      "observedMs": 476
+    },
+    {
+      "network": "ER",
+      "name": "ember_0",
+      "signature": "2UdgJpwt1Dx2bp4ekuCZeJKsEYCsjxP3xe6Yyo5EPBAVMLACui1TXbYgcgP71psJN4UcWs4jgmu1Arn4f5Dm87yb",
+      "status": "finalized",
+      "submittedAt": 1797392658159,
+      "slot": 1341623669,
+      "observedMs": 476
+    },
+    {
+      "network": "ER",
+      "name": "lock",
+      "signature": "2Gk5BvSgr5axyPuAJW7eSLA5KVTMWGGqqyuTCmGnrVcVsgnKj9P3VRw2ajSkez3DKGRWRDhZMZ5Eaxqudu4tcwby",
+      "status": "finalized",
+      "submittedAt": 1797392659117,
+      "slot": 1341623765,
+      "observedMs": 476
+    },
+    {
+      "network": "ER",
+      "name": "order_0_0",
+      "signature": "2ZgKs2cYiqUEdH8Xpe2fFNct4e6XXmoBPVT3jPsnc6TJaK2FoJdbTkTn5gCChxePfbmb1Nv1A6Y2EhRTAViWqdVi",
+      "status": "finalized",
+      "submittedAt": 1797392660074,
+      "slot": 1341623861,
+      "observedMs": 476
+    },
+    {
+      "network": "ER",
+      "name": "order_0_1",
+      "signature": "3uM7Rrx5PZDEmtiaURx4LPEKdfaw8p6Dhof5qPmXjy2zXQSqb9xHbwoducyWFQTKH6RYk8iE9L1JLjhnifHqZqKm",
+      "status": "finalized",
+      "submittedAt": 1797392660791,
+      "slot": 1341623932,
+      "observedMs": 476
+    },
+    {
+      "network": "ER",
+      "name": "resolve_0",
+      "signature": "5RZG676Ph7osg7QhNn4FqLNVg4rt4Uq2r9thtfuBehjMxmvSNPfN5EUowXxTUrrkjpyWcaeDC29pAjEUHmBFg5w9",
+      "status": "finalized",
+      "submittedAt": 1797392661512,
+      "slot": 1341624004,
+      "observedMs": 476
+    },
+    {
+      "network": "ER",
+      "name": "order_1_0",
+      "signature": "5LfE9AH8wJBzjcivgxvsfTtjd18udKbn9fbGkXkCihZbQNzaZoQVGb8aZH9ETHb22HYJx7rBkxLvErTBgxQz9UkM",
+      "status": "finalized",
+      "submittedAt": 1797392662704,
+      "slot": 1341624124,
+      "observedMs": 477
+    },
+    {
+      "network": "ER",
+      "name": "order_1_1",
+      "signature": "2MsL1dBzmTrAxR6xNpkpWwzvKTGQ23TwEtayynM5iyNgLEkw9yWrqJ3b9M4Btppb6fLJDAtLewWPBpufu1rUk3y2",
+      "status": "finalized",
+      "submittedAt": 1797392663424,
+      "slot": 1341624196,
+      "observedMs": 476
+    },
+    {
+      "network": "ER",
+      "name": "resolve_1",
+      "signature": "5Ki79sBj9HL3ZSasDHkrUNJZZo7iF9VuxCHvd2pRrVwNGudxabw3qn9Mu2PPFudH9NdbcSA4qL3JxSFhHxq5tJp2",
+      "status": "finalized",
+      "submittedAt": 1797392664141,
+      "slot": 1341624267,
+      "observedMs": 477
+    },
+    {
+      "network": "ER",
+      "name": "order_2_0",
+      "signature": "FGtePBLVLKuPp9uhaQ8Dbkye4oes7wBNsN5xcwBpoSVwQyKrNfD5WKJuh464SneuVu5FN5wTXko9SExpqE7HzGU",
+      "status": "finalized",
+      "submittedAt": 1797392665339,
+      "slot": 1341624387,
+      "observedMs": 477
+    },
+    {
+      "network": "ER",
+      "name": "order_2_1",
+      "signature": "4nv4sqgXLzvhETfWm3kEY3p84uVquMntZtMcRjfym733LqpgPbUY2vWvp3iTKUVyiBao466DL5xgKv2oY1WeJ2Ks",
+      "status": "finalized",
+      "submittedAt": 1797392666056,
+      "slot": 1341624459,
+      "observedMs": 477
+    },
+    {
+      "network": "ER",
+      "name": "resolve_2",
+      "signature": "5TqC3k8skkP3RcdrnZjPLwd8fKiZNrjFR53Nntso7zcrBpqC77zK8345Wwy83TNMbjP8NEEiw8im8X5etWyyKSBo",
+      "status": "finalized",
+      "submittedAt": 1797392666777,
+      "slot": 1341624531,
+      "observedMs": 477
+    },
+    {
+      "network": "ER",
+      "name": "order_3_0",
+      "signature": "b48v8ihG559skJUr2KWPMdjmehRKaQXuQ8UF1pUCGCdmX2DTwUCPwNxevXxJFBJdzRNvtv1DpzFA1UKrp7bHUxc",
+      "status": "finalized",
+      "submittedAt": 1797392667971,
+      "slot": 1341624650,
+      "observedMs": 477
+    },
+    {
+      "network": "ER",
+      "name": "order_3_1",
+      "signature": "5nc9NeCRLhncxa2dQ6qeTfvVWv2zhLCex1APmmLFsW22PE9muh98ybFQktYLZxv7p57vpEd3XNvXpbGmUG9Y83Lp",
+      "status": "finalized",
+      "submittedAt": 1797392668692,
+      "slot": 1341624722,
+      "observedMs": 476
+    },
+    {
+      "network": "ER",
+      "name": "resolve_3",
+      "signature": "3dS9KBcySY8bbrMVNWmAdGV2zZbXXkAdK9o7G5kWfPYsYVTokamGmaX5FiF75CMdEeU6W6xwa6UkWG9trZ3zCVmY",
+      "status": "finalized",
+      "submittedAt": 1797392669408,
+      "slot": 1341624794,
+      "observedMs": 476
+    },
+    {
+      "network": "ER",
+      "name": "order_4_0",
+      "signature": "312FB519YHmzG9pFJp8ZNozikewxuxYSbrzre9Ubxcx6gfZVAn7sXYHruZyNTZNpFwYGXHojuguAiRpqDra6crGK",
+      "status": "finalized",
+      "submittedAt": 1797392670605,
+      "slot": 1341624914,
+      "observedMs": 476
+    },
+    {
+      "network": "ER",
+      "name": "order_4_1",
+      "signature": "2U9t6p4WWkpQy2RcDX5V2iMmCentM165NsJSdJqH8WoKbcUQHDee1d3MFottAQZ7SkG9cEPiBQWMT5rQECwDSSJ3",
+      "status": "finalized",
+      "submittedAt": 1797392671323,
+      "slot": 1341624985,
+      "observedMs": 476
+    },
+    {
+      "network": "ER",
+      "name": "resolve_4",
+      "signature": "3NGMFYruUjeV19KPMV2U7RDVrN1y7h7rNQD95dWosWex1nPSCnz5ZAGjryAZwM2WwLzJr3JP44SUvsB8a3pzMeN9",
+      "status": "finalized",
+      "submittedAt": 1797392672043,
+      "slot": 1341625058,
+      "observedMs": 477
+    },
+    {
+      "network": "ER",
+      "name": "order_5_0",
+      "signature": "4BGZh4XPcbuNposSACB2PZ1wXGZJKPFWPjyWpgHv4eTwt2aFkakVZYmHJYMrWUDBVcqhWnG5biVaebHo8SWkdd4W",
+      "status": "finalized",
+      "submittedAt": 1797392673236,
+      "slot": 1341625177,
+      "observedMs": 477
+    },
+    {
+      "network": "ER",
+      "name": "order_5_1",
+      "signature": "2C25WzGVdPx3NZQQ9Yg8CjhvXPFre2os72KWAWpjWy67q26FxLMqTkDytWPNzNMyyRD4AzDAdpymdvB7KbWMveCf",
+      "status": "finalized",
+      "submittedAt": 1797392673958,
+      "slot": 1341625249,
+      "observedMs": 477
+    },
+    {
+      "network": "ER",
+      "name": "resolve_5",
+      "signature": "2QBwRJ2e3znXjUjgMxqTn6auJXRxkNaNvNuEtrGzcyBVyYNhTdYAFijAhXpzKyEo2wsTC6PSRKdVWfAqUmNhLjTg",
+      "status": "finalized",
+      "submittedAt": 1797392674675,
+      "slot": 1341625321,
+      "observedMs": 477
+    },
+    {
+      "network": "ER",
+      "name": "order_6_0",
+      "signature": "4fZ9YBhx7hXQK526Fv4ADJc12SbGzACjtSmKkbMBctDMxZcu4Fv3URCwAJn5n4LoJmke75sdSS8Cfy43gLE3RyqA",
+      "status": "finalized",
+      "submittedAt": 1797392675874,
+      "slot": 1341625441,
+      "observedMs": 477
+    },
+    {
+      "network": "ER",
+      "name": "order_6_1",
+      "signature": "5wCsF3sDzQnciZzvbukxQZJrKtqevmaoqbbvnpUjpqZMkvetAonihQx3Q4Y9ePdzWpFBVbuUugF5jz1cGDWhcVCA",
+      "status": "finalized",
+      "submittedAt": 1797392676591,
+      "slot": 1341625512,
+      "observedMs": 477
+    },
+    {
+      "network": "ER",
+      "name": "resolve_6",
+      "signature": "2eauk9e2DJhZSNj1hFLUgMPcSsXVnwxrgF814HWd1bfx3qenVamxdkbMBktS4dKMmMRFKcGHQsMSsYBZG9qzqUxy",
+      "status": "finalized",
+      "submittedAt": 1797392677312,
+      "slot": 1341625584,
+      "observedMs": 478
+    },
+    {
+      "network": "ER",
+      "name": "order_7_0",
+      "signature": "TZgptCrKLdUVgrxXfQiYTQMZ4kTw23L3vgUV8y4r5crdYD7Enb4tuyj5Cnr84gyBxQaNNG18a4m5i5DYT1KJ6GZ",
+      "status": "finalized",
+      "submittedAt": 1797392678506,
+      "slot": 1341625704,
+      "observedMs": 476
+    },
+    {
+      "network": "ER",
+      "name": "order_7_1",
+      "signature": "vWuP8UcN9N59dKwyneJztR3WeRCnhehhRygCnnBUnRUEghbwmiqH1cYp1wooNUtpuaUh8LXGTjqn8azJuWCogY5",
+      "status": "finalized",
+      "submittedAt": 1797392679227,
+      "slot": 1341625776,
+      "observedMs": 476
+    },
+    {
+      "network": "ER",
+      "name": "resolve_7",
+      "signature": "2ww5PgNQDZzmVf1c6VL3F7qFNqaWK2mv8H179bd561xX8yHduRKbwicJwiqfHjCuYCCg4GcodLMG3PaAn3Yszr4M",
+      "status": "finalized",
+      "submittedAt": 1797392679943,
+      "slot": 1341625848,
+      "observedMs": 476
+    },
+    {
+      "network": "ER",
+      "name": "order_8_0",
+      "signature": "4MqLgNy5pcEdKxyfbrQQuU6avMBM5WhfoYXpcHVXCrd6czwPUBci4kr5EELMnX6J8n8Tzpb2992sYwxYiMwUJJqh",
+      "status": "finalized",
+      "submittedAt": 1797392681141,
+      "slot": 1341625967,
+      "observedMs": 477
+    },
+    {
+      "network": "ER",
+      "name": "order_8_1",
+      "signature": "5kGeqoTY1fmoxM3ZzpUFywhB6qx9zBnMLGupXDjJwXg27wpJrQGJCbqgjK3FRYrUzp4eQR4sCiHM9LjUQazfKPnr",
+      "status": "finalized",
+      "submittedAt": 1797392681858,
+      "slot": 1341626039,
+      "observedMs": 476
+    },
+    {
+      "network": "ER",
+      "name": "resolve_8",
+      "signature": "3b5aD24Fu89SPAzEisXuq154NfpMumduu7udzQ9WD16GFnWBNr7aV6R9vuiKnZunYFNvGPtpDvu65MoZrm9R5SDo",
+      "status": "finalized",
+      "submittedAt": 1797392682581,
+      "slot": 1341626111,
+      "observedMs": 476
+    },
+    {
+      "network": "ER",
+      "name": "order_9_0",
+      "signature": "L4MVPRMNJQ8Bmeaovqx7GA1qTY872Bzq9p92ibGd3DT6H2oe5eSznPooEBaxe7CjNfU7oANCAXX5XcwkZh7cNfS",
+      "status": "finalized",
+      "submittedAt": 1797392683774,
+      "slot": 1341626231,
+      "observedMs": 476
+    },
+    {
+      "network": "ER",
+      "name": "order_9_1",
+      "signature": "2KAxAYKHu4uz7QYZVWbPaNsd6tqhHpTAxuaxYHQX9ZVvjbQKLH9uVcoizDeBj1wkMReDXzK1Xz4bFbdrSrrbSsRb",
+      "status": "finalized",
+      "submittedAt": 1797392684494,
+      "slot": 1341626303,
+      "observedMs": 476
+    },
+    {
+      "network": "ER",
+      "name": "resolve_9",
+      "signature": "3FfpKGyXYANDiBPiqw9dTiAqoN51eswaonu5LCC2H3GTMMFxtmKMtd8xGqJFM9pScAtzdBUjigDeFiXaDaB3zuUE",
+      "status": "finalized",
+      "submittedAt": 1797392685210,
+      "slot": 1341626374,
+      "observedMs": 477
+    },
+    {
+      "network": "ER",
+      "name": "order_10_0",
+      "signature": "42EzyDZUGm27B8gSXE2xpr978WW8ieKevypgddYpxjNzesgBSfauavpmyDofMgYs3DSNBCfz55WEMvZLyyjwJ32z",
+      "status": "finalized",
+      "submittedAt": 1797392686407,
+      "slot": 1341626494,
+      "observedMs": 477
+    },
+    {
+      "network": "ER",
+      "name": "order_10_1",
+      "signature": "4ZoY5CnXd2e6oYSKXhtawtnK6LYsjYrFAACGqawRUUH8eU74zeXY7ttWgFS9CCpikRDozPtVcQPKd3jDy6jRusg9",
+      "status": "finalized",
+      "submittedAt": 1797392687123,
+      "slot": 1341626565,
+      "observedMs": 477
+    },
+    {
+      "network": "ER",
+      "name": "resolve_10",
+      "signature": "9fjR3jds4PWPs5tDUyadkAKopy2WdLUKby7KaxMfXQNCVBx7dLQw4NwCGLHzQrsBofpFsfBpKzA8c2tFW65sJdL",
+      "status": "finalized",
+      "submittedAt": 1797392687844,
+      "slot": 1341626638,
+      "observedMs": 476
+    },
+    {
+      "network": "ER",
+      "name": "order_11_0",
+      "signature": "2JF49heGPx3HRaNHiwjnSawiPgZuyrqGFy3sP2nFCvNC2UAxFGMXtWNC6XpUH4xrELYZG6tfLUhgeKWdLyxPLLEv",
+      "status": "finalized",
+      "submittedAt": 1797392689036,
+      "slot": 1341626757,
+      "observedMs": 477
+    },
+    {
+      "network": "ER",
+      "name": "order_11_1",
+      "signature": "3r4U7WAACMXdB3Rb8KeR5UMEp5nktyvcTsxCaP3H6UQuQHATboTi1wuWevSzg7QqSKTT5wXuudV753BRGmbs3aYo",
+      "status": "finalized",
+      "submittedAt": 1797392689757,
+      "slot": 1341626829,
+      "observedMs": 475
+    },
+    {
+      "network": "ER",
+      "name": "resolve_11",
+      "signature": "3Xw7s6y5UmLFQWiYz988qo9vJ94X9WGTDJAC7RgtAGsMJsXWAU4Yw6KixXn7D8uAfbnnVzY5YrxXEezPGkCGnb1f",
+      "status": "finalized",
+      "submittedAt": 1797392690472,
+      "slot": 1341626900,
+      "observedMs": 475
+    },
+    {
+      "network": "ER",
+      "name": "credit_pack",
+      "signature": "34cAN2sag7x8xxawDAsRZR8dgVL451BVTDQp3FjRkqo9KwGD2UEmbdxj1fVwJqNu2brRYy3VhDok6MDe78JxraJJ",
+      "status": "finalized",
+      "submittedAt": 1797392691668,
+      "slot": 1341627020,
+      "observedMs": 476
+    },
+    {
+      "network": "ER",
+      "name": "settle_pack",
+      "signature": "2WS7bfokkdV4qcD16S3qaqu8Lr2CXKUxWZ1cwMHuFoe6xgWS3TaPcFzLmczPgCkh4Lg3U3qP64oiEK668tr3ds7B",
+      "status": "finalized",
+      "submittedAt": 1797392692384,
+      "slot": 1341627092,
+      "observedMs": 476
+    },
+    {
+      "network": "ER",
+      "name": "commit_match",
+      "signature": "5RYSFrSwsrELxkVJM3RcUAfzb85W4bgypp5NiUupud9hrNBBSFFtZ8GGWEgr784985NU8SYyf3PKDFL8f1YRA4BK",
+      "status": "finalized",
+      "submittedAt": 1797392696152,
+      "slot": 1341627468,
+      "observedMs": 476
+    },
+    {
+      "network": "ER",
+      "name": "undelegate_match",
+      "signature": "2K27U1bitk3zN3uP3PheAVrPiqUGJrRrpzXiTGtk62FEZUgoUL7KAtmSJihJg8scJwc17x2LVT7qchLuXtngYWpe",
+      "status": "finalized",
+      "submittedAt": 1797392699898,
+      "slot": 1341627843,
+      "observedMs": 476
+    },
+    {
+      "network": "L1",
+      "name": "seal_keeper",
+      "signature": "26ENNiMPaXxEiF4yMRgFhythjD7YqgDefSUWPmzVSk7h4pEoXzHvexb4b8cJunPmqVnC3AZfSuuyjE7dcaXUXQud",
+      "status": "finalized",
+      "submittedAt": 1797392703423,
+      "slot": 533571540,
+      "observedMs": 1164
+    }
+  ],
+  "failures": [],
+  "balanceBefore": 1824439955,
+  "binary": {
+    "bytes": 346520,
+    "sha256": "98ae54d6b80262914bef04e7df31d4c3f3148809ef17ba92a34961b37bccacf5"
+  },
+  "deployment": "deployed",
+  "erClone": {
+    "game": {
+      "slot": 1341622669,
+      "owner": "Cjitf8v7LWiREmkSLoyg249PCQXS56MtwXKEep2NzejX",
+      "sha256": "a08c05d8d87b9b1fdf8ad21c80f70641996f4522ea72c10d3ef97f48e411ce88",
+      "fields": {
+        "size": 256,
+        "admin": "63yPyoC79kQNisR4dBPJNS8Gc9pANCXDzESeFVTPrH2u",
+        "match_id": 1,
+        "seed": 4512,
+        "phase": 0,
+        "beat": 0,
+        "winner": 255,
+        "bond": 3,
+        "sale_id": 2,
+        "draft_started": 0,
+        "draft_deadline": 0,
+        "beat_deadline": 0,
+        "stock": [
+          3,
+          2,
+          3,
+          2,
+          3,
+          2,
+          3,
+          3,
+          2,
+          3,
+          3,
+          2,
+          3,
+          2,
+          3,
+          3,
+          2,
+          3,
+          3,
+          2,
+          2,
+          3
+        ],
+        "gold": [
+          40,
+          40
+        ],
+        "gate": [
+          100,
+          100
+        ],
+        "taxes": [
+          0,
+          0
+        ],
+        "ember": [
+          0,
+          0
+        ],
+        "team": [
+          255,
+          255,
+          255,
+          255,
+          255,
+          255,
+          255,
+          255
+        ],
+        "stars": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "hp": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "shield": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "energy": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "cd": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "used": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "paid": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "order_kind": [
+          255,
+          255
+        ],
+        "order_hold": [
+          0,
+          0
+        ],
+        "order_seq": [
+          0,
+          0
+        ],
+        "last_first": 255,
+        "last_speed": [
+          0,
+          0
+        ],
+        "actions": 0,
+        "seq": 0,
+        "history_hash": "bcf25c41a3dd4e2aea7a6b6939b01411fa28a2f909f1ff2029e07247c520835e"
+      }
+    },
+    "book": {
+      "slot": 1341622741,
+      "owner": "Cjitf8v7LWiREmkSLoyg249PCQXS56MtwXKEep2NzejX",
+      "sha256": "83f6715c60373a0e236a11a92a82b010e82682ed91999d7dcfbd2404a8fc581c",
+      "fields": {
+        "size": 185,
+        "player": "63yPyoC79kQNisR4dBPJNS8Gc9pANCXDzESeFVTPrH2u",
+        "seals": 4,
+        "misses": 0,
+        "pending": 0,
+        "last": 255,
+        "last_ticket": 65535,
+        "serial": 0,
+        "pulls": 0,
+        "last_credited": 0,
+        "prints": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "last_random": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    }
+  },
+  "vrf": {
+    "slot": 1341622873,
+    "owner": "Cjitf8v7LWiREmkSLoyg249PCQXS56MtwXKEep2NzejX",
+    "sha256": "3831e854379c31906d6ad5383300ffa674bb1ec5b1d55fff0eab9cf99a328bb5",
+    "fields": {
+      "size": 185,
+      "player": "63yPyoC79kQNisR4dBPJNS8Gc9pANCXDzESeFVTPrH2u",
+      "seals": 3,
+      "misses": 0,
+      "pending": 0,
+      "last": 20,
+      "last_ticket": 2170,
+      "serial": 1,
+      "pulls": 1,
+      "last_credited": 0,
+      "prints": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "last_random": "12d2b9f2facbc5e067d093dbd653d98ce7ab5ca4da2ffa8df2748e1aa25c7541"
+    }
+  },
+  "vrfSignatures": [
+    {
+      "signature": "4CXwKGCzdhzbtXYaRpAQLFxM8NGMUGaPHTbGFVnu7ywwi4fKQXwYG6U6UZ2dfyphXCvgECBwHBKCuNvRYkqs5kzK",
+      "slot": 1341622845,
+      "err": null
+    },
+    {
+      "signature": "voGhSRntfiYRYewjH2zPaxuQsLeDvpRhiqLnsTnCrZT9tPdiMygbqhndRcNhE1J6XHh6SeTksG6JvJ1346gkscJ",
+      "slot": 1341622826,
+      "err": null
+    },
+    {
+      "signature": "5yzhMCMPMkiagkaMLDhiFv5rt6T2dyvRwX1x8m27UXqUSE2GAhtpWkshsnLnX89yT38DjeV2SWr9w8zC6KBLX1Sy",
+      "slot": 1341622388,
+      "err": null
+    },
+    {
+      "signature": "Q58EAsxDDTpJftEMum9EJeWJkY4J5zamh1YNvwmV3vQqML2z5VECXxk1f1F4ebizmZAYGQz2wvMj61opBMgMczU",
+      "slot": 1341622358,
+      "err": null
+    }
+  ],
+  "afterDraft": {
+    "slot": 1341623716,
+    "owner": "Cjitf8v7LWiREmkSLoyg249PCQXS56MtwXKEep2NzejX",
+    "sha256": "02f656ebeaf2d95b55f4da9e170b411535e11adf88e4fa1b1ae9421d7733eb15",
+    "fields": {
+      "size": 256,
+      "admin": "63yPyoC79kQNisR4dBPJNS8Gc9pANCXDzESeFVTPrH2u",
+      "match_id": 1,
+      "seed": 4512,
+      "phase": 1,
+      "beat": 0,
+      "winner": 255,
+      "bond": 3,
+      "sale_id": 2,
+      "draft_started": 1797392651,
+      "draft_deadline": 1797392686,
+      "beat_deadline": 0,
+      "stock": [
+        2,
+        2,
+        3,
+        0,
+        3,
+        1,
+        3,
+        2,
+        2,
+        3,
+        1,
+        2,
+        2,
+        2,
+        3,
+        3,
+        2,
+        3,
+        3,
+        1,
+        2,
+        3
+      ],
+      "gold": [
+        12,
+        22
+      ],
+      "gate": [
+        100,
+        100
+      ],
+      "taxes": [
+        0,
+        0
+      ],
+      "ember": [
+        1,
+        0
+      ],
+      "team": [
+        3,
+        10,
+        12,
+        19,
+        0,
+        10,
+        7,
+        5
+      ],
+      "stars": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "hp": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "shield": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "energy": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "cd": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "used": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "paid": [
+        12,
+        4,
+        4,
+        4,
+        4,
+        6,
+        4,
+        4
+      ],
+      "order_kind": [
+        255,
+        255
+      ],
+      "order_hold": [
+        0,
+        0
+      ],
+      "order_seq": [
+        0,
+        0
+      ],
+      "last_first": 255,
+      "last_speed": [
+        0,
+        0
+      ],
+      "actions": 11,
+      "seq": 0,
+      "history_hash": "ecc8740b939fcf9639129fcc7422ed2cc19f46adce2b8187d3244a8e332ec919"
+    }
+  },
+  "erFinal": {
+    "slot": 1341626971,
+    "owner": "Cjitf8v7LWiREmkSLoyg249PCQXS56MtwXKEep2NzejX",
+    "sha256": "4663b3643cf33b292d2e6c9cd9ba504d11e3081cb24098e3f499f5b3d31c1762",
+    "fields": {
+      "size": 256,
+      "admin": "63yPyoC79kQNisR4dBPJNS8Gc9pANCXDzESeFVTPrH2u",
+      "match_id": 1,
+      "seed": 4512,
+      "phase": 3,
+      "beat": 12,
+      "winner": 0,
+      "bond": 3,
+      "sale_id": 2,
+      "draft_started": 1797392651,
+      "draft_deadline": 1797392686,
+      "beat_deadline": 1797392717,
+      "stock": [
+        2,
+        2,
+        3,
+        0,
+        3,
+        1,
+        3,
+        2,
+        2,
+        3,
+        1,
+        2,
+        2,
+        2,
+        3,
+        3,
+        2,
+        3,
+        3,
+        1,
+        2,
+        3
+      ],
+      "gold": [
+        36,
+        46
+      ],
+      "gate": [
+        100,
+        100
+      ],
+      "taxes": [
+        0,
+        0
+      ],
+      "ember": [
+        2,
+        0
+      ],
+      "team": [
+        3,
+        10,
+        12,
+        19,
+        0,
+        10,
+        7,
+        5
+      ],
+      "stars": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "hp": [
+        65,
+        129,
+        75,
+        60,
+        65,
+        108,
+        58,
+        76
+      ],
+      "shield": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "energy": [
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        1,
+        1
+      ],
+      "cd": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "used": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "paid": [
+        12,
+        4,
+        4,
+        4,
+        4,
+        6,
+        4,
+        4
+      ],
+      "order_kind": [
+        255,
+        255
+      ],
+      "order_hold": [
+        0,
+        0
+      ],
+      "order_seq": [
+        0,
+        0
+      ],
+      "last_first": 0,
+      "last_speed": [
+        5,
+        4
+      ],
+      "actions": 48,
+      "seq": 24,
+      "history_hash": "57db1885ec6b060d60806b7b07d9ef8d4e73465b950689de464266edf0ed1204"
+    }
+  },
+  "bookL1": {
+    "slot": 533571504,
+    "owner": "Cjitf8v7LWiREmkSLoyg249PCQXS56MtwXKEep2NzejX",
+    "sha256": "1b8598b5b6fffb3cbb94dbec76ba12050e902bfc59ff7e98a57e3ed0091658e2",
+    "fields": {
+      "size": 185,
+      "player": "63yPyoC79kQNisR4dBPJNS8Gc9pANCXDzESeFVTPrH2u",
+      "seals": 4,
+      "misses": 0,
+      "pending": 0,
+      "last": 20,
+      "last_ticket": 2170,
+      "serial": 1,
+      "pulls": 1,
+      "last_credited": 1,
+      "prints": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "last_random": "12d2b9f2facbc5e067d093dbd653d98ce7ab5ca4da2ffa8df2748e1aa25c7541"
+    }
+  },
+  "committed": {
+    "slot": 533571521,
+    "owner": "DELeGGvXpWV2fqJUhqcF5ZSYMS4JTLjteaAMARRSaeSh",
+    "sha256": "4663b3643cf33b292d2e6c9cd9ba504d11e3081cb24098e3f499f5b3d31c1762",
+    "fields": {
+      "size": 256,
+      "admin": "63yPyoC79kQNisR4dBPJNS8Gc9pANCXDzESeFVTPrH2u",
+      "match_id": 1,
+      "seed": 4512,
+      "phase": 3,
+      "beat": 12,
+      "winner": 0,
+      "bond": 3,
+      "sale_id": 2,
+      "draft_started": 1797392651,
+      "draft_deadline": 1797392686,
+      "beat_deadline": 1797392717,
+      "stock": [
+        2,
+        2,
+        3,
+        0,
+        3,
+        1,
+        3,
+        2,
+        2,
+        3,
+        1,
+        2,
+        2,
+        2,
+        3,
+        3,
+        2,
+        3,
+        3,
+        1,
+        2,
+        3
+      ],
+      "gold": [
+        36,
+        46
+      ],
+      "gate": [
+        100,
+        100
+      ],
+      "taxes": [
+        0,
+        0
+      ],
+      "ember": [
+        2,
+        0
+      ],
+      "team": [
+        3,
+        10,
+        12,
+        19,
+        0,
+        10,
+        7,
+        5
+      ],
+      "stars": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "hp": [
+        65,
+        129,
+        75,
+        60,
+        65,
+        108,
+        58,
+        76
+      ],
+      "shield": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "energy": [
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        1,
+        1
+      ],
+      "cd": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "used": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "paid": [
+        12,
+        4,
+        4,
+        4,
+        4,
+        6,
+        4,
+        4
+      ],
+      "order_kind": [
+        255,
+        255
+      ],
+      "order_hold": [
+        0,
+        0
+      ],
+      "order_seq": [
+        0,
+        0
+      ],
+      "last_first": 0,
+      "last_speed": [
+        5,
+        4
+      ],
+      "actions": 48,
+      "seq": 24,
+      "history_hash": "57db1885ec6b060d60806b7b07d9ef8d4e73465b950689de464266edf0ed1204"
+    }
+  },
+  "l1Final": {
+    "slot": 533571537,
+    "owner": "Cjitf8v7LWiREmkSLoyg249PCQXS56MtwXKEep2NzejX",
+    "sha256": "4663b3643cf33b292d2e6c9cd9ba504d11e3081cb24098e3f499f5b3d31c1762",
+    "fields": {
+      "size": 256,
+      "admin": "63yPyoC79kQNisR4dBPJNS8Gc9pANCXDzESeFVTPrH2u",
+      "match_id": 1,
+      "seed": 4512,
+      "phase": 3,
+      "beat": 12,
+      "winner": 0,
+      "bond": 3,
+      "sale_id": 2,
+      "draft_started": 1797392651,
+      "draft_deadline": 1797392686,
+      "beat_deadline": 1797392717,
+      "stock": [
+        2,
+        2,
+        3,
+        0,
+        3,
+        1,
+        3,
+        2,
+        2,
+        3,
+        1,
+        2,
+        2,
+        2,
+        3,
+        3,
+        2,
+        3,
+        3,
+        1,
+        2,
+        3
+      ],
+      "gold": [
+        36,
+        46
+      ],
+      "gate": [
+        100,
+        100
+      ],
+      "taxes": [
+        0,
+        0
+      ],
+      "ember": [
+        2,
+        0
+      ],
+      "team": [
+        3,
+        10,
+        12,
+        19,
+        0,
+        10,
+        7,
+        5
+      ],
+      "stars": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "hp": [
+        65,
+        129,
+        75,
+        60,
+        65,
+        108,
+        58,
+        76
+      ],
+      "shield": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "energy": [
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        1,
+        1
+      ],
+      "cd": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "used": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "paid": [
+        12,
+        4,
+        4,
+        4,
+        4,
+        6,
+        4,
+        4
+      ],
+      "order_kind": [
+        255,
+        255
+      ],
+      "order_hold": [
+        0,
+        0
+      ],
+      "order_seq": [
+        0,
+        0
+      ],
+      "last_first": 0,
+      "last_speed": [
+        5,
+        4
+      ],
+      "actions": 48,
+      "seq": 24,
+      "history_hash": "57db1885ec6b060d60806b7b07d9ef8d4e73465b950689de464266edf0ed1204"
+    }
+  },
+  "keeper": {
+    "slot": 533571541,
+    "owner": "Cjitf8v7LWiREmkSLoyg249PCQXS56MtwXKEep2NzejX",
+    "sha256": "6e6dfb106534c487b913f486d287e32873da434615f391db9a345f655866b6c0",
+    "fields": {
+      "size": 111,
+      "match_account": "GL69bMVtoamGvLkoAhR64AGaAuuiUBHEWpBEy3ssXNod",
+      "owner": "63yPyoC79kQNisR4dBPJNS8Gc9pANCXDzESeFVTPrH2u",
+      "match_id": 1,
+      "id": 3,
+      "stars": 2,
+      "result": 0,
+      "history_hash": "57db1885ec6b060d60806b7b07d9ef8d4e73465b950689de464266edf0ed1204"
+    }
+  },
+  "balanceAfter": 920925300,
+  "finishedAt": "2026-12-16T03:45:04.613Z"
+}

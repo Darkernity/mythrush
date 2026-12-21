@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#080e1c">
+  <title>Mythrush · The Rollup Arena</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="v2/style.css">
+  <link rel="stylesheet" href="v2/live.css">
+</head>
+<body>
+<div id="world"></div>
+<header><a href="index.html">‹ DEMO</a><strong id="mode">CONNECTING</strong><button id="sync" class="quiet">Reconnect</button></header>
+<aside aria-live="polite"><span id="pulse">Reading the local bridge…</span><span id="tip"></span></aside>
+<div id="failure" hidden role="alert"></div>
+<main id="arena" aria-busy="true"></main>
+<template id="bridgeInfo">
+  <section class="bridgeGuide">
+    <img src="assets/seal.png" alt="">
+    <small>MYTHRUSH &nbsp; / &nbsp; SOLANA DEVNET</small>
+    <h2>Live Devnet Bridge</h2>
+    <p>Live play runs on the operator’s computer at <code>127.0.0.1</code>. The operator key stays on that machine. A temporary browser key signs only the player’s moves and seat request.</p>
+    <p>Explore Match 2 here without a wallet or a connection to the bridge.</p>
+    <nav><a id="verifiedProof" href="index.html#proof">Verified Devnet Proof</a>
+      <a id="programLink" target="_blank" rel="noopener noreferrer">Solana Explorer ↗</a></nav>
+    <div class="tryLocal">
+      <small>FROM THE PROJECT ROOT · NO KEYS REQUIRED</small>
+      <p>Check the recorded match against both RPCs with Node 20.19+.</p>
+      <code>cd chain &amp;&amp; npm install &amp;&amp; node scripts/check.cjs</code>
+      <p>Run the full simulation from <code>chain/</code> with Rust and Chromium.</p>
+      <code>cargo build --locked --example drive &amp;&amp; node scripts/live-click.cjs --mock</code>
+    </div>
+  </section>
+</template>
+<details id="rules">
+  <summary>Rollup rules &amp; DEMO differences</summary>
+  <p>MagicBlock VRF issues up to four free prints per match. One carry enters your team. The first draw also seeds 57 pool prints. Buying another copy adds a star, 18 HP and 4 ATK. Each copy taken adds 2g to that species. A Cardinal or Worldborn grants one free draft swap. Ember adds 10 to your first Skill in round one.</p>
+  <p>Four beats per round. Slots 1 and 2 pass marks to 3 and 4. Match an element for +12 instead of +4. Charged matches grant 2 energy. Fire beats Shade, Shade beats Sky, Sky beats Tide, Tide beats Fire. Advantage adds 2 speed and 8 single-hit damage. Disadvantage costs 6 damage.</p>
+  <p>Quick beats Held, Held beats Guard, Guard beats Quick. Each win takes 14 Gate. Guard has priority, grants 34 shield and reflects 18 against Quick plus 30 against an Ultimate. Held trades speed for +5 on Strike. Move descriptions show base values before bonuses. Gate starts at 180. Half of excess damage hits Gate. Break it or lead on HP plus twice Gate after 12 beats. Surviving energy breaks ties.</p>
+  <p>ER resolves the combat core with fixed targets, primary move values, talents, links and selected bonuses. The Counter BOT commits before your order. This is a single-player exhibition. DEMO extras include two hidden carries, archive progression, league heat and tax, scavenger, flash sales, paid reads, manual targets, Deep, full passives and combo effects, weather, damage over time, control, interventions, relics, between-round shopping and BP3 replay.</p>
+  <p>Draft in 240 seconds. Each beat closes after 90 seconds. The session expires after 30 minutes. ER Clock enforces all deadlines. Keep this tab open. A refresh can recover your session. Closing it can lose signing access.</p>
+</details>
+<script src="cards.js"></script>
+<script src="instance-sample/instance.js"></script>
+<script src="instance-sample/frames.js"></script>
+<script src="v2/hash.js"></script>
+<script src="v2/pack.js"></script>
+<script src="v2/live-wire.js"></script>
+<script src="v2/live-moves.js"></script>
+<script src="v2/live.js"></script>
+</body>
+</html>

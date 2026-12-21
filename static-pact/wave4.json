@@ -1,0 +1,46 @@
+[
+  {
+    "id":18, "name":"Griffin", "cn":"狮鹫", "file":"griffin.jpg", "width":1105, "height":1423,
+    "element":"Fire", "court":"Olympus", "tier":"Portent", "cost_g":5, "supply":3, "hp":152, "atk":33, "speed":7, "want":3,
+    "role":"守金反抢", "power_and_cost":"前排护已付税后核，每轮一次，自耗能量",
+    "myth_basis":"希罗多德转述阿里斯泰阿斯所说的极远之地，鹰首狮身的守金者与独眼夺金人争战。", "source":"希罗多德《历史》转述阿里斯泰阿斯",
+    "basic":"Talon 33", "active":"Vein Watch|CD2|对位38，同线搭档14盾", "passive":"Paid Escrow|前排且本轮已付税，本线后排首次受单体直击时耗自身1能，减10并反击5，每轮一次",
+    "ultimate":"Gilded Crags|4|对位56，同线搭档22盾", "statuses":"守金、反击、盾、金脉",
+    "partners":"05,14;替代04", "pair":5, "fusion":"Sun Vault:前排狮鹫送充能Brand给后排日落狮，接印时日落狮得8盾",
+    "apex_and_counter":"高税末位狮可顶住偷核，Tide先压前排、抽能或群攻绕过反抢。",
+    "fx":"高山金脉、剥落矿屑、侧风羽刃", "reveal":"两坡金矿逐段点亮，金翼从山口两侧掠过。", "counters":"Shade","countered_by":"Tide"
+  },
+  {
+    "id":19, "name":"Yinglong", "cn":"应龙", "file":"yinglong.jpg", "width":1064, "height":1478,
+    "element":"Tide", "court":"Jade Court", "tier":"Worldborn", "cost_g":5, "supply":2, "hp":146, "atk":32, "speed":5, "want":3,
+    "role":"旱后决堤", "power_and_cost":"慢速蓄水，易被先手截断和后手夺场",
+    "myth_basis":"有翼的应龙曾蓄水作战，战后未能重返天上。旱时人们仿其形求雨，南方多雨也与其南去相连。", "source":"《山海经·大荒东经》《大荒北经》及郭璞注",
+    "basic":"Silt Claw 32", "active":"Dry Riverbed|CD2|对位34，当拍封敌后续治疗，蓄1/2/3水，留水至大招", "passive":"Exile|施法时若承接雨幕、毒海、暗潮、泉源或决堤，额外蓄1水，上限4",
+    "ultimate":"Heaven Denied|5|再蓄1/2/3水后耗尽，敌全体15+每水5", "statuses":"旱、蓄水、决堤",
+    "partners":"03,06;替代07", "pair":3, "fusion":"Twin Rivers:接青龙充能Gale时蓄水+1",
+    "apex_and_counter":"等到满库爆发，Sky压速、巨鹰截蓄、驱散或覆盖决堤。",
+    "fx":"赭土旱裂、悬水、河堤崩决与瀑流", "reveal":"龟裂河床从低处倒蓄，双瀑分开露出雨幕。", "counters":"Fire","countered_by":"Sky"
+  },
+  {
+    "id":20, "name":"Hraesvelgr", "cn":"巨鹰", "file":"hraesvelgr.jpg", "width":910, "height":1179,
+    "element":"Sky", "court":"Yggdrasil", "tier":"Worldborn", "cost_g":5, "supply":2, "hp":144, "atk":33, "speed":8, "want":1,
+    "role":"北风扰断", "power_and_cost":"先手截蓄，快速出手可被后手夺场",
+    "myth_basis":"天的北端有一位鹰形巨人，风从他翼下吹来。极光取自卡面。", "source":"诗体埃达《瓦弗鲁德尼尔之歌》37节，斯诺里《欺骗古鲁菲》",
+    "basic":"Spindrift 33", "active":"Wing Shear|CD2|对位36，迎敌场加10，先手截敌长按增益并吹散其留场，后手吹走已写入的新场", "passive":"North End|承接敌场时速度+2",
+    "ultimate":"World’s North|4|整线前42后26，同样截蓄吹场", "statuses":"断蓄、吹场、逆风",
+    "partners":"06,03;替代16", "pair":6, "fusion":"High Latitude:后排鲲鹏接巨鹰充能Gale时得1风",
+    "apex_and_counter":"连续压制慢蓄水，Shade先手、立即施法后手覆盖或干预驱散。",
+    "fx":"极光帷幕、雪脊、横扫北风与雪尘", "reveal":"雪峰被风拂亮，极光从北缘垂落，雪粒横飞。", "counters":"Tide","countered_by":"Shade"
+  },
+  {
+    "id":21, "name":"Baize", "cn":"白泽", "file":"baize.jpg", "width":1064, "height":1479,
+    "element":"Shade", "court":"Jade Court", "tier":"Portent", "cost_g":4, "supply":3, "hp":138, "atk":30, "speed":7, "want":0,
+    "role":"识招解控", "power_and_cost":"窥一只的蓄势类别，耗自身能量，全局一次",
+    "myth_basis":"黄帝在东海桓山遇见通晓万物、能言的白泽。它讲述了一万一千五百二十种鬼神，黄帝命人绘成图。", "source":"《云笈七签》卷一百引《轩辕本纪》",
+    "basic":"Ink Trace 30", "active":"Name the Hidden|CD2|对位34，优先下一槽解除一名友军的一项控制", "passive":"One Reading|读招时耗自身1能查看一只敌兽当时的蓄势类别，全场一次",
+    "ultimate":"Atlas of Spirits|4|对位54，每名活友各解一控", "statuses":"识招、解冻、解扰心、解麻痹、解绑、月图",
+    "partners":"09,10;替代01", "pair":9, "fusion":"Living Atlas:后排麒麟接白泽充能Hex时返白泽1能",
+    "apex_and_counter":"预读蓄势配合解控稳住后手，Fire压位、用毒灼而非控制或换位扰乱预读。",
+    "fx":"月下水镜、金线河网、群山图卷倒影", "reveal":"月影入水，山川从两岸浮出，细金河道逐支合流。", "counters":"Sky","countered_by":"Fire"
+  }
+]

@@ -1,0 +1,610 @@
+{
+  "nPerStream": 200000,
+  "seed": "SHA256(ASCII(MR2/{base|forced|streak|fuzz}/i)), i=1..200000",
+  "base": [
+    119757,
+    54074,
+    22130,
+    4039
+  ],
+  "forced": [
+    0,
+    0,
+    179711,
+    20289
+  ],
+  "streak": [
+    95904,
+    43236,
+    53665,
+    7195
+  ],
+  "preMisses": [
+    60860,
+    52911,
+    46138,
+    40091
+  ],
+  "species": [
+    9087,
+    9086,
+    9187,
+    9067,
+    8837,
+    8953,
+    9223,
+    9024,
+    9108,
+    9016,
+    9236,
+    9269,
+    9191,
+    8999,
+    8938,
+    9005,
+    9143,
+    8982,
+    9232,
+    9180,
+    9142,
+    9095
+  ],
+  "joint": [
+    [
+      5533,
+      2370,
+      1003,
+      181
+    ],
+    [
+      5513,
+      2426,
+      977,
+      170
+    ],
+    [
+      5529,
+      2452,
+      1020,
+      186
+    ],
+    [
+      5401,
+      2531,
+      966,
+      169
+    ],
+    [
+      5298,
+      2363,
+      1021,
+      155
+    ],
+    [
+      5309,
+      2482,
+      967,
+      195
+    ],
+    [
+      5557,
+      2479,
+      1002,
+      185
+    ],
+    [
+      5425,
+      2469,
+      950,
+      180
+    ],
+    [
+      5453,
+      2484,
+      979,
+      192
+    ],
+    [
+      5344,
+      2466,
+      1012,
+      194
+    ],
+    [
+      5545,
+      2496,
+      1011,
+      184
+    ],
+    [
+      5520,
+      2484,
+      1075,
+      190
+    ],
+    [
+      5512,
+      2459,
+      1036,
+      184
+    ],
+    [
+      5406,
+      2470,
+      944,
+      179
+    ],
+    [
+      5369,
+      2405,
+      976,
+      188
+    ],
+    [
+      5309,
+      2473,
+      1033,
+      190
+    ],
+    [
+      5492,
+      2406,
+      1052,
+      193
+    ],
+    [
+      5376,
+      2402,
+      1038,
+      166
+    ],
+    [
+      5468,
+      2549,
+      1040,
+      175
+    ],
+    [
+      5484,
+      2473,
+      1036,
+      187
+    ],
+    [
+      5400,
+      2491,
+      1041,
+      210
+    ],
+    [
+      5514,
+      2444,
+      951,
+      186
+    ]
+  ],
+  "quality": [
+    22319,
+    22027,
+    22342,
+    22043,
+    22174,
+    22223,
+    22204,
+    22327,
+    22341
+  ],
+  "forcedQuality": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    66713,
+    66851,
+    66436
+  ],
+  "x": [
+    28662,
+    28568,
+    28412,
+    28489,
+    28513,
+    28599,
+    28757
+  ],
+  "tempo": [
+    39977,
+    40002,
+    40032,
+    40113,
+    39876
+  ],
+  "gift": [
+    49872,
+    49964,
+    50321,
+    49843
+  ],
+  "link": [
+    49947,
+    50221,
+    49705,
+    50127
+  ],
+  "roundTrips": 200000,
+  "mutated": {
+    "rejected": 29886,
+    "canonicalButChanged": 170114
+  },
+  "rejects": 38,
+  "expected": {
+    "base": [
+      0.6,
+      0.27,
+      0.11,
+      0.02
+    ],
+    "forced": [
+      0,
+      0,
+      0.9,
+      0.1
+    ],
+    "streak": [
+      0.4797402327811839,
+      0.21588310475153277,
+      0.2683420268381078,
+      0.03603463562917547
+    ],
+    "forcedFraction": 0.20043294536469344
+  },
+  "percent": {
+    "base": [
+      59.8785,
+      27.037,
+      11.065,
+      2.0195
+    ],
+    "forced": [
+      0,
+      0,
+      89.8555,
+      10.1445
+    ],
+    "streak": [
+      47.952,
+      21.618,
+      26.8325,
+      3.5975
+    ]
+  },
+  "maxAbsZIndependent": 2.7256889037452634,
+  "enumerated": 693000,
+  "deltas": [
+    {
+      "hp": [
+        -26,
+        34
+      ],
+      "atk": [
+        -5,
+        5
+      ],
+      "speed": [
+        -2,
+        2
+      ]
+    },
+    {
+      "hp": [
+        -22,
+        38
+      ],
+      "atk": [
+        -4,
+        6
+      ],
+      "speed": [
+        -2,
+        2
+      ]
+    },
+    {
+      "hp": [
+        -18,
+        42
+      ],
+      "atk": [
+        -3,
+        7
+      ],
+      "speed": [
+        -2,
+        2
+      ]
+    },
+    {
+      "hp": [
+        -14,
+        46
+      ],
+      "atk": [
+        -2,
+        8
+      ],
+      "speed": [
+        -2,
+        2
+      ]
+    }
+  ],
+  "vectors": [
+    {
+      "seed": "ce4ff5f21df03a8ceaea0b661b9038383146fc857e327e52d0a7d9ff59c0d73f",
+      "source": 0,
+      "misses": 0,
+      "serial": "1139",
+      "accepted": 0,
+      "species": 3,
+      "ticket": 43,
+      "quality": 7,
+      "record": "2003074c7304000000000000",
+      "unit": {
+        "source": 0,
+        "serial": "1139",
+        "misses": 0,
+        "id": 3,
+        "tier": 0,
+        "q": 7,
+        "x": 0,
+        "tempo": 2,
+        "gift": 1,
+        "link": 2
+      },
+      "stats": {
+        "hp": 156,
+        "atk": 31,
+        "speed": 9,
+        "budget": 7,
+        "skillDelta": -1,
+        "carry": 4,
+        "stars": 3
+      },
+      "after": 1
+    },
+    {
+      "seed": "5a69cc6a37f155e846f89711a654a5f24fafda81ae0b46909e8eede384c823d2",
+      "source": 0,
+      "misses": 0,
+      "serial": "5225",
+      "accepted": 0,
+      "species": 3,
+      "ticket": 71,
+      "quality": 0,
+      "record": "202340346914000000000000",
+      "unit": {
+        "source": 0,
+        "serial": "5225",
+        "misses": 0,
+        "id": 3,
+        "tier": 1,
+        "q": 0,
+        "x": 4,
+        "tempo": 2,
+        "gift": 2,
+        "link": 1
+      },
+      "stats": {
+        "hp": 128,
+        "atk": 33,
+        "speed": 9,
+        "budget": 2,
+        "skillDelta": 0,
+        "carry": 5,
+        "stars": 3
+      },
+      "after": 1
+    },
+    {
+      "seed": "8272a84b04c9ef7433d8c643d2b4ad0ac2c8251fd139b7b558e4878b027b2a8f",
+      "source": 0,
+      "misses": 3,
+      "serial": "422",
+      "accepted": 0,
+      "species": 3,
+      "ticket": 4,
+      "quality": 1,
+      "record": "2c431679a601000000000000",
+      "unit": {
+        "source": 0,
+        "serial": "422",
+        "misses": 3,
+        "id": 3,
+        "tier": 2,
+        "q": 6,
+        "x": 1,
+        "tempo": -1,
+        "gift": 3,
+        "link": 3
+      },
+      "stats": {
+        "hp": 171,
+        "atk": 34,
+        "speed": 6,
+        "budget": 10,
+        "skillDelta": 0,
+        "carry": 7,
+        "stars": 2
+      },
+      "after": 0
+    },
+    {
+      "seed": "2e7ee6feed00960deed130a59cc2ed0438e0ce8932195b0055a31d58a3813ddb",
+      "source": 0,
+      "misses": 3,
+      "serial": "874",
+      "accepted": 0,
+      "species": 3,
+      "ticket": 91,
+      "quality": 6,
+      "record": "2c6368036a03000000000000",
+      "unit": {
+        "source": 0,
+        "serial": "874",
+        "misses": 3,
+        "id": 3,
+        "tier": 3,
+        "q": 8,
+        "x": 6,
+        "tempo": 1,
+        "gift": 0,
+        "link": 0
+      },
+      "stats": {
+        "hp": 149,
+        "atk": 41,
+        "speed": 8,
+        "budget": 14,
+        "skillDelta": 4,
+        "carry": 9,
+        "stars": 1
+      },
+      "after": 0
+    },
+    {
+      "seed": "62e3f69dbf3d4374769b194f8be7d9f38b529dbb729d8c3e6f01fc115b8d825d",
+      "source": 0,
+      "misses": 2,
+      "serial": "90",
+      "accepted": 0,
+      "species": 12,
+      "ticket": 50,
+      "quality": 4,
+      "record": "280c44585a00000000000000",
+      "unit": {
+        "source": 0,
+        "serial": "90",
+        "misses": 2,
+        "id": 12,
+        "tier": 0,
+        "q": 4,
+        "x": 4,
+        "tempo": -2,
+        "gift": 3,
+        "link": 2
+      },
+      "stats": {
+        "hp": 142,
+        "atk": 37,
+        "speed": 7,
+        "budget": 4,
+        "skillDelta": 0,
+        "carry": 3,
+        "stars": 3
+      },
+      "after": 3
+    },
+    {
+      "seed": "b2aa1c57a691e9065fd3771a3e0dbb4159844da52875ca780266f53119bf805d",
+      "source": 0,
+      "misses": 0,
+      "serial": "14",
+      "accepted": 0,
+      "species": 12,
+      "ticket": 75,
+      "quality": 2,
+      "record": "202c622a0e00000000000000",
+      "unit": {
+        "source": 0,
+        "serial": "14",
+        "misses": 0,
+        "id": 12,
+        "tier": 1,
+        "q": 2,
+        "x": 6,
+        "tempo": 0,
+        "gift": 1,
+        "link": 1
+      },
+      "stats": {
+        "hp": 124,
+        "atk": 39,
+        "speed": 9,
+        "budget": 4,
+        "skillDelta": 1,
+        "carry": 4,
+        "stars": 3
+      },
+      "after": 1
+    },
+    {
+      "seed": "2cc7a9f5bc9fb679bd982b35fa75e8b0b4a7a0ca937e5fdfdfb4871752c9668d",
+      "source": 0,
+      "misses": 3,
+      "serial": "13",
+      "accepted": 0,
+      "species": 12,
+      "ticket": 17,
+      "quality": 2,
+      "record": "2c4c36400d00000000000000",
+      "unit": {
+        "source": 0,
+        "serial": "13",
+        "misses": 3,
+        "id": 12,
+        "tier": 2,
+        "q": 6,
+        "x": 3,
+        "tempo": -2,
+        "gift": 0,
+        "link": 2
+      },
+      "stats": {
+        "hp": 158,
+        "atk": 39,
+        "speed": 7,
+        "budget": 10,
+        "skillDelta": 1,
+        "carry": 6,
+        "stars": 2
+      },
+      "after": 0
+    },
+    {
+      "seed": "54d7ea3acad116f8fd63aedd509fd1b6c12323ba096e17a1b6cf5649433607b4",
+      "source": 0,
+      "misses": 0,
+      "serial": "305",
+      "accepted": 0,
+      "species": 12,
+      "ticket": 99,
+      "quality": 6,
+      "record": "206c26423101000000000000",
+      "unit": {
+        "source": 0,
+        "serial": "305",
+        "misses": 0,
+        "id": 12,
+        "tier": 3,
+        "q": 6,
+        "x": 2,
+        "tempo": 0,
+        "gift": 0,
+        "link": 2
+      },
+      "stats": {
+        "hp": 156,
+        "atk": 39,
+        "speed": 9,
+        "budget": 12,
+        "skillDelta": 1,
+        "carry": 8,
+        "stars": 1
+      },
+      "after": 0
+    }
+  ],
+  "verdict": "PASS"
+}

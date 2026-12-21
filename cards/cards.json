@@ -1,0 +1,347 @@
+{
+  "cards": [
+    {
+      "name": "BLOODMOON ALPHA",
+      "slug": "bloodmoon-alpha",
+      "file": "bloodmoon-alpha.png",
+      "width": 433,
+      "height": 557,
+      "sha256": "b36e5473a0aa463b941e8dc6677f7905b0995d571f0dffb51b41972f60522e62",
+      "source": "1000024639_0_5uph.png",
+      "source_size": [
+        1345,
+        1170
+      ],
+      "crop_box_left_upper_right_exclusive_lower_exclusive": [
+        9,
+        11,
+        442,
+        568
+      ]
+    },
+    {
+      "name": "ECLIPSE FOX KING",
+      "slug": "eclipse-fox-king",
+      "file": "eclipse-fox-king.png",
+      "width": 432,
+      "height": 557,
+      "sha256": "a5f3986d86f2fd538c5866cdc4ef7ee527ad159a6af3ae0426804bd3069a9284",
+      "source": "1000024639_0_5uph.png",
+      "source_size": [
+        1345,
+        1170
+      ],
+      "crop_box_left_upper_right_exclusive_lower_exclusive": [
+        457,
+        11,
+        889,
+        568
+      ]
+    },
+    {
+      "name": "FROSTFANG",
+      "slug": "frostfang",
+      "file": "frostfang.png",
+      "width": 433,
+      "height": 557,
+      "sha256": "4bcd8cb1a91408e96fd1b2ca847a38a6a428d934ab9bcdb7abb62969b992ad44",
+      "source": "1000024639_0_5uph.png",
+      "source_size": [
+        1345,
+        1170
+      ],
+      "crop_box_left_upper_right_exclusive_lower_exclusive": [
+        904,
+        11,
+        1337,
+        568
+      ]
+    },
+    {
+      "name": "HEAVENLY QINGLONG",
+      "slug": "heavenly-qinglong",
+      "file": "heavenly-qinglong.png",
+      "width": 432,
+      "height": 573,
+      "sha256": "5627037711da308ffad23eeb310fdb24dcb1b92e97c653a12dd812c4343272fa",
+      "source": "1000024639_0_5uph.png",
+      "source_size": [
+        1345,
+        1170
+      ],
+      "crop_box_left_upper_right_exclusive_lower_exclusive": [
+        9,
+        578,
+        441,
+        1151
+      ]
+    },
+    {
+      "name": "HELLGATE CERBERUS",
+      "slug": "hellgate-cerberus",
+      "file": "hellgate-cerberus.png",
+      "width": 432,
+      "height": 572,
+      "sha256": "d586e87c544b9938a7e002c3a68cea61f6ede0d012d17cf38a3eca5dea75ee29",
+      "source": "1000024639_0_5uph.png",
+      "source_size": [
+        1345,
+        1170
+      ],
+      "crop_box_left_upper_right_exclusive_lower_exclusive": [
+        457,
+        579,
+        889,
+        1151
+      ]
+    },
+    {
+      "name": "SUNFALL LION",
+      "slug": "sunfall-lion",
+      "file": "sunfall-lion.png",
+      "width": 433,
+      "height": 572,
+      "sha256": "8d8e2c17360a8fe85fbba56b850f1acbba18366013891840a423bff9bbca1d0e",
+      "source": "1000024639_0_5uph.png",
+      "source_size": [
+        1345,
+        1170
+      ],
+      "crop_box_left_upper_right_exclusive_lower_exclusive": [
+        904,
+        579,
+        1337,
+        1151
+      ]
+    },
+    {
+      "name": "KUNPENG",
+      "slug": "kunpeng",
+      "file": "kunpeng.png",
+      "width": 496,
+      "height": 651,
+      "sha256": "1df052ee77394320f7a09bb75ec1c9e15011f3020f786de9050c8e4ae772b0aa",
+      "source": "1000024677_4_hrv9.png",
+      "source_size": [
+        1536,
+        1336
+      ],
+      "crop_box_left_upper_right_exclusive_lower_exclusive": [
+        8,
+        2,
+        504,
+        653
+      ]
+    },
+    {
+      "name": "JÖRMUNGANDR",
+      "slug": "jormungandr",
+      "file": "jormungandr.png",
+      "width": 497,
+      "height": 651,
+      "sha256": "1b83c715a094352d9e5aa4457a926904ee6bb975ce9e71cd58d78bcf53873384",
+      "source": "1000024677_4_hrv9.png",
+      "source_size": [
+        1536,
+        1336
+      ],
+      "crop_box_left_upper_right_exclusive_lower_exclusive": [
+        519,
+        2,
+        1016,
+        653
+      ]
+    },
+    {
+      "name": "NIDHOGG",
+      "slug": "nidhogg",
+      "file": "nidhogg.png",
+      "width": 503,
+      "height": 655,
+      "sha256": "0b80b9a13da311c0bca05cfe5de12db65fbbbe448211f2f5e98eb90a9116d4e4",
+      "source": "1000024677_4_hrv9.png",
+      "source_size": [
+        1536,
+        1336
+      ],
+      "crop_box_left_upper_right_exclusive_lower_exclusive": [
+        1028,
+        0,
+        1531,
+        655
+      ]
+    },
+    {
+      "name": "QILIN",
+      "slug": "qilin",
+      "file": "qilin.png",
+      "width": 496,
+      "height": 660,
+      "sha256": "a439ca8b49e0b6b92b0ac227db595b336812690cd3a47c49e57d35094fecacb3",
+      "source": "1000024677_4_hrv9.png",
+      "source_size": [
+        1536,
+        1336
+      ],
+      "crop_box_left_upper_right_exclusive_lower_exclusive": [
+        8,
+        660,
+        504,
+        1320
+      ]
+    },
+    {
+      "name": "XUANWU",
+      "slug": "xuanwu",
+      "file": "xuanwu.png",
+      "width": 497,
+      "height": 660,
+      "sha256": "6564801be7c6b44a58f2d262b3467095cb26a34f8a35bdcda4a19cce67b328e7",
+      "source": "1000024677_4_hrv9.png",
+      "source_size": [
+        1536,
+        1336
+      ],
+      "crop_box_left_upper_right_exclusive_lower_exclusive": [
+        519,
+        660,
+        1016,
+        1320
+      ]
+    },
+    {
+      "name": "KRAKEN",
+      "slug": "kraken",
+      "file": "kraken.png",
+      "width": 497,
+      "height": 660,
+      "sha256": "dbd3c6737f561e909c370d20ab31c613d24eb4a3d5c21f2f995f5e565854274a",
+      "source": "1000024677_4_hrv9.png",
+      "source_size": [
+        1536,
+        1336
+      ],
+      "crop_box_left_upper_right_exclusive_lower_exclusive": [
+        1031,
+        660,
+        1528,
+        1320
+      ]
+    },
+    {
+      "name": "ZHUQUE",
+      "slug": "zhuque",
+      "file": "zhuque.png",
+      "width": 669,
+      "height": 873,
+      "sha256": "c2795643cf79665aa2f5449ac9f267638297b833c563a0298c60ead8a9d9ab6e",
+      "source": "1000024678_6_q53w.png",
+      "source_size": [
+        2048,
+        1759
+      ],
+      "crop_box_left_upper_right_exclusive_lower_exclusive": [
+        6,
+        0,
+        675,
+        873
+      ]
+    },
+    {
+      "name": "SCORPIUS",
+      "slug": "scorpius",
+      "file": "scorpius.png",
+      "width": 669,
+      "height": 872,
+      "sha256": "66ee41bd6c8b9600e8eca0d89e63df6a6af783db57e92e6424de7616ebd39116",
+      "source": "1000024678_6_q53w.png",
+      "source_size": [
+        2048,
+        1759
+      ],
+      "crop_box_left_upper_right_exclusive_lower_exclusive": [
+        689,
+        0,
+        1358,
+        872
+      ]
+    },
+    {
+      "name": "EIKTHYRNIR",
+      "slug": "eikthyrnir",
+      "file": "eikthyrnir.png",
+      "width": 669,
+      "height": 872,
+      "sha256": "6e67ec097956a70d24d9234af4dfa6298bb6a8bca938d534937ee606fd4244a7",
+      "source": "1000024678_6_q53w.png",
+      "source_size": [
+        2048,
+        1759
+      ],
+      "crop_box_left_upper_right_exclusive_lower_exclusive": [
+        1372,
+        0,
+        2041,
+        872
+      ]
+    },
+    {
+      "name": "TAOTIE",
+      "slug": "taotie",
+      "file": "taotie.png",
+      "width": 669,
+      "height": 872,
+      "sha256": "675b823de6089dabb9562b4b396b2bb56bd76e2fb95eb4b572c8f6e6d9c069de",
+      "source": "1000024678_6_q53w.png",
+      "source_size": [
+        2048,
+        1759
+      ],
+      "crop_box_left_upper_right_exclusive_lower_exclusive": [
+        6,
+        880,
+        675,
+        1752
+      ]
+    },
+    {
+      "name": "PEGASUS",
+      "slug": "pegasus",
+      "file": "pegasus.png",
+      "width": 669,
+      "height": 872,
+      "sha256": "e971650b6abb9cb967b48e6ea1bf4e2dfb4e239532c99f2a3f66b63e077e8677",
+      "source": "1000024678_6_q53w.png",
+      "source_size": [
+        2048,
+        1759
+      ],
+      "crop_box_left_upper_right_exclusive_lower_exclusive": [
+        689,
+        880,
+        1358,
+        1752
+      ]
+    },
+    {
+      "name": "GULLINBURSTI",
+      "slug": "gullinbursti",
+      "file": "gullinbursti.png",
+      "width": 668,
+      "height": 872,
+      "sha256": "3848ce20ed17cde759a27f5187c51dfcc34218a8a277816815f7c0aac458567d",
+      "source": "1000024678_6_q53w.png",
+      "source_size": [
+        2048,
+        1759
+      ],
+      "crop_box_left_upper_right_exclusive_lower_exclusive": [
+        1372,
+        880,
+        2040,
+        1752
+      ]
+    }
+  ],
+  "method": "column/row brightness profiles (>30/>60/>100) + edge zoom calibration; original pixels, no resize, no AI edit; 1px antialias retained, out-of-frame dark shadow excluded; batch3: per-cell >60 bright-pixel bbox including protruding top diamond ornament"
+}

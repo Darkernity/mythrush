@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#080e1c">
+  <title>Mythrush · Beastbound</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="proof.css">
+  <link rel="stylesheet" href="v2/style.css">
+</head>
+<body data-view="loading">
+<svg class="library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <defs>
+    <linearGradient id="metal" x2="0" y2="1"><stop stop-color="#fff6cf"/><stop offset=".56" stop-color="#efbd67"/><stop offset="1" stop-color="#9f5e2a"/></linearGradient>
+    <symbol id="crest" viewBox="0 0 52 48">
+      <path fill="url(#metal)" d="M26 0L33 9L26 17L19 9ZM0 4L19 14L26 22L33 14L52 4L43 18L31 23L47 20L38 30L31 30L26 44L21 30L14 30L5 20L21 23L9 18ZM15 2L16 9L10 6ZM37 2L42 6L36 9Z"/>
+      <path fill="#14111c" d="M26 26L31 25L26 36L21 25Z"/>
+    </symbol>
+    <symbol id="reload" viewBox="0 0 24 24">
+      <path d="M4 11a8.2 8.2 0 1 1 1.7 6.5M4 4.5V11h6.4" stroke="currentColor" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="packs" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M6 18L2 6L15 2L16 5"/><rect x="8" y="7" width="13" height="15" rx="2"/></g>
+      <path fill="currentColor" d="M14.5 9L18 14.5L14.5 20L11 14.5Z"/>
+    </symbol>
+    <symbol id="battle" viewBox="0 0 24 24">
+      <path fill="currentColor" d="M2 2L7 3L18 15L20 13L22 15L20 17L23 20L20 23L17 20L15 22L13 20L15 18L3 7ZM22 2L21 7L16 12L13 9L17 3ZM9 13L12 16L9 18L11 20L9 22L7 20L4 23L1 20L4 17L2 15L4 13L6 15Z"/>
+    </symbol>
+    <symbol id="claw" viewBox="0 0 40 40">
+      <path fill="currentColor" d="M1 25Q8 10 28 3L12 15L17 14ZM3 35Q13 15 37 5L16 22L21 21ZM13 37Q23 22 39 14L27 25L29 25Z"/>
+    </symbol>
+    <symbol id="choir" viewBox="0 0 40 40">
+      <path fill="currentColor" d="M0 16H22C32 16 27 5 22 9Q18 11 22 13Q14 14 17 8C20 1 33 4 31 13Q30 19 22 19H7ZM4 21H28C34 21 34 15 36 13C42 16 38 25 31 25H11ZM12 27H26Q34 28 30 34Q26 40 22 33Q28 35 26 31H19Z"/>
+    </symbol>
+    <symbol id="rain" viewBox="0 0 40 40">
+      <path fill="currentColor" d="M27 0L5 23H17L10 40L35 15H22ZM9 5L1 17L15 5ZM30 30L25 38L39 22Z"/>
+    </symbol>
+    <symbol id="life" viewBox="0 0 24 24">
+      <path fill="currentColor" d="M12 6L16 2H20L24 7L22 14L12 23L2 14L0 7L4 2H8Z"/>
+      <path fill="#fff" opacity=".65" d="M3 8L6 4H9L5 10Z"/>
+      <path fill="#000" opacity=".2" d="M12 23V16L24 7L22 14Z"/>
+    </symbol>
+    <symbol id="bite" viewBox="0 0 24 24">
+      <path fill="currentColor" d="M1 1L6 5H18L23 1L20 13L16 17L17 9L12 12L7 9L8 17L4 13ZM1 14L12 20L23 14L18 22L12 24L6 22Z"/>
+    </symbol>
+    <symbol id="spark" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0L15 9L24 12L15 15L12 24L9 15L0 12L9 9Z"/></symbol>
+    <symbol id="shield" viewBox="0 0 24 24"><path fill="currentColor" d="M12 1L22 5V11Q20 19 12 23Q4 19 2 11V5ZM12 5L6 7V11Q7 15 12 18Z"/></symbol>
+    <symbol id="proofMark" viewBox="0 0 24 24">
+      <path d="M12 2L21 5V11Q20 18 12 22Q4 18 3 11V5ZM8 11L11 14L16 8.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="external" viewBox="0 0 16 16">
+      <path d="M3 13L13 3M4 3H13V12" stroke="currentColor" stroke-width="2" fill="none"/>
+    </symbol>
+  </defs>
+</svg>
+<div id="world"></div>
+<main id="app"><h2>Awakening the beasts</h2></main>
+<section id="pack" hidden></section>
+<div id="stage" hidden><div id="casts"></div><canvas id="effects"></canvas></div>
+<div id="floaters"></div>
+<footer id="demoStatus"></footer>
+<dialog id="modal"></dialog>
+<output id="note" role="status"></output>
+<script src="../src/ledger.js"></script>
+<script src="../src/pact.js"></script>
+<script src="../src/snapshot.js"></script>
+<script src="cards.js"></script>
+<script src="roster.js"></script>
+<script src="instance-sample/instance.js"></script>
+<script src="instance-sample/frames.js"></script>
+<script src="v2/hash.js"></script>
+<script src="v2/market.js"></script>
+<script src="v2/engine.js"></script>
+<script src="v2/session.js"></script>
+<script src="v2/book.js"></script>
+<script src="v2/bot.js"></script>
+<script src="layout.js"></script>
+<script src="v2/bridge.js"></script>
+<script src="adapter.js"></script>
+<script src="v2/match-2.js"></script>
+<script src="proof.js"></script>
+<script src="model.js"></script>
+<script src="../fx-ult-b6/assets.js"></script>
+<script src="../fx-ult-b6/stage.js"></script>
+<script src="../fx-ult-b6/qinglong.js"></script>
+<script src="../fx-ult-b6/griffin.js"></script>
+<script src="../fx-ult-b6/yinglong.js"></script>
+<script src="../fx-ult-b6/baize.js"></script>
+<script src="atlas.js"></script>
+<script src="effects.js"></script>
+<script src="theater.js"></script>
+<script src="v2/pack.js"></script>
+<script src="v2/panels.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
