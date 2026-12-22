@@ -26,7 +26,7 @@ function packView({store,seed,button,print,icon,play,skip,enter,home,edge,lab}){
         <h2 class="ornament">The Beast Within</h2>
         <div class="seal"><img class="piece left" src="assets/seal.png" alt="Sealed pact"><img class="piece right" src="assets/seal.png" alt=""><img class="seam" src="assets/fracture.png" alt=""></div>
       </div>
-      <div class="pane" id="prizes">${C.map(c=>`<div aria-hidden="true" class="prize" id="prize${c.id}" style="--tone:${tier(c.id).color}">
+      <div class="pane" id="prizes">${P.pool.map(k=>C[k]).map(c=>`<div aria-hidden="true" class="prize" id="prize${c.id}" style="--tone:${tier(c.id).color}">
       ${print(c.id)}<div class="ribbon">${tier(c.id).name}<div>${icon('spark').repeat(1+P.roles[c.id].tier)}</div></div></div>`).join('')}
       <b id="new">New</b></div>
       <div class="pane" id="cores"><h2 class="ornament">Choose your core</h2><div class="hand">

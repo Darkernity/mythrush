@@ -182,8 +182,8 @@ test('round receipt ties final value, energy, prices and ghost orders to the act
   assert.match(B.verdict(g),/Beat \d+/)
 });
 
-const activeBase=[42,36,38,36,30,38,30,36,30,null,null,40,38,32,null,30,40,36,38,34,36,34];
-const endBase=[58,55,34,16,18,70,16,19,20,null,36,38,54,48,null,44,50,44,56,15,42,54];
+const activeBase=[42,36,38,36,30,38,30,36,30,null,null,40,38,32,null,30,40,36,38,34,36,34,36,32,36,38];
+const endBase=[58,55,34,16,18,70,16,19,20,null,36,38,54,48,null,44,50,44,56,15,42,54,60,50,44,34];
 for(const c of C)for(const kind of ['Skill','Ultimate']){
   test(pad(c.id)+' '+c.name+' · '+kind+' is a real cast with canonical payload',()=>{
     const id=c.id,ult=kind==='Ultimate',g=fight(id,5);
@@ -328,7 +328,7 @@ test('sole survivor tie breaks by energy then stable demo seed',()=>{
   own(g)[1].en=0;assert.equal(B.winner(g),1)
 });
 test('22 distinct fields, all change the next beat, not the cast beat',()=>{
-  assert.equal(new Set(B.fields.map(f=>f[0])).size,22);
+  assert.equal(new Set(B.fields.map(f=>f[0])).size,26);
   for(const c of C){
     const g=fight(c.id,5);opp(g)[1].shield=11;own(g)[1].hp=210;
     const first=cast(g);assert.equal(first.incoming,null);assert.equal(first.outgoing.id,c.id);
@@ -379,14 +379,15 @@ test('file save roundtrip keeps the tax book, low streak, collection and manual 
 test('expiring sale never leaves a partly filled roster unable to lock, seed 16',()=>{
   const g=B.create(16);
   while(g.sec<20)B.tick(g);
-  assert.equal(g.tape.sale,6);assert.equal(B.price(g,6),2);
+  const sale=g.tape.sale,salePrice=B.price(g,sale);
+  assert.equal(B.quote(g,sale).sale,1);
   B.buy(g,0,0);B.buy(g,0,0);B.ember(g,0);B.buy(g,0,17);
   let blocked=false;
   for(let i=0;i<8;i++){
     try{B.swap(g,0,0,1)}catch{blocked=true;break}
   }
   if(!blocked)assert.throws(()=>B.buy(g,0,9),/Reserve/);
-  const discounted=B.copy(g);assert.equal(B.buy(discounted,0,6).paid,2);
+  const discounted=B.copy(g);assert.equal(B.buy(discounted,0,sale).paid,salePrice);
   for(const game of [g,discounted]){
     B.prepare(game);B.start(game);
     assert.equal(game.phase,'battle');assert.equal(B.ids(game.sides[0].team).length,4)
@@ -418,7 +419,7 @@ test('3,000 markets lock after last-second fusions, Ember and repeated swaps dur
 });
 
 test('22 complete playable records with original media paths and elemental ring',()=>{
-  assert.equal(C.length,22);
+  assert.equal(C.length,26);
   for(const [i,c] of C.entries()){
     assert.equal(c.id,i);
     for(const k of ['name','cn','element','court','role','tier','file','hp','atk','speed','cost_g','supply','basic','active','cd','skill','passive','ultimate','ult','cost','partners','fusion','statuses','myth_basis','source','apex_and_counter','fx','reveal']){
@@ -433,12 +434,13 @@ test('22 complete playable records with original media paths and elemental ring'
     if(i>=18)for(const [k,v] of Object.entries(require('../static-pact/wave4.json')[i-18]))assert.deepEqual(c[k],v)
   }
   assert.deepEqual(C.slice(18).map(c=>[c.file,c.width,c.height]),[
-    ['griffin.jpg',1105,1423],['yinglong.jpg',1064,1478],['hraesvelgr.jpg',910,1179],['baize.jpg',1064,1479]])
+    ['griffin.jpg',1105,1423],['yinglong.jpg',1064,1478],['hraesvelgr.jpg',910,1179],['baize.jpg',1064,1479],
+    ['phoenix.png',1064,1479],['chimera.png',1064,1478],['unicorn.png',1064,1479],['leviathan.png',1105,1423]])
 });
 test('new seals reachable by weighted tickets and by demo seeds. Five legal pity cores',()=>{
   const frequencies=C.map(()=>0);
   for(let t=0;t<P.tickets;t++)frequencies[P.roll(t)]++;
-  for(const c of C)assert.equal(frequencies[c.id],P.tiers[P.roles[c.id].tier].weight);
+  for(const c of C)assert.equal(frequencies[c.id],P.pool.includes(c.id)?P.tiers[P.roles[c.id].tier].weight:0);
   assert.throws(()=>P.roll(P.tickets));
   for(const [k,seed] of [6,53,337,59].entries())assert.equal(B.draw(P.fresh(),seed).pin,18+k);
   let a=P.fresh();
@@ -464,7 +466,7 @@ test('7,315 stable ranks. An old local save and a real 18-card BP2 ghost still l
   const upgraded=B.restore(JSON.stringify({book,archive}));
   assert.deepEqual(upgraded.archive,archive);
   for(const key of ['counts','wins','picks','heat'])assert.deepEqual(upgraded.book[key].slice(0,book[key].length),book[key]);
-  assert.equal(L.N,7315);
+  assert.equal(L.N,14950);
   for(let n=0;n<L.N;n++){
     assert.equal(L.rank(L.unrank(n)),n);
     if(n<old.N)assert.deepEqual(L.unrank(n),old.unrank(n))
@@ -473,7 +475,7 @@ test('7,315 stable ranks. An old local save and a real 18-card BP2 ghost still l
   assert.equal(B.readGhost(raw).pool,18);
   assert.throws(()=>B.readGhost(raw.trim()+'X'));
   const game=B.auto(7),v=B.readGhost(B.ghost(game));
-  assert.equal(v.pool,22);assert.ok(v.teams.flat(2).some(([id])=>id>=18));
+  assert.equal(v.pool,26);assert.ok(v.teams.flat(2).some(([id])=>id>=18));
   assert.deepEqual(v.teams,game.sides.map(p=>p.orders));assert.deepEqual(v.deep,game.log.map(l=>l.orders.map(a=>!!a.deep)))
 });
 test('shared draft price, heat, sale, bonded and every Echo Tax bracket reach all four',()=>{
@@ -597,7 +599,7 @@ test('simulation assertions for all ordered profiles, new vs old and 72 single s
   assert.ok(m.matrix[7].wins<before.matrix[7].wins&&m.matrix[15].wins>before.matrix[15].wins);
   const answers=counters();assert.equal(answers.length,m.names.length);
   for(const {name,rows,best} of answers){
-    assert.equal(rows.length,72);assert.ok(best.played===6&&best.wins>3&&best.margin>0,name);
+    assert.equal(rows.length,88);assert.ok(best.played===6&&best.wins>3&&best.margin>0,name);
     assert.equal(best.candidate.filter((id,i)=>id!==[0,1,7,5][i]).length,1)
   }
   const saved=require('../static-pact/evidence/matrix.json');

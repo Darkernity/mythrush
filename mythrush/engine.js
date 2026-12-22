@@ -45,7 +45,8 @@ const Blitz = ((C, {L,P}, F) => {
     ['Jade mist','shield',8],['North wall','shield',10],['Undertide','slow',3],
     ['Cinderfall','burn',6],['Hunter stars','hit',7],['Headwaters','heal',9],
     ['Bronze night','pierce',8],['Wing storm','speed',5],['Gold road','hit',6],
-    ['Gold ridge','ridge',6],['Dam breach','flood',4],['Polar gale','gale',3],['Moon atlas','map',4]
+    ['Gold ridge','ridge',6],['Dam breach','flood',4],['Polar gale','gale',3],['Moon atlas','map',4],
+    ['Phoenix ash','burn',5],['Serpent mire','poison',4],['First meadow','shield',6],['Abyssal pressure','hit',4]
   ];
   const wet=field=>[3,7,11,14,19].includes(field?.id);
   function waterLevel(unit,order,field,extra=0){
@@ -369,7 +370,7 @@ const Blitz = ((C, {L,P}, F) => {
     if(kind==='Ultimate'){
       if([3,6,7,8,19].includes(id)){slots=all;rule='All foes'}
       if([9,14].includes(id)){slots=friends;side=s;rule='All allies'}
-      if([2,11].includes(id)){slots=[0,1];rule='Front row'}
+      if([2,11,25].includes(id)){slots=[0,1];rule='Front row'}
       if(id===17||id===20){slots=[i%2,i%2+2];rule='Entire lane'}
       if(id===1){slots=[p.mirror?.slot??i];rule='Reflected slot'}
       if(id===16){
@@ -445,6 +446,7 @@ const Blitz = ((C, {L,P}, F) => {
     if(id===12&&g.lit[i]&&kind==='Skill')n+=3;
     if(id===17&&alive(t[i^1])&&element(t[i^1])==='Fire')n+=2;
     if(id===20&&g.field?.s===1-s)n+=2;
+    if(id===22&&u.hp*2<=u.max)n+=2;
     if(u.drag===g.round)n-=3;
     if(u.para)n-=4;
     if(p.haste>g.beat)n+=2;
@@ -631,7 +633,7 @@ const Blitz = ((C, {L,P}, F) => {
           if(v.armor)add('Exposed',6);
           if(v.id===2&&!g.lit[slot]&&strike)add('Rime',-6);
           if(v.id===7&&single&&v.hp*2<=v.max)add('Closed Sea',-6);
-          if(v.id===11&&!g.lit[slot]&&skill)add('Black Ink',-8);
+          if((v.id===11||v.id===25)&&!g.lit[slot]&&skill)add('Black Ink',-8);
           if(v.id===16&&strike&&speeds[f]>=speeds[s])add('Cloud Step',-6)
           if(slot>=2&&e[slot-2].id===4&&alive(e[slot-2]))add('Gate Duty',has(e,5)?-14:-10)
         }
@@ -671,7 +673,7 @@ const Blitz = ((C, {L,P}, F) => {
           case 1:{
             const cap=partner(9)?48:base;
             hit(i,Math.min(cap,alive(t[i+1])?attack(g,t,i+1):attack(g,t,i)));
-            if(enemy.id!==1){enemy.confuse=2;record(f,i,'Confuse',1)}
+            if(![1,24].includes(enemy.id)){enemy.confuse=2;record(f,i,'Confuse',1)}
             if(partner(9))sh(s,t.indexOf(partner(9)),10);
             break
           }
@@ -737,7 +739,18 @@ const Blitz = ((C, {L,P}, F) => {
           case 18:hit(i,base);sh(s,i^2,tuning.watchWard);break;
           case 19:hit(i,base);drought=f;record(f,i,'Drought',1);break;
           case 20:hit(i,base,incoming?.s===f?tuning.gust:0);break;
-          case 21:hit(i,base);dispelControl(s,false);break
+          case 21:hit(i,base);dispelControl(s,false);break;
+          case 22:{
+            hit(i,base);
+            if(u.hp*2<=u.max)heal(s,i,12);
+            if(partner(12)){energy(partner(12),1);record(s,t.indexOf(partner(12)),'Twin Flames',1)}
+            break
+          }
+          case 23:
+            hit(i,base);hit(i===3?2:i+1,8,0,false);
+            dot(f,i,"poison",2+Number(!!partner(8)),6,id);break;
+          case 24:hit(i,base);dispelControl(s,false);break;
+          case 25:hit(i,base);dot(f,i,'vortex',2,5,id);break
         }
       }else if(ult){
         const base=c.finisher;
@@ -785,7 +798,19 @@ const Blitz = ((C, {L,P}, F) => {
           case 18:hit(i,base);sh(s,i^2,tuning.cragsWard);break;
           case 19:group(base,water*tuning.breach);record(s,i,'Release',water);break;
           case 20:for(const k of [i%2,i%2+2])hit(k,base[Number(k>=2)],0,false);break;
-          case 21:hit(i,base);dispelControl(s,true);break
+          case 21:hit(i,base);dispelControl(s,true);break;
+          case 22:
+            hit(i,base,u.hp<=30?14:0);dot(f,i,'burn',2,5,id);break;
+          case 23:hit(i,base,Math.min(18,stacks(enemy,'poison')*6));break;
+          case 24:{
+            hit(i,base);const k=low(t);
+            if(k>=0)heal(s,k,18);
+            if(partner(9))allies((v,j)=>sh(s,j,6));
+            break
+          }
+          case 25:
+            for(const k of [0,1]){hit(k,base,0,false);dot(f,k,'vortex',2,5,id)}
+            if(partner(11))for(const k of [2,3])hit(k,14,0,false);break
         }
       }
       if(counter)energy(u,1);

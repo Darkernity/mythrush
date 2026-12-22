@@ -35,7 +35,7 @@ test('raw hits, gate loss, applied shield, absorbed shield, HP, ticks and blocke
 })
 test('edited display rows retain identity, cost, CD, stats and source assets on all 22',()=>{
  const old=require('../static-pact/cards')
- for(const c of C){
+ for(const c of C.slice(0,22)){
    for(const k of ['name','width','height','file','tier','element','cost_g','cost','speed','hp','atk','supply','cd','basic','skill','ult','fusion'])
      assert.equal(c[k],old[c.id][k])
    assert.equal(c.active.split('|')[1],'CD'+c.cd)
@@ -82,7 +82,7 @@ test('legacy profile read promotes an 18-card book without changing its storage 
  const s=storage(),v=JSON.stringify({book:require('../src/ledger').seed(),archive:P.fresh()})
  s.setItem('blitz.static.1',v)
  const a=R.profile(()=>s)
- assert.equal(a.data.book.counts.length,7315)
+ assert.equal(a.data.book.counts.length,14950)
  a.claim(53);assert.equal(s.getItem('blitz.static.1'),v)
 })
 test('early lock equals every public tick through 35 including Hoarder and Counter',()=>{
@@ -151,9 +151,9 @@ test('no external transport or fake randomness in pending adapters',async()=>{
  assert.deepEqual(adapter.status,{ER:'PENDING',VRF:'PENDING'})
 })
 test('66 FX anchors, durations, specific identities and readable local atlases',()=>{
- assert.equal(FX.length,22)
- assert.equal(new Set(FX.map(r=>r.route)).size,22)
- assert.equal(new Set(FX.map(r=>r.shot)).size,22)
+ assert.equal(FX.length,26)
+ assert.equal(new Set(FX.map(r=>r.route)).size,26)
+ assert.equal(new Set(FX.map(r=>r.shot)).size,26)
  for(const r of FX){
    assert(r.times[0]<r.times[1]&&r.times[1]<r.times[2]&&r.times[2]>=1600&&r.times[2]<=2200)
    assert.equal(r.points.length,3)

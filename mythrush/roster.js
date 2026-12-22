@@ -49,7 +49,7 @@ const PactRoster=((C,legacy,seal)=>{
       }
     }
   }
-  const featured=[0,1,7,5],priority=[0,10,18,20,21,1,4,3,2,8,11,7,6,9,14,13,16,12,15,17,19,5];
+  const featured=[0,1,7,5],priority=[0,10,18,20,21,1,4,3,2,8,11,7,6,9,14,13,16,12,15,17,19,5,22,23,24,25];
   function hot(book){
     const peak=Math.max(...book.counts);
     if(!peak)return featured.slice();
@@ -72,14 +72,19 @@ const PactRoster=((C,legacy,seal)=>{
   const L={N,size,cap:legacy.cap,rank,unrank,extend,blank,seed,clone,check,mark,tax:legacy.tax,league:legacy.league,hot};
   const roles=C.map(c=>seal.roles[c.id]||{role:c.role,passive:c.passive.split('|')[0],when:c.power_and_cost,
     want:c.want,tier:seal.tiers.findIndex(t=>t.name===c.tier)});
-  const tickets=roles.reduce((n,r)=>n+seal.tiers[r.tier].weight,0);
+  // The seal pool stays the launch roster of 22 beasts: its 2,310 tickets are
+  // bound to the devnet pack recorded in the verified proof. Beasts 22+ join
+  // the draft market, the catalogue and the shared print pool instead; their
+  // roles above still resolve tier, want and passive for battle and display.
+  const POOL=22,pool=C.slice(0,POOL).map(c=>c.id);
+  const tickets=roles.slice(0,POOL).reduce((n,r)=>n+seal.tiers[r.tier].weight,0);
   const tiers=seal.tiers.map((t,i)=>{
-    const ids=C.filter(c=>roles[c.id].tier===i).map(c=>c.id);
+    const ids=pool.filter(id=>roles[id].tier===i);
     return {...t,ids,chance:+(100*ids.length*t.weight/tickets).toFixed(2)}
   });
   function roll(ticket){
     if(!Number.isInteger(ticket)||ticket<0||ticket>=tickets)throw Error('Invalid seal');
-    for(const [id,r] of roles.entries())if((ticket-=tiers[r.tier].weight)<0)return id
+    for(const id of pool)if((ticket-=tiers[roles[id].tier].weight)<0)return id
   }
   function archive(item){
     if(!item||!Number.isSafeInteger(item.seals)||item.seals<0||!Array.isArray(item.pulls)||
@@ -89,7 +94,7 @@ const PactRoster=((C,legacy,seal)=>{
     return item
   }
   // Favor missing cores that complete an owned partner, then missing high tiers.
-  const high=C.filter(c=>roles[c.id].tier>=2);
+  const high=pool.map(id=>C[id]).filter(c=>roles[c.id].tier>=2);
   function pity(book,seed){
     const seen=new Set(book.pulls.map(p=>p.id));
     const score=c=>Number(!seen.has(c.id))*2+Number(c.partners.split(';')[0].split(',').some(i=>seen.has(+i)));
@@ -105,6 +110,6 @@ const PactRoster=((C,legacy,seal)=>{
     const pull={id,tier,pity:forced,ticket:forced?null:ticket,pool:tickets};
     return {...book,seals:book.seals-1,misses:tier>=2?0:book.misses+1,pulls:[...book.pulls,pull],pin:id}
   }
-  return {L,P:{marks:seal.marks,roles,tiers,tickets,roll,fresh:seal.fresh,archive,pity,draw}}
+  return {L,P:{marks:seal.marks,roles,tiers,tickets,roll,fresh:seal.fresh,archive,pity,draw,pool}}
 })(...(typeof module==='undefined'?[Bestiary,Echo,Pact]:[require('./cards'),require('../src/ledger'),require('../src/pact')]));
 if(typeof module!=='undefined')module.exports=PactRoster;

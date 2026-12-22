@@ -1,10 +1,4 @@
 {
-  "base": [
-    0,
-    1,
-    7,
-    5
-  ],
   "answers": [
     {
       "name": "A Star",
@@ -47,6 +41,19 @@
           "played": 6,
           "wins": 6,
           "margin": 490
+        },
+        {
+          "slot": 1,
+          "id": 25,
+          "candidate": [
+            0,
+            25,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 6,
+          "margin": 401
         },
         {
           "slot": 1,
@@ -99,6 +106,19 @@
           "played": 6,
           "wins": 4,
           "margin": 238
+        },
+        {
+          "slot": 1,
+          "id": 22,
+          "candidate": [
+            0,
+            22,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 4,
+          "margin": 193
         },
         {
           "slot": 1,
@@ -257,6 +277,19 @@
           "margin": -186
         },
         {
+          "slot": 1,
+          "id": 24,
+          "candidate": [
+            0,
+            24,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 2,
+          "margin": -194
+        },
+        {
           "slot": 3,
           "id": 16,
           "candidate": [
@@ -401,6 +434,32 @@
         },
         {
           "slot": 0,
+          "id": 25,
+          "candidate": [
+            25,
+            1,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -591
+        },
+        {
+          "slot": 0,
+          "id": 24,
+          "candidate": [
+            24,
+            1,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -621
+        },
+        {
+          "slot": 0,
           "id": 20,
           "candidate": [
             20,
@@ -424,6 +483,19 @@
           "played": 6,
           "wins": 0,
           "margin": -706
+        },
+        {
+          "slot": 1,
+          "id": 23,
+          "candidate": [
+            0,
+            23,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -711
         },
         {
           "slot": 0,
@@ -453,6 +525,32 @@
         },
         {
           "slot": 3,
+          "id": 25,
+          "candidate": [
+            0,
+            1,
+            7,
+            25
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -769
+        },
+        {
+          "slot": 0,
+          "id": 23,
+          "candidate": [
+            23,
+            1,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -776
+        },
+        {
+          "slot": 3,
           "id": 4,
           "candidate": [
             0,
@@ -463,6 +561,19 @@
           "played": 6,
           "wins": 0,
           "margin": -786
+        },
+        {
+          "slot": 0,
+          "id": 22,
+          "candidate": [
+            22,
+            1,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -787
         },
         {
           "slot": 3,
@@ -541,6 +652,19 @@
           "played": 6,
           "wins": 0,
           "margin": -928
+        },
+        {
+          "slot": 3,
+          "id": 23,
+          "candidate": [
+            0,
+            1,
+            7,
+            23
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -960
         },
         {
           "slot": 1,
@@ -647,6 +771,19 @@
           "margin": -1049
         },
         {
+          "slot": 3,
+          "id": 22,
+          "candidate": [
+            0,
+            1,
+            7,
+            22
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -1060
+        },
+        {
           "slot": 0,
           "id": 15,
           "candidate": [
@@ -658,6 +795,19 @@
           "played": 6,
           "wins": 0,
           "margin": -1082
+        },
+        {
+          "slot": 3,
+          "id": 24,
+          "candidate": [
+            0,
+            1,
+            7,
+            24
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -1085
         },
         {
           "slot": 3,
@@ -725,6 +875,19 @@
           "margin": -1152
         },
         {
+          "slot": 2,
+          "id": 23,
+          "candidate": [
+            0,
+            1,
+            23,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -1159
+        },
+        {
           "slot": 3,
           "id": 17,
           "candidate": [
@@ -736,6 +899,19 @@
           "played": 6,
           "wins": 0,
           "margin": -1170
+        },
+        {
+          "slot": 2,
+          "id": 25,
+          "candidate": [
+            0,
+            1,
+            25,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -1186
         },
         {
           "slot": 2,
@@ -775,6 +951,19 @@
           "played": 6,
           "wins": 0,
           "margin": -1221
+        },
+        {
+          "slot": 2,
+          "id": 22,
+          "candidate": [
+            0,
+            1,
+            22,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -1270
         },
         {
           "slot": 2,
@@ -879,6 +1068,19 @@
           "played": 6,
           "wins": 0,
           "margin": -1360
+        },
+        {
+          "slot": 2,
+          "id": 24,
+          "candidate": [
+            0,
+            1,
+            24,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -1369
         },
         {
           "slot": 2,
@@ -990,6 +1192,19 @@
           "margin": 885
         },
         {
+          "slot": 1,
+          "id": 25,
+          "candidate": [
+            0,
+            25,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 6,
+          "margin": 841
+        },
+        {
           "slot": 0,
           "id": 4,
           "candidate": [
@@ -1040,6 +1255,19 @@
           "played": 6,
           "wins": 6,
           "margin": 507
+        },
+        {
+          "slot": 0,
+          "id": 25,
+          "candidate": [
+            25,
+            1,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 6,
+          "margin": 438
         },
         {
           "slot": 1,
@@ -1170,6 +1398,32 @@
           "played": 6,
           "wins": 5,
           "margin": 263
+        },
+        {
+          "slot": 1,
+          "id": 23,
+          "candidate": [
+            0,
+            23,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 5,
+          "margin": 253
+        },
+        {
+          "slot": 1,
+          "id": 22,
+          "candidate": [
+            0,
+            22,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 5,
+          "margin": 82
         },
         {
           "slot": 1,
@@ -1329,6 +1583,19 @@
         },
         {
           "slot": 3,
+          "id": 24,
+          "candidate": [
+            0,
+            1,
+            7,
+            24
+          ],
+          "played": 6,
+          "wins": 3,
+          "margin": 16
+        },
+        {
+          "slot": 3,
           "id": 10,
           "candidate": [
             0,
@@ -1445,6 +1712,58 @@
           "margin": -61
         },
         {
+          "slot": 0,
+          "id": 22,
+          "candidate": [
+            22,
+            1,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 2,
+          "margin": -76
+        },
+        {
+          "slot": 3,
+          "id": 23,
+          "candidate": [
+            0,
+            1,
+            7,
+            23
+          ],
+          "played": 6,
+          "wins": 2,
+          "margin": -91
+        },
+        {
+          "slot": 0,
+          "id": 23,
+          "candidate": [
+            23,
+            1,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 2,
+          "margin": -161
+        },
+        {
+          "slot": 2,
+          "id": 24,
+          "candidate": [
+            0,
+            1,
+            24,
+            5
+          ],
+          "played": 6,
+          "wins": 2,
+          "margin": -408
+        },
+        {
           "slot": 3,
           "id": 18,
           "candidate": [
@@ -1456,6 +1775,19 @@
           "played": 6,
           "wins": 1,
           "margin": -57
+        },
+        {
+          "slot": 3,
+          "id": 22,
+          "candidate": [
+            0,
+            1,
+            7,
+            22
+          ],
+          "played": 6,
+          "wins": 1,
+          "margin": -215
         },
         {
           "slot": 3,
@@ -1560,6 +1892,19 @@
           "played": 6,
           "wins": 0,
           "margin": -312
+        },
+        {
+          "slot": 3,
+          "id": 25,
+          "candidate": [
+            0,
+            1,
+            7,
+            25
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -349
         },
         {
           "slot": 3,
@@ -1680,6 +2025,19 @@
         },
         {
           "slot": 2,
+          "id": 25,
+          "candidate": [
+            0,
+            1,
+            25,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -558
+        },
+        {
+          "slot": 2,
           "id": 20,
           "candidate": [
             0,
@@ -1731,6 +2089,19 @@
           "margin": -599
         },
         {
+          "slot": 0,
+          "id": 24,
+          "candidate": [
+            24,
+            1,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -625
+        },
+        {
           "slot": 3,
           "id": 2,
           "candidate": [
@@ -1742,6 +2113,19 @@
           "played": 6,
           "wins": 0,
           "margin": -691
+        },
+        {
+          "slot": 1,
+          "id": 24,
+          "candidate": [
+            0,
+            24,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -726
         },
         {
           "slot": 2,
@@ -1783,6 +2167,19 @@
           "margin": -816
         },
         {
+          "slot": 2,
+          "id": 22,
+          "candidate": [
+            0,
+            1,
+            22,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -850
+        },
+        {
           "slot": 0,
           "id": 20,
           "candidate": [
@@ -1794,6 +2191,19 @@
           "played": 6,
           "wins": 0,
           "margin": -860
+        },
+        {
+          "slot": 2,
+          "id": 23,
+          "candidate": [
+            0,
+            1,
+            23,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -864
         },
         {
           "slot": 2,
@@ -1971,6 +2381,19 @@
         },
         {
           "slot": 1,
+          "id": 25,
+          "candidate": [
+            0,
+            25,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 5,
+          "margin": 1057
+        },
+        {
+          "slot": 1,
           "id": 3,
           "candidate": [
             0,
@@ -2020,6 +2443,19 @@
           "played": 6,
           "wins": 5,
           "margin": 244
+        },
+        {
+          "slot": 3,
+          "id": 25,
+          "candidate": [
+            0,
+            1,
+            7,
+            25
+          ],
+          "played": 6,
+          "wins": 5,
+          "margin": 200
         },
         {
           "slot": 3,
@@ -2282,6 +2718,19 @@
           "margin": -216
         },
         {
+          "slot": 1,
+          "id": 24,
+          "candidate": [
+            0,
+            24,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 2,
+          "margin": -378
+        },
+        {
           "slot": 0,
           "id": 18,
           "candidate": [
@@ -2321,6 +2770,19 @@
           "margin": -458
         },
         {
+          "slot": 0,
+          "id": 24,
+          "candidate": [
+            24,
+            1,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 2,
+          "margin": -494
+        },
+        {
           "slot": 1,
           "id": 13,
           "candidate": [
@@ -2332,6 +2794,32 @@
           "played": 6,
           "wins": 1,
           "margin": 165
+        },
+        {
+          "slot": 1,
+          "id": 23,
+          "candidate": [
+            0,
+            23,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 1,
+          "margin": -16
+        },
+        {
+          "slot": 3,
+          "id": 22,
+          "candidate": [
+            0,
+            1,
+            7,
+            22
+          ],
+          "played": 6,
+          "wins": 1,
+          "margin": -33
         },
         {
           "slot": 3,
@@ -2358,6 +2846,19 @@
           "played": 6,
           "wins": 1,
           "margin": -196
+        },
+        {
+          "slot": 2,
+          "id": 22,
+          "candidate": [
+            0,
+            1,
+            22,
+            5
+          ],
+          "played": 6,
+          "wins": 1,
+          "margin": -234
         },
         {
           "slot": 2,
@@ -2412,6 +2913,19 @@
           "margin": -358
         },
         {
+          "slot": 3,
+          "id": 24,
+          "candidate": [
+            0,
+            1,
+            7,
+            24
+          ],
+          "played": 6,
+          "wins": 1,
+          "margin": -382
+        },
+        {
           "slot": 2,
           "id": 19,
           "candidate": [
@@ -2436,6 +2950,32 @@
           "played": 6,
           "wins": 1,
           "margin": -413
+        },
+        {
+          "slot": 0,
+          "id": 23,
+          "candidate": [
+            23,
+            1,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 1,
+          "margin": -443
+        },
+        {
+          "slot": 1,
+          "id": 22,
+          "candidate": [
+            0,
+            22,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 1,
+          "margin": -553
         },
         {
           "slot": 2,
@@ -2556,6 +3096,19 @@
         },
         {
           "slot": 0,
+          "id": 25,
+          "candidate": [
+            25,
+            1,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -329
+        },
+        {
+          "slot": 0,
           "id": 17,
           "candidate": [
             17,
@@ -2581,6 +3134,19 @@
           "margin": -419
         },
         {
+          "slot": 3,
+          "id": 23,
+          "candidate": [
+            0,
+            1,
+            7,
+            23
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -439
+        },
+        {
           "slot": 0,
           "id": 11,
           "candidate": [
@@ -2592,6 +3158,19 @@
           "played": 6,
           "wins": 0,
           "margin": -445
+        },
+        {
+          "slot": 0,
+          "id": 22,
+          "candidate": [
+            22,
+            1,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -487
         },
         {
           "slot": 3,
@@ -2633,6 +3212,19 @@
           "margin": -593
         },
         {
+          "slot": 2,
+          "id": 25,
+          "candidate": [
+            0,
+            1,
+            25,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -600
+        },
+        {
           "slot": 3,
           "id": 10,
           "candidate": [
@@ -2670,6 +3262,19 @@
           "played": 6,
           "wins": 0,
           "margin": -635
+        },
+        {
+          "slot": 2,
+          "id": 23,
+          "candidate": [
+            0,
+            1,
+            23,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -646
         },
         {
           "slot": 0,
@@ -2826,6 +3431,19 @@
           "played": 6,
           "wins": 0,
           "margin": -970
+        },
+        {
+          "slot": 2,
+          "id": 24,
+          "candidate": [
+            0,
+            1,
+            24,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -1028
         },
         {
           "slot": 2,
@@ -3041,6 +3659,19 @@
           "margin": -273
         },
         {
+          "slot": 0,
+          "id": 24,
+          "candidate": [
+            24,
+            1,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 2,
+          "margin": -332
+        },
+        {
           "slot": 2,
           "id": 9,
           "candidate": [
@@ -3078,6 +3709,32 @@
           "played": 6,
           "wins": 2,
           "margin": -355
+        },
+        {
+          "slot": 0,
+          "id": 23,
+          "candidate": [
+            23,
+            1,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 2,
+          "margin": -421
+        },
+        {
+          "slot": 1,
+          "id": 22,
+          "candidate": [
+            0,
+            22,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 2,
+          "margin": -494
         },
         {
           "slot": 0,
@@ -3143,6 +3800,19 @@
           "played": 6,
           "wins": 1,
           "margin": -241
+        },
+        {
+          "slot": 3,
+          "id": 25,
+          "candidate": [
+            0,
+            1,
+            7,
+            25
+          ],
+          "played": 6,
+          "wins": 1,
+          "margin": -333
         },
         {
           "slot": 0,
@@ -3275,6 +3945,19 @@
           "margin": -613
         },
         {
+          "slot": 0,
+          "id": 22,
+          "candidate": [
+            22,
+            1,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -657
+        },
+        {
           "slot": 2,
           "id": 14,
           "candidate": [
@@ -3340,6 +4023,19 @@
           "margin": -778
         },
         {
+          "slot": 0,
+          "id": 25,
+          "candidate": [
+            25,
+            1,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -784
+        },
+        {
           "slot": 3,
           "id": 4,
           "candidate": [
@@ -3379,6 +4075,19 @@
           "margin": -838
         },
         {
+          "slot": 1,
+          "id": 25,
+          "candidate": [
+            0,
+            25,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -898
+        },
+        {
           "slot": 3,
           "id": 17,
           "candidate": [
@@ -3390,6 +4099,32 @@
           "played": 6,
           "wins": 0,
           "margin": -905
+        },
+        {
+          "slot": 3,
+          "id": 23,
+          "candidate": [
+            0,
+            1,
+            7,
+            23
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -907
+        },
+        {
+          "slot": 3,
+          "id": 24,
+          "candidate": [
+            0,
+            1,
+            7,
+            24
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -911
         },
         {
           "slot": 3,
@@ -3442,6 +4177,19 @@
           "played": 6,
           "wins": 0,
           "margin": -941
+        },
+        {
+          "slot": 3,
+          "id": 22,
+          "candidate": [
+            0,
+            1,
+            7,
+            22
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -942
         },
         {
           "slot": 3,
@@ -3601,6 +4349,19 @@
         },
         {
           "slot": 1,
+          "id": 23,
+          "candidate": [
+            0,
+            23,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -1230
+        },
+        {
+          "slot": 1,
           "id": 21,
           "candidate": [
             0,
@@ -3666,6 +4427,32 @@
         },
         {
           "slot": 2,
+          "id": 25,
+          "candidate": [
+            0,
+            1,
+            25,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -1382
+        },
+        {
+          "slot": 2,
+          "id": 23,
+          "candidate": [
+            0,
+            1,
+            23,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -1471
+        },
+        {
+          "slot": 2,
           "id": 15,
           "candidate": [
             0,
@@ -3676,6 +4463,19 @@
           "played": 6,
           "wins": 0,
           "margin": -1483
+        },
+        {
+          "slot": 2,
+          "id": 22,
+          "candidate": [
+            0,
+            1,
+            22,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -1493
         },
         {
           "slot": 2,
@@ -3770,6 +4570,19 @@
         },
         {
           "slot": 2,
+          "id": 24,
+          "candidate": [
+            0,
+            1,
+            24,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -1683
+        },
+        {
+          "slot": 2,
           "id": 13,
           "candidate": [
             0,
@@ -3793,6 +4606,19 @@
           "played": 6,
           "wins": 0,
           "margin": -1798
+        },
+        {
+          "slot": 1,
+          "id": 24,
+          "candidate": [
+            0,
+            24,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -1801
         },
         {
           "slot": 2,
@@ -3879,6 +4705,19 @@
         },
         {
           "slot": 1,
+          "id": 23,
+          "candidate": [
+            0,
+            23,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 6,
+          "margin": 1862
+        },
+        {
+          "slot": 1,
           "id": 15,
           "candidate": [
             0,
@@ -3941,6 +4780,19 @@
           "played": 6,
           "wins": 6,
           "margin": 1437
+        },
+        {
+          "slot": 3,
+          "id": 23,
+          "candidate": [
+            0,
+            1,
+            7,
+            23
+          ],
+          "played": 6,
+          "wins": 6,
+          "margin": 1359
         },
         {
           "slot": 3,
@@ -4138,6 +4990,19 @@
           "margin": 1029
         },
         {
+          "slot": 0,
+          "id": 22,
+          "candidate": [
+            22,
+            1,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 6,
+          "margin": 1012
+        },
+        {
           "slot": 3,
           "id": 21,
           "candidate": [
@@ -4149,6 +5014,19 @@
           "played": 6,
           "wins": 6,
           "margin": 1009
+        },
+        {
+          "slot": 3,
+          "id": 25,
+          "candidate": [
+            0,
+            1,
+            7,
+            25
+          ],
+          "played": 6,
+          "wins": 6,
+          "margin": 997
         },
         {
           "slot": 3,
@@ -4178,6 +5056,32 @@
         },
         {
           "slot": 3,
+          "id": 22,
+          "candidate": [
+            0,
+            1,
+            7,
+            22
+          ],
+          "played": 6,
+          "wins": 6,
+          "margin": 953
+        },
+        {
+          "slot": 2,
+          "id": 25,
+          "candidate": [
+            0,
+            1,
+            25,
+            5
+          ],
+          "played": 6,
+          "wins": 6,
+          "margin": 938
+        },
+        {
+          "slot": 3,
           "id": 8,
           "candidate": [
             0,
@@ -4188,6 +5092,19 @@
           "played": 6,
           "wins": 6,
           "margin": 935
+        },
+        {
+          "slot": 3,
+          "id": 24,
+          "candidate": [
+            0,
+            1,
+            7,
+            24
+          ],
+          "played": 6,
+          "wins": 6,
+          "margin": 924
         },
         {
           "slot": 2,
@@ -4292,6 +5209,19 @@
           "played": 6,
           "wins": 6,
           "margin": 717
+        },
+        {
+          "slot": 1,
+          "id": 25,
+          "candidate": [
+            0,
+            25,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 6,
+          "margin": 691
         },
         {
           "slot": 3,
@@ -4424,6 +5354,19 @@
           "margin": 536
         },
         {
+          "slot": 0,
+          "id": 23,
+          "candidate": [
+            23,
+            1,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 6,
+          "margin": 482
+        },
+        {
           "slot": 2,
           "id": 10,
           "candidate": [
@@ -4487,6 +5430,32 @@
           "played": 6,
           "wins": 6,
           "margin": 361
+        },
+        {
+          "slot": 2,
+          "id": 23,
+          "candidate": [
+            0,
+            1,
+            23,
+            5
+          ],
+          "played": 6,
+          "wins": 6,
+          "margin": 303
+        },
+        {
+          "slot": 2,
+          "id": 22,
+          "candidate": [
+            0,
+            1,
+            22,
+            5
+          ],
+          "played": 6,
+          "wins": 6,
+          "margin": 270
         },
         {
           "slot": 2,
@@ -4554,6 +5523,19 @@
           "margin": 487
         },
         {
+          "slot": 1,
+          "id": 24,
+          "candidate": [
+            0,
+            24,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 5,
+          "margin": 483
+        },
+        {
           "slot": 2,
           "id": 17,
           "candidate": [
@@ -4565,6 +5547,19 @@
           "played": 6,
           "wins": 5,
           "margin": 425
+        },
+        {
+          "slot": 0,
+          "id": 24,
+          "candidate": [
+            24,
+            1,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 5,
+          "margin": 409
         },
         {
           "slot": 2,
@@ -4684,6 +5679,19 @@
           "margin": 214
         },
         {
+          "slot": 1,
+          "id": 22,
+          "candidate": [
+            0,
+            22,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 3,
+          "margin": 147
+        },
+        {
           "slot": 2,
           "id": 13,
           "candidate": [
@@ -4695,6 +5703,19 @@
           "played": 6,
           "wins": 3,
           "margin": 144
+        },
+        {
+          "slot": 2,
+          "id": 24,
+          "candidate": [
+            0,
+            1,
+            24,
+            5
+          ],
+          "played": 6,
+          "wins": 3,
+          "margin": 108
         },
         {
           "slot": 0,
@@ -4760,6 +5781,19 @@
           "played": 6,
           "wins": 3,
           "margin": -31
+        },
+        {
+          "slot": 0,
+          "id": 25,
+          "candidate": [
+            25,
+            1,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 3,
+          "margin": -38
         },
         {
           "slot": 0,
@@ -5001,6 +6035,19 @@
           "margin": -133
         },
         {
+          "slot": 1,
+          "id": 25,
+          "candidate": [
+            0,
+            25,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 2,
+          "margin": -160
+        },
+        {
           "slot": 3,
           "id": 19,
           "candidate": [
@@ -5079,6 +6126,32 @@
           "margin": -257
         },
         {
+          "slot": 1,
+          "id": 24,
+          "candidate": [
+            0,
+            24,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 1,
+          "margin": -292
+        },
+        {
+          "slot": 1,
+          "id": 22,
+          "candidate": [
+            0,
+            22,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 1,
+          "margin": -297
+        },
+        {
           "slot": 0,
           "id": 10,
           "candidate": [
@@ -5090,6 +6163,19 @@
           "played": 6,
           "wins": 1,
           "margin": -354
+        },
+        {
+          "slot": 1,
+          "id": 23,
+          "candidate": [
+            0,
+            23,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 1,
+          "margin": -392
         },
         {
           "slot": 1,
@@ -5274,6 +6360,19 @@
           "margin": -593
         },
         {
+          "slot": 3,
+          "id": 24,
+          "candidate": [
+            0,
+            1,
+            7,
+            24
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -701
+        },
+        {
           "slot": 1,
           "id": 21,
           "candidate": [
@@ -5298,6 +6397,32 @@
           "played": 6,
           "wins": 0,
           "margin": -730
+        },
+        {
+          "slot": 3,
+          "id": 25,
+          "candidate": [
+            0,
+            1,
+            7,
+            25
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -746
+        },
+        {
+          "slot": 0,
+          "id": 25,
+          "candidate": [
+            25,
+            1,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -752
         },
         {
           "slot": 1,
@@ -5326,6 +6451,32 @@
           "margin": -779
         },
         {
+          "slot": 0,
+          "id": 23,
+          "candidate": [
+            23,
+            1,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -835
+        },
+        {
+          "slot": 3,
+          "id": 23,
+          "candidate": [
+            0,
+            1,
+            7,
+            23
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -873
+        },
+        {
           "slot": 3,
           "id": 20,
           "candidate": [
@@ -5337,6 +6488,19 @@
           "played": 6,
           "wins": 0,
           "margin": -876
+        },
+        {
+          "slot": 0,
+          "id": 22,
+          "candidate": [
+            22,
+            1,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -883
         },
         {
           "slot": 3,
@@ -5379,6 +6543,19 @@
         },
         {
           "slot": 0,
+          "id": 24,
+          "candidate": [
+            24,
+            1,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -940
+        },
+        {
+          "slot": 0,
           "id": 12,
           "candidate": [
             12,
@@ -5402,6 +6579,19 @@
           "played": 6,
           "wins": 0,
           "margin": -983
+        },
+        {
+          "slot": 3,
+          "id": 22,
+          "candidate": [
+            0,
+            1,
+            7,
+            22
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -986
         },
         {
           "slot": 0,
@@ -5561,6 +6751,19 @@
         },
         {
           "slot": 2,
+          "id": 25,
+          "candidate": [
+            0,
+            1,
+            25,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -1305
+        },
+        {
+          "slot": 2,
           "id": 4,
           "candidate": [
             0,
@@ -5613,6 +6816,19 @@
         },
         {
           "slot": 2,
+          "id": 22,
+          "candidate": [
+            0,
+            1,
+            22,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -1543
+        },
+        {
+          "slot": 2,
           "id": 16,
           "candidate": [
             0,
@@ -5662,6 +6878,19 @@
           "played": 6,
           "wins": 0,
           "margin": -1568
+        },
+        {
+          "slot": 2,
+          "id": 23,
+          "candidate": [
+            0,
+            1,
+            23,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -1584
         },
         {
           "slot": 2,
@@ -5727,6 +6956,19 @@
           "played": 6,
           "wins": 0,
           "margin": -1791
+        },
+        {
+          "slot": 2,
+          "id": 24,
+          "candidate": [
+            0,
+            1,
+            24,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -1801
         }
       ]
     },
@@ -5825,6 +7067,19 @@
           "margin": 494
         },
         {
+          "slot": 3,
+          "id": 25,
+          "candidate": [
+            0,
+            1,
+            7,
+            25
+          ],
+          "played": 6,
+          "wins": 4,
+          "margin": 325
+        },
+        {
           "slot": 1,
           "id": 18,
           "candidate": [
@@ -5862,6 +7117,19 @@
           "played": 6,
           "wins": 4,
           "margin": 154
+        },
+        {
+          "slot": 1,
+          "id": 25,
+          "candidate": [
+            0,
+            25,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 3,
+          "margin": 204
         },
         {
           "slot": 3,
@@ -5942,6 +7210,19 @@
           "margin": -102
         },
         {
+          "slot": 1,
+          "id": 22,
+          "candidate": [
+            0,
+            22,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 2,
+          "margin": -168
+        },
+        {
           "slot": 3,
           "id": 16,
           "candidate": [
@@ -5966,6 +7247,32 @@
           "played": 6,
           "wins": 2,
           "margin": -239
+        },
+        {
+          "slot": 1,
+          "id": 24,
+          "candidate": [
+            0,
+            24,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 2,
+          "margin": -287
+        },
+        {
+          "slot": 0,
+          "id": 24,
+          "candidate": [
+            24,
+            1,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 2,
+          "margin": -293
         },
         {
           "slot": 0,
@@ -6112,6 +7419,32 @@
         },
         {
           "slot": 0,
+          "id": 25,
+          "candidate": [
+            25,
+            1,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 1,
+          "margin": -608
+        },
+        {
+          "slot": 0,
+          "id": 23,
+          "candidate": [
+            23,
+            1,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 1,
+          "margin": -683
+        },
+        {
+          "slot": 0,
           "id": 11,
           "candidate": [
             11,
@@ -6148,6 +7481,19 @@
           "played": 6,
           "wins": 1,
           "margin": -785
+        },
+        {
+          "slot": 0,
+          "id": 22,
+          "candidate": [
+            22,
+            1,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 1,
+          "margin": -803
         },
         {
           "slot": 1,
@@ -6213,6 +7559,19 @@
           "played": 6,
           "wins": 0,
           "margin": -528
+        },
+        {
+          "slot": 3,
+          "id": 22,
+          "candidate": [
+            0,
+            1,
+            7,
+            22
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -552
         },
         {
           "slot": 3,
@@ -6291,6 +7650,19 @@
           "played": 6,
           "wins": 0,
           "margin": -841
+        },
+        {
+          "slot": 3,
+          "id": 24,
+          "candidate": [
+            0,
+            1,
+            7,
+            24
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -844
         },
         {
           "slot": 0,
@@ -6384,6 +7756,19 @@
           "margin": -1091
         },
         {
+          "slot": 1,
+          "id": 23,
+          "candidate": [
+            0,
+            23,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -1111
+        },
+        {
           "slot": 3,
           "id": 8,
           "candidate": [
@@ -6423,6 +7808,19 @@
           "margin": -1199
         },
         {
+          "slot": 3,
+          "id": 23,
+          "candidate": [
+            0,
+            1,
+            7,
+            23
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -1230
+        },
+        {
           "slot": 1,
           "id": 15,
           "candidate": [
@@ -6447,6 +7845,19 @@
           "played": 6,
           "wins": 0,
           "margin": -1316
+        },
+        {
+          "slot": 2,
+          "id": 25,
+          "candidate": [
+            0,
+            1,
+            25,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -1340
         },
         {
           "slot": 1,
@@ -6525,6 +7936,19 @@
           "played": 6,
           "wins": 0,
           "margin": -1485
+        },
+        {
+          "slot": 2,
+          "id": 22,
+          "candidate": [
+            0,
+            1,
+            22,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -1529
         },
         {
           "slot": 3,
@@ -6606,6 +8030,19 @@
         },
         {
           "slot": 2,
+          "id": 23,
+          "candidate": [
+            0,
+            1,
+            23,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -1773
+        },
+        {
+          "slot": 2,
           "id": 15,
           "candidate": [
             0,
@@ -6616,6 +8053,19 @@
           "played": 6,
           "wins": 0,
           "margin": -1839
+        },
+        {
+          "slot": 2,
+          "id": 24,
+          "candidate": [
+            0,
+            1,
+            24,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -1862
         },
         {
           "slot": 2,
@@ -6725,6 +8175,19 @@
           "played": 6,
           "wins": 6,
           "margin": 300
+        },
+        {
+          "slot": 1,
+          "id": 25,
+          "candidate": [
+            0,
+            25,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 5,
+          "margin": 313
         },
         {
           "slot": 1,
@@ -6857,6 +8320,19 @@
           "margin": -180
         },
         {
+          "slot": 1,
+          "id": 22,
+          "candidate": [
+            0,
+            22,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 3,
+          "margin": -184
+        },
+        {
           "slot": 0,
           "id": 11,
           "candidate": [
@@ -6961,6 +8437,19 @@
           "margin": -272
         },
         {
+          "slot": 0,
+          "id": 25,
+          "candidate": [
+            25,
+            1,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -280
+        },
+        {
           "slot": 1,
           "id": 10,
           "candidate": [
@@ -6974,6 +8463,19 @@
           "margin": -311
         },
         {
+          "slot": 0,
+          "id": 23,
+          "candidate": [
+            23,
+            1,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -336
+        },
+        {
           "slot": 1,
           "id": 2,
           "candidate": [
@@ -6985,6 +8487,19 @@
           "played": 6,
           "wins": 0,
           "margin": -392
+        },
+        {
+          "slot": 0,
+          "id": 24,
+          "candidate": [
+            24,
+            1,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -396
         },
         {
           "slot": 3,
@@ -7066,6 +8581,19 @@
         },
         {
           "slot": 0,
+          "id": 22,
+          "candidate": [
+            22,
+            1,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -514
+        },
+        {
+          "slot": 0,
           "id": 17,
           "candidate": [
             17,
@@ -7089,6 +8617,19 @@
           "played": 6,
           "wins": 0,
           "margin": -558
+        },
+        {
+          "slot": 1,
+          "id": 23,
+          "candidate": [
+            0,
+            23,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -562
         },
         {
           "slot": 0,
@@ -7167,6 +8708,19 @@
           "played": 6,
           "wins": 0,
           "margin": -714
+        },
+        {
+          "slot": 3,
+          "id": 22,
+          "candidate": [
+            0,
+            1,
+            7,
+            22
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -751
         },
         {
           "slot": 1,
@@ -7260,6 +8814,19 @@
           "margin": -859
         },
         {
+          "slot": 1,
+          "id": 24,
+          "candidate": [
+            0,
+            24,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -890
+        },
+        {
           "slot": 3,
           "id": 19,
           "candidate": [
@@ -7299,6 +8866,19 @@
           "margin": -1004
         },
         {
+          "slot": 3,
+          "id": 23,
+          "candidate": [
+            0,
+            1,
+            7,
+            23
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -1018
+        },
+        {
           "slot": 2,
           "id": 10,
           "candidate": [
@@ -7310,6 +8890,19 @@
           "played": 6,
           "wins": 0,
           "margin": -1039
+        },
+        {
+          "slot": 2,
+          "id": 23,
+          "candidate": [
+            0,
+            1,
+            23,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -1060
         },
         {
           "slot": 2,
@@ -7349,6 +8942,32 @@
           "played": 6,
           "wins": 0,
           "margin": -1079
+        },
+        {
+          "slot": 3,
+          "id": 25,
+          "candidate": [
+            0,
+            1,
+            7,
+            25
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -1081
+        },
+        {
+          "slot": 2,
+          "id": 25,
+          "candidate": [
+            0,
+            1,
+            25,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -1088
         },
         {
           "slot": 2,
@@ -7534,6 +9153,19 @@
         },
         {
           "slot": 2,
+          "id": 22,
+          "candidate": [
+            0,
+            1,
+            22,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -1341
+        },
+        {
+          "slot": 2,
           "id": 18,
           "candidate": [
             0,
@@ -7622,6 +9254,32 @@
           "played": 6,
           "wins": 0,
           "margin": -1403
+        },
+        {
+          "slot": 3,
+          "id": 24,
+          "candidate": [
+            0,
+            1,
+            7,
+            24
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -1432
+        },
+        {
+          "slot": 2,
+          "id": 24,
+          "candidate": [
+            0,
+            1,
+            24,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -1461
         },
         {
           "slot": 2,
@@ -7877,6 +9535,19 @@
         },
         {
           "slot": 0,
+          "id": 25,
+          "candidate": [
+            25,
+            1,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 3,
+          "margin": 669
+        },
+        {
+          "slot": 0,
           "id": 11,
           "candidate": [
             11,
@@ -7994,6 +9665,19 @@
         },
         {
           "slot": 1,
+          "id": 25,
+          "candidate": [
+            0,
+            25,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 3,
+          "margin": 76
+        },
+        {
+          "slot": 1,
           "id": 19,
           "candidate": [
             0,
@@ -8046,6 +9730,45 @@
         },
         {
           "slot": 0,
+          "id": 24,
+          "candidate": [
+            24,
+            1,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 3,
+          "margin": -85
+        },
+        {
+          "slot": 0,
+          "id": 23,
+          "candidate": [
+            23,
+            1,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 3,
+          "margin": -92
+        },
+        {
+          "slot": 3,
+          "id": 25,
+          "candidate": [
+            0,
+            1,
+            7,
+            25
+          ],
+          "played": 6,
+          "wins": 3,
+          "margin": -98
+        },
+        {
+          "slot": 0,
           "id": 13,
           "candidate": [
             13,
@@ -8056,6 +9779,32 @@
           "played": 6,
           "wins": 3,
           "margin": -106
+        },
+        {
+          "slot": 1,
+          "id": 22,
+          "candidate": [
+            0,
+            22,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 3,
+          "margin": -117
+        },
+        {
+          "slot": 0,
+          "id": 22,
+          "candidate": [
+            22,
+            1,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 3,
+          "margin": -183
         },
         {
           "slot": 0,
@@ -8108,6 +9857,19 @@
           "played": 6,
           "wins": 3,
           "margin": -303
+        },
+        {
+          "slot": 1,
+          "id": 23,
+          "candidate": [
+            0,
+            23,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 3,
+          "margin": -313
         },
         {
           "slot": 1,
@@ -8189,6 +9951,19 @@
         },
         {
           "slot": 1,
+          "id": 24,
+          "candidate": [
+            0,
+            24,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 3,
+          "margin": -487
+        },
+        {
+          "slot": 1,
           "id": 2,
           "candidate": [
             0,
@@ -8225,6 +10000,19 @@
           "played": 6,
           "wins": 3,
           "margin": -576
+        },
+        {
+          "slot": 3,
+          "id": 24,
+          "candidate": [
+            0,
+            1,
+            7,
+            24
+          ],
+          "played": 6,
+          "wins": 2,
+          "margin": -181
         },
         {
           "slot": 1,
@@ -8290,6 +10078,19 @@
           "played": 6,
           "wins": 1,
           "margin": -249
+        },
+        {
+          "slot": 3,
+          "id": 22,
+          "candidate": [
+            0,
+            1,
+            7,
+            22
+          ],
+          "played": 6,
+          "wins": 1,
+          "margin": -274
         },
         {
           "slot": 3,
@@ -8435,6 +10236,32 @@
           "margin": -550
         },
         {
+          "slot": 3,
+          "id": 23,
+          "candidate": [
+            0,
+            1,
+            7,
+            23
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -705
+        },
+        {
+          "slot": 2,
+          "id": 25,
+          "candidate": [
+            0,
+            1,
+            25,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -708
+        },
+        {
           "slot": 2,
           "id": 11,
           "candidate": [
@@ -8446,6 +10273,19 @@
           "played": 6,
           "wins": 0,
           "margin": -758
+        },
+        {
+          "slot": 2,
+          "id": 24,
+          "candidate": [
+            0,
+            1,
+            24,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -836
         },
         {
           "slot": 2,
@@ -8537,6 +10377,32 @@
           "played": 6,
           "wins": 0,
           "margin": -1203
+        },
+        {
+          "slot": 2,
+          "id": 23,
+          "candidate": [
+            0,
+            1,
+            23,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -1266
+        },
+        {
+          "slot": 2,
+          "id": 22,
+          "candidate": [
+            0,
+            1,
+            22,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -1290
         },
         {
           "slot": 2,
@@ -8727,6 +10593,19 @@
         },
         {
           "slot": 1,
+          "id": 24,
+          "candidate": [
+            0,
+            24,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 6,
+          "margin": 348
+        },
+        {
+          "slot": 1,
           "id": 6,
           "candidate": [
             0,
@@ -8750,6 +10629,19 @@
           "played": 6,
           "wins": 5,
           "margin": 372
+        },
+        {
+          "slot": 1,
+          "id": 25,
+          "candidate": [
+            0,
+            25,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 5,
+          "margin": 310
         },
         {
           "slot": 1,
@@ -8802,6 +10694,32 @@
           "played": 6,
           "wins": 4,
           "margin": 151
+        },
+        {
+          "slot": 1,
+          "id": 23,
+          "candidate": [
+            0,
+            23,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 3,
+          "margin": 128
+        },
+        {
+          "slot": 1,
+          "id": 22,
+          "candidate": [
+            0,
+            22,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 3,
+          "margin": 114
         },
         {
           "slot": 1,
@@ -8987,6 +10905,19 @@
         },
         {
           "slot": 0,
+          "id": 22,
+          "candidate": [
+            22,
+            1,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 3,
+          "margin": -100
+        },
+        {
+          "slot": 0,
           "id": 12,
           "candidate": [
             12,
@@ -9025,6 +10956,19 @@
           "margin": -142
         },
         {
+          "slot": 3,
+          "id": 23,
+          "candidate": [
+            0,
+            1,
+            7,
+            23
+          ],
+          "played": 6,
+          "wins": 3,
+          "margin": -164
+        },
+        {
           "slot": 0,
           "id": 3,
           "candidate": [
@@ -9052,6 +10996,19 @@
         },
         {
           "slot": 3,
+          "id": 25,
+          "candidate": [
+            0,
+            1,
+            7,
+            25
+          ],
+          "played": 6,
+          "wins": 2,
+          "margin": -139
+        },
+        {
+          "slot": 3,
           "id": 16,
           "candidate": [
             0,
@@ -9062,6 +11019,19 @@
           "played": 6,
           "wins": 2,
           "margin": -180
+        },
+        {
+          "slot": 3,
+          "id": 22,
+          "candidate": [
+            0,
+            1,
+            7,
+            22
+          ],
+          "played": 6,
+          "wins": 2,
+          "margin": -210
         },
         {
           "slot": 2,
@@ -9155,6 +11125,32 @@
           "margin": -181
         },
         {
+          "slot": 0,
+          "id": 25,
+          "candidate": [
+            25,
+            1,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 1,
+          "margin": -189
+        },
+        {
+          "slot": 0,
+          "id": 23,
+          "candidate": [
+            23,
+            1,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 1,
+          "margin": -213
+        },
+        {
           "slot": 3,
           "id": 10,
           "candidate": [
@@ -9233,6 +11229,19 @@
           "margin": -294
         },
         {
+          "slot": 2,
+          "id": 25,
+          "candidate": [
+            0,
+            1,
+            25,
+            5
+          ],
+          "played": 6,
+          "wins": 1,
+          "margin": -310
+        },
+        {
           "slot": 0,
           "id": 21,
           "candidate": [
@@ -9270,6 +11279,19 @@
           "played": 6,
           "wins": 1,
           "margin": -340
+        },
+        {
+          "slot": 0,
+          "id": 24,
+          "candidate": [
+            24,
+            1,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 1,
+          "margin": -345
         },
         {
           "slot": 0,
@@ -9335,6 +11357,19 @@
           "played": 6,
           "wins": 0,
           "margin": -390
+        },
+        {
+          "slot": 3,
+          "id": 24,
+          "candidate": [
+            0,
+            1,
+            7,
+            24
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -392
         },
         {
           "slot": 3,
@@ -9442,6 +11477,32 @@
         },
         {
           "slot": 2,
+          "id": 23,
+          "candidate": [
+            0,
+            1,
+            23,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -532
+        },
+        {
+          "slot": 2,
+          "id": 22,
+          "candidate": [
+            0,
+            1,
+            22,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -540
+        },
+        {
+          "slot": 2,
           "id": 21,
           "candidate": [
             0,
@@ -9478,6 +11539,19 @@
           "played": 6,
           "wins": 0,
           "margin": -574
+        },
+        {
+          "slot": 2,
+          "id": 24,
+          "candidate": [
+            0,
+            1,
+            24,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -580
         },
         {
           "slot": 2,
@@ -9668,6 +11742,19 @@
         },
         {
           "slot": 1,
+          "id": 24,
+          "candidate": [
+            0,
+            24,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 6,
+          "margin": 1249
+        },
+        {
+          "slot": 1,
           "id": 20,
           "candidate": [
             0,
@@ -9693,6 +11780,19 @@
           "margin": 1223
         },
         {
+          "slot": 3,
+          "id": 25,
+          "candidate": [
+            0,
+            1,
+            7,
+            25
+          ],
+          "played": 6,
+          "wins": 6,
+          "margin": 1217
+        },
+        {
           "slot": 1,
           "id": 9,
           "candidate": [
@@ -9704,6 +11804,19 @@
           "played": 6,
           "wins": 6,
           "margin": 1166
+        },
+        {
+          "slot": 1,
+          "id": 23,
+          "candidate": [
+            0,
+            23,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 6,
+          "margin": 1115
         },
         {
           "slot": 0,
@@ -9756,6 +11869,19 @@
           "played": 6,
           "wins": 6,
           "margin": 1058
+        },
+        {
+          "slot": 1,
+          "id": 25,
+          "candidate": [
+            0,
+            25,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 6,
+          "margin": 1045
         },
         {
           "slot": 3,
@@ -9824,6 +11950,19 @@
         },
         {
           "slot": 1,
+          "id": 22,
+          "candidate": [
+            0,
+            22,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 6,
+          "margin": 929
+        },
+        {
+          "slot": 1,
           "id": 10,
           "candidate": [
             0,
@@ -9850,6 +11989,19 @@
         },
         {
           "slot": 0,
+          "id": 22,
+          "candidate": [
+            22,
+            1,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 6,
+          "margin": 891
+        },
+        {
+          "slot": 0,
           "id": 12,
           "candidate": [
             12,
@@ -9860,6 +12012,19 @@
           "played": 6,
           "wins": 6,
           "margin": 880
+        },
+        {
+          "slot": 3,
+          "id": 22,
+          "candidate": [
+            0,
+            1,
+            7,
+            22
+          ],
+          "played": 6,
+          "wins": 6,
+          "margin": 863
         },
         {
           "slot": 0,
@@ -10005,10 +12170,36 @@
           "margin": 655
         },
         {
+          "slot": 3,
+          "id": 23,
+          "candidate": [
+            0,
+            1,
+            7,
+            23
+          ],
+          "played": 6,
+          "wins": 6,
+          "margin": 646
+        },
+        {
           "slot": 0,
           "id": 11,
           "candidate": [
             11,
+            1,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 6,
+          "margin": 563
+        },
+        {
+          "slot": 0,
+          "id": 25,
+          "candidate": [
+            25,
             1,
             7,
             5
@@ -10044,6 +12235,19 @@
           "margin": 847
         },
         {
+          "slot": 0,
+          "id": 23,
+          "candidate": [
+            23,
+            1,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 5,
+          "margin": 680
+        },
+        {
           "slot": 2,
           "id": 6,
           "candidate": [
@@ -10068,6 +12272,19 @@
           "played": 6,
           "wins": 5,
           "margin": 354
+        },
+        {
+          "slot": 0,
+          "id": 24,
+          "candidate": [
+            24,
+            1,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 5,
+          "margin": 352
         },
         {
           "slot": 2,
@@ -10252,6 +12469,19 @@
           "margin": 181
         },
         {
+          "slot": 2,
+          "id": 22,
+          "candidate": [
+            0,
+            1,
+            22,
+            5
+          ],
+          "played": 6,
+          "wins": 3,
+          "margin": 151
+        },
+        {
           "slot": 0,
           "id": 21,
           "candidate": [
@@ -10318,6 +12548,32 @@
         },
         {
           "slot": 2,
+          "id": 25,
+          "candidate": [
+            0,
+            1,
+            25,
+            5
+          ],
+          "played": 6,
+          "wins": 3,
+          "margin": -21
+        },
+        {
+          "slot": 3,
+          "id": 24,
+          "candidate": [
+            0,
+            1,
+            7,
+            24
+          ],
+          "played": 6,
+          "wins": 3,
+          "margin": -29
+        },
+        {
+          "slot": 2,
           "id": 18,
           "candidate": [
             0,
@@ -10367,6 +12623,19 @@
           "played": 6,
           "wins": 1,
           "margin": -176
+        },
+        {
+          "slot": 2,
+          "id": 23,
+          "candidate": [
+            0,
+            1,
+            23,
+            5
+          ],
+          "played": 6,
+          "wins": 1,
+          "margin": -315
         },
         {
           "slot": 2,
@@ -10445,6 +12714,19 @@
           "played": 6,
           "wins": 0,
           "margin": -728
+        },
+        {
+          "slot": 2,
+          "id": 24,
+          "candidate": [
+            0,
+            1,
+            24,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -841
         },
         {
           "slot": 2,
@@ -10569,6 +12851,19 @@
           "margin": 755
         },
         {
+          "slot": 1,
+          "id": 22,
+          "candidate": [
+            0,
+            22,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 6,
+          "margin": 710
+        },
+        {
           "slot": 0,
           "id": 9,
           "candidate": [
@@ -10619,6 +12914,32 @@
           "played": 6,
           "wins": 4,
           "margin": 418
+        },
+        {
+          "slot": 3,
+          "id": 25,
+          "candidate": [
+            0,
+            1,
+            7,
+            25
+          ],
+          "played": 6,
+          "wins": 4,
+          "margin": 239
+        },
+        {
+          "slot": 1,
+          "id": 25,
+          "candidate": [
+            0,
+            25,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 4,
+          "margin": 190
         },
         {
           "slot": 1,
@@ -10764,6 +13085,19 @@
           "margin": -79
         },
         {
+          "slot": 1,
+          "id": 24,
+          "candidate": [
+            0,
+            24,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 2,
+          "margin": -181
+        },
+        {
           "slot": 3,
           "id": 2,
           "candidate": [
@@ -10814,6 +13148,19 @@
           "played": 6,
           "wins": 2,
           "margin": -341
+        },
+        {
+          "slot": 0,
+          "id": 24,
+          "candidate": [
+            24,
+            1,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 2,
+          "margin": -389
         },
         {
           "slot": 0,
@@ -10985,6 +13332,19 @@
           "margin": -571
         },
         {
+          "slot": 0,
+          "id": 25,
+          "candidate": [
+            25,
+            1,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -651
+        },
+        {
           "slot": 1,
           "id": 15,
           "candidate": [
@@ -10996,6 +13356,32 @@
           "played": 6,
           "wins": 0,
           "margin": -759
+        },
+        {
+          "slot": 0,
+          "id": 23,
+          "candidate": [
+            23,
+            1,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -782
+        },
+        {
+          "slot": 0,
+          "id": 22,
+          "candidate": [
+            22,
+            1,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -813
         },
         {
           "slot": 0,
@@ -11022,6 +13408,32 @@
           "played": 6,
           "wins": 0,
           "margin": -850
+        },
+        {
+          "slot": 3,
+          "id": 22,
+          "candidate": [
+            0,
+            1,
+            7,
+            22
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -853
+        },
+        {
+          "slot": 1,
+          "id": 23,
+          "candidate": [
+            0,
+            23,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -867
         },
         {
           "slot": 3,
@@ -11220,6 +13632,45 @@
         },
         {
           "slot": 2,
+          "id": 22,
+          "candidate": [
+            0,
+            1,
+            22,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -1186
+        },
+        {
+          "slot": 3,
+          "id": 23,
+          "candidate": [
+            0,
+            1,
+            7,
+            23
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -1225
+        },
+        {
+          "slot": 3,
+          "id": 24,
+          "candidate": [
+            0,
+            1,
+            7,
+            24
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -1260
+        },
+        {
+          "slot": 2,
           "id": 11,
           "candidate": [
             0,
@@ -11243,6 +13694,19 @@
           "played": 6,
           "wins": 0,
           "margin": -1284
+        },
+        {
+          "slot": 2,
+          "id": 25,
+          "candidate": [
+            0,
+            1,
+            25,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -1302
         },
         {
           "slot": 3,
@@ -11376,6 +13840,19 @@
         },
         {
           "slot": 2,
+          "id": 23,
+          "candidate": [
+            0,
+            1,
+            23,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -1818
+        },
+        {
+          "slot": 2,
           "id": 8,
           "candidate": [
             0,
@@ -11438,6 +13915,19 @@
           "played": 6,
           "wins": 0,
           "margin": -2077
+        },
+        {
+          "slot": 2,
+          "id": 24,
+          "candidate": [
+            0,
+            1,
+            24,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -2079
         },
         {
           "slot": 2,
@@ -11563,6 +14053,19 @@
         },
         {
           "slot": 1,
+          "id": 25,
+          "candidate": [
+            0,
+            25,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 1,
+          "margin": -164
+        },
+        {
+          "slot": 1,
           "id": 11,
           "candidate": [
             0,
@@ -11599,6 +14102,19 @@
           "played": 6,
           "wins": 1,
           "margin": -624
+        },
+        {
+          "slot": 1,
+          "id": 22,
+          "candidate": [
+            0,
+            22,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 1,
+          "margin": -627
         },
         {
           "slot": 1,
@@ -11796,6 +14312,19 @@
           "margin": -836
         },
         {
+          "slot": 1,
+          "id": 23,
+          "candidate": [
+            0,
+            23,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -871
+        },
+        {
           "slot": 0,
           "id": 18,
           "candidate": [
@@ -11807,6 +14336,19 @@
           "played": 6,
           "wins": 0,
           "margin": -900
+        },
+        {
+          "slot": 1,
+          "id": 24,
+          "candidate": [
+            0,
+            24,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -934
         },
         {
           "slot": 2,
@@ -11849,6 +14391,19 @@
         },
         {
           "slot": 0,
+          "id": 25,
+          "candidate": [
+            25,
+            1,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -1010
+        },
+        {
+          "slot": 0,
           "id": 17,
           "candidate": [
             17,
@@ -11885,6 +14440,19 @@
           "played": 6,
           "wins": 0,
           "margin": -1063
+        },
+        {
+          "slot": 0,
+          "id": 22,
+          "candidate": [
+            22,
+            1,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -1066
         },
         {
           "slot": 1,
@@ -11952,6 +14520,19 @@
           "margin": -1140
         },
         {
+          "slot": 3,
+          "id": 22,
+          "candidate": [
+            0,
+            1,
+            7,
+            22
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -1150
+        },
+        {
           "slot": 0,
           "id": 12,
           "candidate": [
@@ -12017,6 +14598,19 @@
           "margin": -1226
         },
         {
+          "slot": 0,
+          "id": 24,
+          "candidate": [
+            24,
+            1,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -1239
+        },
+        {
           "slot": 3,
           "id": 2,
           "candidate": [
@@ -12028,6 +14622,19 @@
           "played": 6,
           "wins": 0,
           "margin": -1254
+        },
+        {
+          "slot": 3,
+          "id": 25,
+          "candidate": [
+            0,
+            1,
+            7,
+            25
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -1265
         },
         {
           "slot": 1,
@@ -12080,6 +14687,19 @@
           "played": 6,
           "wins": 0,
           "margin": -1315
+        },
+        {
+          "slot": 0,
+          "id": 23,
+          "candidate": [
+            23,
+            1,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -1320
         },
         {
           "slot": 2,
@@ -12173,6 +14793,19 @@
           "margin": -1555
         },
         {
+          "slot": 3,
+          "id": 23,
+          "candidate": [
+            0,
+            1,
+            7,
+            23
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -1575
+        },
+        {
           "slot": 2,
           "id": 16,
           "candidate": [
@@ -12238,6 +14871,19 @@
           "margin": -1652
         },
         {
+          "slot": 2,
+          "id": 25,
+          "candidate": [
+            0,
+            1,
+            25,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -1655
+        },
+        {
           "slot": 0,
           "id": 13,
           "candidate": [
@@ -12262,6 +14908,19 @@
           "played": 6,
           "wins": 0,
           "margin": -1683
+        },
+        {
+          "slot": 3,
+          "id": 24,
+          "candidate": [
+            0,
+            1,
+            7,
+            24
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -1736
         },
         {
           "slot": 3,
@@ -12290,6 +14949,19 @@
           "margin": -1758
         },
         {
+          "slot": 2,
+          "id": 24,
+          "candidate": [
+            0,
+            1,
+            24,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -1758
+        },
+        {
           "slot": 3,
           "id": 21,
           "candidate": [
@@ -12301,6 +14973,19 @@
           "played": 6,
           "wins": 0,
           "margin": -1805
+        },
+        {
+          "slot": 2,
+          "id": 23,
+          "candidate": [
+            0,
+            1,
+            23,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -1918
         },
         {
           "slot": 2,
@@ -12374,6 +15059,19 @@
             0,
             1,
             18,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -2151
+        },
+        {
+          "slot": 2,
+          "id": 22,
+          "candidate": [
+            0,
+            1,
+            22,
             5
           ],
           "played": 6,
@@ -12529,6 +15227,19 @@
           "margin": 96
         },
         {
+          "slot": 1,
+          "id": 25,
+          "candidate": [
+            0,
+            25,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 3,
+          "margin": -18
+        },
+        {
           "slot": 0,
           "id": 4,
           "candidate": [
@@ -12647,6 +15358,32 @@
         },
         {
           "slot": 0,
+          "id": 22,
+          "candidate": [
+            22,
+            1,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 1,
+          "margin": -406
+        },
+        {
+          "slot": 0,
+          "id": 25,
+          "candidate": [
+            25,
+            1,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 1,
+          "margin": -532
+        },
+        {
+          "slot": 0,
           "id": 11,
           "candidate": [
             11,
@@ -12657,6 +15394,19 @@
           "played": 6,
           "wins": 1,
           "margin": -600
+        },
+        {
+          "slot": 1,
+          "id": 22,
+          "candidate": [
+            0,
+            22,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -243
         },
         {
           "slot": 1,
@@ -12709,6 +15459,32 @@
           "played": 6,
           "wins": 0,
           "margin": -454
+        },
+        {
+          "slot": 1,
+          "id": 23,
+          "candidate": [
+            0,
+            23,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -540
+        },
+        {
+          "slot": 3,
+          "id": 23,
+          "candidate": [
+            0,
+            1,
+            7,
+            23
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -540
         },
         {
           "slot": 1,
@@ -12854,6 +15630,19 @@
           "margin": -698
         },
         {
+          "slot": 1,
+          "id": 24,
+          "candidate": [
+            0,
+            24,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -699
+        },
+        {
           "slot": 3,
           "id": 9,
           "candidate": [
@@ -12971,6 +15760,19 @@
           "margin": -800
         },
         {
+          "slot": 0,
+          "id": 23,
+          "candidate": [
+            23,
+            1,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -802
+        },
+        {
           "slot": 3,
           "id": 15,
           "candidate": [
@@ -12995,6 +15797,19 @@
           "played": 6,
           "wins": 0,
           "margin": -836
+        },
+        {
+          "slot": 0,
+          "id": 24,
+          "candidate": [
+            24,
+            1,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -849
         },
         {
           "slot": 3,
@@ -13127,6 +15942,58 @@
           "margin": -935
         },
         {
+          "slot": 2,
+          "id": 25,
+          "candidate": [
+            0,
+            1,
+            25,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -942
+        },
+        {
+          "slot": 2,
+          "id": 23,
+          "candidate": [
+            0,
+            1,
+            23,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -966
+        },
+        {
+          "slot": 3,
+          "id": 22,
+          "candidate": [
+            0,
+            1,
+            7,
+            22
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -979
+        },
+        {
+          "slot": 2,
+          "id": 22,
+          "candidate": [
+            0,
+            1,
+            22,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -980
+        },
+        {
           "slot": 3,
           "id": 21,
           "candidate": [
@@ -13244,6 +16111,19 @@
           "margin": -1060
         },
         {
+          "slot": 3,
+          "id": 24,
+          "candidate": [
+            0,
+            1,
+            7,
+            24
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -1063
+        },
+        {
           "slot": 2,
           "id": 21,
           "candidate": [
@@ -13268,6 +16148,32 @@
           "played": 6,
           "wins": 0,
           "margin": -1088
+        },
+        {
+          "slot": 3,
+          "id": 25,
+          "candidate": [
+            0,
+            1,
+            7,
+            25
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -1098
+        },
+        {
+          "slot": 2,
+          "id": 24,
+          "candidate": [
+            0,
+            1,
+            24,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -1166
         },
         {
           "slot": 2,
@@ -13484,6 +16390,32 @@
         },
         {
           "slot": 1,
+          "id": 25,
+          "candidate": [
+            0,
+            25,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 5,
+          "margin": 371
+        },
+        {
+          "slot": 3,
+          "id": 25,
+          "candidate": [
+            0,
+            1,
+            7,
+            25
+          ],
+          "played": 6,
+          "wins": 5,
+          "margin": 146
+        },
+        {
+          "slot": 1,
           "id": 14,
           "candidate": [
             0,
@@ -13533,6 +16465,45 @@
           "played": 6,
           "wins": 3,
           "margin": 143
+        },
+        {
+          "slot": 1,
+          "id": 22,
+          "candidate": [
+            0,
+            22,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 3,
+          "margin": 129
+        },
+        {
+          "slot": 1,
+          "id": 24,
+          "candidate": [
+            0,
+            24,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 3,
+          "margin": 20
+        },
+        {
+          "slot": 3,
+          "id": 22,
+          "candidate": [
+            0,
+            1,
+            7,
+            22
+          ],
+          "played": 6,
+          "wins": 3,
+          "margin": 15
         },
         {
           "slot": 3,
@@ -13769,6 +16740,19 @@
           "margin": -589
         },
         {
+          "slot": 1,
+          "id": 23,
+          "candidate": [
+            0,
+            23,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 1,
+          "margin": -736
+        },
+        {
           "slot": 3,
           "id": 4,
           "candidate": [
@@ -13884,6 +16868,19 @@
           "played": 6,
           "wins": 0,
           "margin": -508
+        },
+        {
+          "slot": 3,
+          "id": 24,
+          "candidate": [
+            0,
+            1,
+            7,
+            24
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -517
         },
         {
           "slot": 0,
@@ -14004,6 +17001,19 @@
         },
         {
           "slot": 2,
+          "id": 22,
+          "candidate": [
+            0,
+            1,
+            22,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -633
+        },
+        {
+          "slot": 2,
           "id": 3,
           "candidate": [
             0,
@@ -14014,6 +17024,45 @@
           "played": 6,
           "wins": 0,
           "margin": -639
+        },
+        {
+          "slot": 2,
+          "id": 25,
+          "candidate": [
+            0,
+            1,
+            25,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -639
+        },
+        {
+          "slot": 0,
+          "id": 22,
+          "candidate": [
+            22,
+            1,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -647
+        },
+        {
+          "slot": 2,
+          "id": 23,
+          "candidate": [
+            0,
+            1,
+            23,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -659
         },
         {
           "slot": 2,
@@ -14068,6 +17117,19 @@
           "margin": -712
         },
         {
+          "slot": 3,
+          "id": 23,
+          "candidate": [
+            0,
+            1,
+            7,
+            23
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -748
+        },
+        {
           "slot": 2,
           "id": 13,
           "candidate": [
@@ -14092,6 +17154,19 @@
           "played": 6,
           "wins": 0,
           "margin": -767
+        },
+        {
+          "slot": 2,
+          "id": 24,
+          "candidate": [
+            0,
+            1,
+            24,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -811
         },
         {
           "slot": 0,
@@ -14144,6 +17219,19 @@
           "played": 6,
           "wins": 0,
           "margin": -857
+        },
+        {
+          "slot": 0,
+          "id": 25,
+          "candidate": [
+            25,
+            1,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -864
         },
         {
           "slot": 3,
@@ -14209,6 +17297,19 @@
           "played": 6,
           "wins": 0,
           "margin": -951
+        },
+        {
+          "slot": 0,
+          "id": 23,
+          "candidate": [
+            23,
+            1,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -1097
         },
         {
           "slot": 0,
@@ -14300,6 +17401,19 @@
           "played": 6,
           "wins": 0,
           "margin": -1375
+        },
+        {
+          "slot": 0,
+          "id": 24,
+          "candidate": [
+            24,
+            1,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -1389
         },
         {
           "slot": 0,
@@ -14451,6 +17565,19 @@
         },
         {
           "slot": 1,
+          "id": 23,
+          "candidate": [
+            0,
+            23,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 6,
+          "margin": 953
+        },
+        {
+          "slot": 1,
           "id": 8,
           "candidate": [
             0,
@@ -14476,6 +17603,19 @@
           "margin": 910
         },
         {
+          "slot": 1,
+          "id": 22,
+          "candidate": [
+            0,
+            22,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 6,
+          "margin": 908
+        },
+        {
           "slot": 0,
           "id": 9,
           "candidate": [
@@ -14487,6 +17627,19 @@
           "played": 6,
           "wins": 6,
           "margin": 893
+        },
+        {
+          "slot": 0,
+          "id": 25,
+          "candidate": [
+            25,
+            1,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 6,
+          "margin": 888
         },
         {
           "slot": 3,
@@ -14658,6 +17811,19 @@
           "margin": 657
         },
         {
+          "slot": 0,
+          "id": 23,
+          "candidate": [
+            23,
+            1,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 6,
+          "margin": 639
+        },
+        {
           "slot": 3,
           "id": 3,
           "candidate": [
@@ -14669,6 +17835,58 @@
           "played": 6,
           "wins": 6,
           "margin": 636
+        },
+        {
+          "slot": 1,
+          "id": 25,
+          "candidate": [
+            0,
+            25,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 6,
+          "margin": 627
+        },
+        {
+          "slot": 1,
+          "id": 24,
+          "candidate": [
+            0,
+            24,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 6,
+          "margin": 583
+        },
+        {
+          "slot": 3,
+          "id": 25,
+          "candidate": [
+            0,
+            1,
+            7,
+            25
+          ],
+          "played": 6,
+          "wins": 6,
+          "margin": 535
+        },
+        {
+          "slot": 3,
+          "id": 24,
+          "candidate": [
+            0,
+            1,
+            7,
+            24
+          ],
+          "played": 6,
+          "wins": 6,
+          "margin": 529
         },
         {
           "slot": 1,
@@ -14747,6 +17965,32 @@
           "played": 6,
           "wins": 6,
           "margin": 407
+        },
+        {
+          "slot": 3,
+          "id": 23,
+          "candidate": [
+            0,
+            1,
+            7,
+            23
+          ],
+          "played": 6,
+          "wins": 6,
+          "margin": 400
+        },
+        {
+          "slot": 3,
+          "id": 22,
+          "candidate": [
+            0,
+            1,
+            7,
+            22
+          ],
+          "played": 6,
+          "wins": 6,
+          "margin": 395
         },
         {
           "slot": 3,
@@ -14866,6 +18110,19 @@
           "margin": 467
         },
         {
+          "slot": 0,
+          "id": 24,
+          "candidate": [
+            24,
+            1,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 5,
+          "margin": 281
+        },
+        {
           "slot": 3,
           "id": 15,
           "candidate": [
@@ -14970,6 +18227,19 @@
           "margin": 141
         },
         {
+          "slot": 2,
+          "id": 25,
+          "candidate": [
+            0,
+            1,
+            25,
+            5
+          ],
+          "played": 6,
+          "wins": 4,
+          "margin": 184
+        },
+        {
           "slot": 3,
           "id": 8,
           "candidate": [
@@ -15007,6 +18277,19 @@
           "played": 6,
           "wins": 4,
           "margin": 119
+        },
+        {
+          "slot": 0,
+          "id": 22,
+          "candidate": [
+            22,
+            1,
+            7,
+            5
+          ],
+          "played": 6,
+          "wins": 3,
+          "margin": 195
         },
         {
           "slot": 2,
@@ -15087,6 +18370,19 @@
           "margin": -81
         },
         {
+          "slot": 2,
+          "id": 23,
+          "candidate": [
+            0,
+            1,
+            23,
+            5
+          ],
+          "played": 6,
+          "wins": 3,
+          "margin": -259
+        },
+        {
           "slot": 0,
           "id": 13,
           "candidate": [
@@ -15098,6 +18394,19 @@
           "played": 6,
           "wins": 3,
           "margin": -272
+        },
+        {
+          "slot": 2,
+          "id": 22,
+          "candidate": [
+            0,
+            1,
+            22,
+            5
+          ],
+          "played": 6,
+          "wins": 2,
+          "margin": -10
         },
         {
           "slot": 2,
@@ -15215,6 +18524,19 @@
           "played": 6,
           "wins": 0,
           "margin": -596
+        },
+        {
+          "slot": 2,
+          "id": 24,
+          "candidate": [
+            0,
+            1,
+            24,
+            5
+          ],
+          "played": 6,
+          "wins": 0,
+          "margin": -603
         },
         {
           "slot": 2,

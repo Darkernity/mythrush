@@ -3,7 +3,9 @@
 const MR2 = (cards => {
   const templates = cards.map(({ id, name, element, file, hp, atk, speed, cost_g, supply, width, height }) =>
     Object.freeze({ id, name, element, file, hp, atk, speed, cost_g, supply, width, height }))
-  if (templates.length !== 22 || templates.some((c, i) => c.id !== i)) throw Error('Template version')
+  if (templates.length !== 26 || templates.some((c, i) => c.id !== i)) throw Error('Template version')
+  // Shared pool size follows the roster: one print per supply point.
+  const poolSize = templates.reduce((n, c) => n + c.supply, 0)
   const tiers = ['Kindred', 'Portent', 'Cardinal', 'Worldborn']
   const elements = ['Fire', 'Shade', 'Sky', 'Tide']
   const gifts = [
@@ -31,10 +33,10 @@ const MR2 = (cards => {
     return BigInt(serial)
   }
   function validate(u) {
-    range(u.id, 21); range(u.tier, 3); range(u.q, 8); range(u.x, 6); range(u.tempo, 2, -2)
+    range(u.id, 25); range(u.tier, 3); range(u.q, 8); range(u.x, 6); range(u.tempo, 2, -2)
     range(u.gift, 3); range(u.link, 3); range(u.source, 2); range(u.misses, 3)
     const serial = sequence(u.serial)
-    if (u.source === 2 && (u.misses || serial > 57n || poolId(Number(serial)) !== u.id)) throw Error('Pool index')
+    if (u.source === 2 && (u.misses || serial > BigInt(poolSize) || poolId(Number(serial)) !== u.id)) throw Error('Pool index')
     if (u.misses === 3 && (u.tier < 2 || u.q < 6)) throw Error('Broken guarantee')
     return u
   }
@@ -89,7 +91,7 @@ const MR2 = (cards => {
     return { hp, atk, speed: c.speed + u.tempo, budget, skillDelta: Math.floor((atk - c.atk) / 2),
       carry: u.source === 2 ? null : c.cost_g - 2 + fees[u.tier], stars: stars[u.tier] }
   }
-  return Object.freeze({ templates, tiers, elements, gifts, source, fees, stars, modulus, limit,
+  return Object.freeze({ templates, tiers, elements, gifts, source, fees, stars, modulus, limit, poolSize,
     bytes, hex, derive, nextMiss, stats, decode, encode })
 })(typeof module === 'undefined' ? Bestiary : require('../cards.js'))
 if (typeof module !== 'undefined') module.exports = MR2

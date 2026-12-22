@@ -37,7 +37,7 @@ const MatchSession=((B,M,D)=>{
     g.match=H('MR2/match/',raw(id))
     g.genesis={v:3,rules:hex(rules),id,player,type,seed,carry:g.locks.map(row=>row.map(k=>archiveKey(g.cards[k]))),
       heat:book.heat,counts:sparse(book.counts)}
-    if(fixture)g.genesis.fixture={tape:g.tape,pool:g.cards.slice(0,57).map(archiveKey)}
+    if(fixture)g.genesis.fixture={tape:g.tape,pool:g.cards.slice(0,M.poolSize).map(archiveKey)}
     g.steps=[]
     g.head=hash('MR2/carry/',g.match,rules)
     const salt=salts||[hex(random()),hex(random())]
@@ -102,7 +102,7 @@ const MatchSession=((B,M,D)=>{
     for(const [k,n] of v.counts){check(Number.isInteger(k)&&k>=0&&k<B.L.N,'Bad league');book.counts[k]=n}
     B.L.check(book)
     const fixture=v.fixture&&{pool:v.fixture.pool.map(decode),tape:v.fixture.tape}
-    if(fixture)check(fixture.pool.length===57&&fixture.pool.every((u,i)=>u.source===2&&Number(u.serial)===i+1),'Bad pool')
+    if(fixture)check(fixture.pool.length===M.poolSize&&fixture.pool.every((u,i)=>u.source===2&&Number(u.serial)===i+1),'Bad pool')
     const g=init({...v,book,fixture,carry:v.carry.map(t=>t.map(decode)),nonce:v.id,salts:v.lock.salts})
     check(JSON.stringify(v)===JSON.stringify(g.genesis),'Bad genesis')
     for(const [i,[op,args,salts,head]] of rows.entries()){

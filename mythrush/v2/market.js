@@ -18,11 +18,11 @@ const Market=((C,M,L,D)=>{
     const gifts=[0,1,2,3,4,5]
     for(let k=5;k;k--){const j=draw('gift'+k,k+1);[gifts[j],gifts[k]]=[gifts[k],gifts[j]]}
     const pool=[],message=D.concat('MR2/market/',root,Uint8Array.of(0))
-    for(let n=1;n<=57;n++){
+    for(let n=1,total=C.reduce((s,c)=>s+c.supply,0);n<=total;n++){
       message[message.length-1]=n
       pool.push(M.derive(D.H(message),{serial:String(n),source:2,misses:0}))
     }
-    return {pool,tape:{lights,dark:lights[draw('dark',2)],sale:draw('sale',22),taker:draw('taker',22),gifts}}
+    return {pool,tape:{lights,dark:lights[draw('dark',2)],sale:draw('sale',C.length),taker:draw('taker',C.length),gifts}}
   }
   const side=type=>({type,team:[null,null,null,null],gold:40,gate:100,marks:[null,null],relics:[],ember:false,spent:false,mirror:null,swapped:false,freeUsed:false,orders:[],rewards:[],late:0,ops:0})
   const available=(g,k)=>g.owner[k]===-1
@@ -44,7 +44,7 @@ const Market=((C,M,L,D)=>{
     const g={root,book,phase:'draft',beat:0,sec:0,round:1,adapt:-1,sides:[side(player),side(type)],cards,locks,
       owner:cards.map(()=>-1),stock:C.map(c=>c.supply),bench:{},history:[],bills:[],breaks:[],log:[],trace:[],field:null,choices:[],pulse:null,
       lit:[0,1,2,3].map(i=>tape.lights.includes(i)),tape,version:0,min:[],buckets:Array(18).fill(0),taxCap:book.taxCap??L.tax(Math.max(...book.counts))}
-    for(let j=0;j<22;j++)refresh(g,j)
+    for(let j=0;j<C.length;j++)refresh(g,j)
     check(reserve(g),'No funded opening')
     return g
   }
@@ -135,11 +135,11 @@ const Market=((C,M,L,D)=>{
   function buy(g,s,k,slot,version=g.version,limit=17,auto=false){
     const p=auto?g.sides[s]:requireOpen(g,s),t=p.team,c=g.cards[k]
     check(g.version===version&&Number.isInteger(k)&&available(g,k),'Offer changed')
-    check(k<57||g.locks[s].includes(k),'Wrong seat')
+    check(k<M.poolSize||g.locks[s].includes(k),'Wrong seat')
     const cost=quote(g,k).total,old=t.find(u=>u?.id===c.id)
     check(cost<=limit&&p.gold>=cost,'Need more gold')
     slot??=t.indexOf(null)
-    if(old)check(k<57&&old.hp&&old.stars<old.stats.stars,'Cannot add a star')
+    if(old)check(k<M.poolSize&&old.hp&&old.stars<old.stats.stars,'Cannot add a star')
     else check([0,1,2,3].includes(slot)&&!t[slot],'Sell or select an empty slot')
     const u=old||g.bench[k]||unit(c,k)
     assign(g,k,s);p.gold-=cost

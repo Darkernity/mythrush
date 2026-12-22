@@ -43,28 +43,28 @@ test('12 bytes, same seed, foreign source parity and guaranteed route',()=>{
 })
 test('carry identity, cap, exact sell and stock conservation',()=>{
   const g=game([[fixture(3,3)],[]])
-  a.throws(()=>B.buy(g,1,57))
-  const u=B.buy(g,0,57)
+  a.throws(()=>B.buy(g,1,67))
+  const u=B.buy(g,0,67)
   a.equal(u.en,2);a.equal(u.paid,9);a.equal(u.card.tier,3)
   a.throws(()=>B.buy(g,0,B.index[3]))
   a.equal(g.stock[3],2)
   u.hp-=26;u.cd=2;u.used=true
   B.sell(g,0,0);a.equal(g.sides[0].gold,40)
-  const copy=B.buy(g,0,57)
+  const copy=B.buy(g,0,67)
   a.equal(copy.hp,copy.max-26);a.equal(copy.cd,2);a.equal(copy.used,true)
-  copy.hp=0;B.sell(g,0,0);a.throws(()=>B.buy(g,0,57))
+  copy.hp=0;B.sell(g,0,0);a.throws(()=>B.buy(g,0,67))
   a.throws(()=>game([[fixture(3),fixture(3,1)],[]]))
 })
 test('fuse only pool, paid refunds and star cap, cannot spend stale quote',()=>{
   const g=game([[fixture(1)],[]]),p=g.sides[0]
-  const first=B.buy(g,0,57)
+  const first=B.buy(g,0,67)
   B.buy(g,0,B.index[1])
   a.equal(first.stars,2);a.equal(first.max,first.stats.hp+18);a.equal(B.attack(g,p.team,0),first.stats.atk+4)
   a.throws(()=>B.buy(g,0,B.index[1]+1,1,0))
   B.buy(g,0,B.index[1]+1)
   a.equal(first.stars,3);a.equal(g.stock[1],0)
   first.hp=2;B.sell(g,0,0);a.equal(p.gold,40);a.equal(g.stock[1],2)
-  B.buy(g,0,57);B.buy(g,0,B.index[1]);B.buy(g,0,B.index[1]+1)
+  B.buy(g,0,67);B.buy(g,0,B.index[1]);B.buy(g,0,B.index[1]+1)
   a.equal(first.hp,2)
 })
 test('scarcity, sale, O(1) reserve, scavenger and symmetric Echo Tax',()=>{
@@ -89,7 +89,7 @@ test('scarcity, sale, O(1) reserve, scavenger and symmetric Echo Tax',()=>{
 })
 test('one high-tier reposition in draft only, behind gets final look, no rescue payout',()=>{
   const g=game([[fixture(0,2)],[]]),p=g.sides[0]
-  B.buy(g,0,57);const cash=p.gold
+  B.buy(g,0,67);const cash=p.gold
   B.swap(g,0,0,1);a.equal(p.gold,cash)
   B.swap(g,0,1,0);a.equal(p.gold,cash-1)
   B.prepare(g);B.swap(g,0,0,1);a.throws(()=>B.swap(g,0,0,1))
@@ -210,7 +210,7 @@ test('08 and 13 do not erase a two-star investment',()=>{
 })
 test('worst combinations over every species, gift, pace and action remain bounded',()=>{
   let events=0,raw=0,runs=0,wounds=0
-  for(let id=0;id<22;id++)for(let gift=0;gift<4;gift++)for(let tier=0;tier<4;tier++)for(const kind of ['Strike','Skill','Guard','Ultimate'])for(const hold of [false,true]){
+  for(let id=0;id<26;id++)for(let gift=0;gift<4;gift++)for(let tier=0;tier<4;tier++)for(const kind of ['Strike','Skill','Guard','Ultimate'])for(const hold of [false,true]){
     const g=duel(id,10)
     for(const [s,p] of g.sides.entries()){
       p.relics=[0,1,2,3,4];p.ember=true
@@ -256,7 +256,7 @@ test('migrate without rewriting originals, new pity and corrupt record isolation
 })
 test('full match BP3, branch from snapshot, tamper rejection, settlement exactly once, legacy BP2 read only',async()=>{
   const g=root(),step=(op,...args)=>S.apply(g,op,args)
-  step('buy',0,57);step('prepare')
+  step('buy',0,67);step('prepare')
   while(g.phase!=='end'){
     if(g.phase==='read')step('reveal',[{},{}])
     else if(g.phase==='battle')step('resolve',[strike,skillIfLegal()])
@@ -271,7 +271,7 @@ test('full match BP3, branch from snapshot, tamper rejection, settlement exactly
   data[1][0][3]='1'.repeat(64)
   a.throws(()=>S.replay('BP3.'+Buffer.from(JSON.stringify(data)).toString('base64url')),/step 1/)
   const legacy=require('../engine')
-  a.equal(S.replay(legacy.ghost(legacy.auto(31))).legacy.pool,22)
+  a.equal(S.replay(legacy.ghost(legacy.auto(31))).legacy.pool,26)
   const st=await Book.load(true)
   await st.finish(g);const seals=st.data.archive.seals;await st.finish(g);a.equal(st.data.archive.seals,seals)
 })
@@ -282,7 +282,7 @@ test('a former anchor keeps wounds and ultimate use while loaned as a material',
   first.used=true;first.cd=2;first.en=0
   B.sell(g,0,0)
   const u=B.buy(g,1,k+1)
-  if(u.stats.stars===1){B.sell(g,1,0);B.buy(g,0,57);B.buy(g,0,k);B.sell(g,0,0)}
+  if(u.stats.stars===1){B.sell(g,1,0);B.buy(g,0,67);B.buy(g,0,k);B.sell(g,0,0)}
   else {B.buy(g,1,k);B.sell(g,1,0)}
   const second=B.buy(g,0,k)
   a.deepEqual([second.hp,second.used,second.cd,second.en],[hp,true,2,0])

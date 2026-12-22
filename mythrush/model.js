@@ -69,7 +69,9 @@ const Rush = (B=>{
       `${a} and burn. Stronger in a lit slot.`,`${a} plus poison. Hunt fire or higher stars.`,`Heal the weakest for ${a}+ and remove burn.`,
       `${a} base. Gain half the damage dealt to HP as shield.`,`${a} damage. Leap from dark to light to heal.`,`${a} base. Ember adds damage per dark ally.`,
       `${a} damage. Give the lane mate ${T.watchWard} shield.`,`${a} damage. Store water and block later heals.`,`${a} base. Cut a slower charge or steal the field.`,
-      `${a} damage. Free an ally from control.`
+      `${a} damage. Free an ally from control.`,
+      `${a} damage. Mend 12 when at half health or less.`,`${a} damage and poison. The serpent bites the next slot for 8.`,
+      `${a} damage. Free an ally from control.`,`${a} damage and leave a vortex.`
     ][id]
     return [
       `${b} base. Execute low HP to refund energy.`,`Reflect a single hit, base cap ${b}.`,`Hit both front slots for ${b} and freeze one.`,
@@ -79,7 +81,9 @@ const Rush = (B=>{
       `${b} base. Ignite a burning foe. Splash on kill.`,`${b} base. Add damage per poison stack.`,`Cleanse all and heal ${b}. Excess becomes shield.`,
       `Eat shields and energy. Deal ${b} plus shortages.`,`${b} to top attack. Paralyze and seek light.`,`Lane ${b} front. Dark targets take extra damage.`,
       `${b} damage. Give the lane mate ${T.cragsWard} shield.`,`${b} + ${T.breach} per water to all. Empty the reservoir.`,
-      `Lane ${T.north[0]} / ${T.north[1]}. Cut charge or sweep the field.`,`${b} damage. Free each ally from one control.`
+      `Lane ${T.north[0]} / ${T.north[1]}. Cut charge or sweep the field.`,`${b} damage. Free each ally from one control.`,
+      `${b} damage and burn. Stronger when nearly fallen.`,`${b} damage. Each poison stack adds 6, up to 18.`,
+      `${b} damage. Heal the weakest ally for 18.`,`${b} to both front slots. Leave a vortex.`
     ][id]
   }
   const shieldTypes=['Guard','Shield','Field shield','Overflow','Sun Vault']

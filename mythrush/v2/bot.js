@@ -18,16 +18,16 @@ const Rival=((B,S)=>{
   function purchase(g,s=1){
     const p=g.sides[s],foe=g.sides[1-s],t=p.team,i=t.indexOf(null),hot=B.L.hot(g.book)
     const list=[]
-    for(const k of [...g.locks[s],...g.cards.slice(0,57).map((_,j)=>j)]){
+    for(const k of [...g.locks[s],...g.cards.slice(0,M.poolSize).map((_,j)=>j)]){
       if(g.owner[k]!==-1)continue
       const c=g.cards[k],u=t.find(x=>x?.id===c.id)
-      if(i<0?(!u||!u.hp||u.stars>=u.stats.stars||k>=57):!!u)continue
+      if(i<0?(!u||!u.hp||u.stars>=u.stats.stars||k>=M.poolSize):!!u)continue
       const price=B.quote(g,k).total,x=M.stats(c)
       const edge=B.relation(C[c.id].element,B.element(foe.team[i]))
       const rank=p.type==='Netdecker'?Math.max(0,4-hot.indexOf(c.id))*Number(hot.includes(c.id))*8:
         p.type==='Counter'?edge*20+(i>=2&&B.element(t[i-2])===M.elements[c.link]?9:0):
         -6*g.stock[c.id]+(B.ids(foe.team).includes(c.id)?12:0)
-      const score=i<0?-price:(k>=57?35:0)+x.atk+x.hp/6-price*2+rank
+      const score=i<0?-price:(k>=M.poolSize?35:0)+x.atk+x.hp/6-price*2+rank
       list.push([score,k])
     }
     for(const [,k] of list.sort((a,b)=>b[0]-a[0])){

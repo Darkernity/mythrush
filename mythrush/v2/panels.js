@@ -23,7 +23,7 @@ function Panels({screen,html,top,gold,button,showModal,store,print,query,note}){
     showModal(`<h2>Seal odds</h2><p>Low tiers ${n} / 3 · ${n===3?'Guaranteed next':'Standard next'}</p>
       <div class="odds"><b>Tier</b><b>Standard</b><b>Guaranteed</b>${M.tiers.map((name,i)=>`<b style="color:${Metal.tones[i]}">${name}</b><span>${[60,27,11,2][i]}%</span><span>${[0,0,90,10][i]}%</span>`).join('')}</div>
       <p>Three Kindred or Portent in a row guarantee Cardinal or better with a roll of 6–8. Either high tier resets the count.</p>
-      <p>All 22 beasts are equally likely. Standard rolls range from 0 to 8. Free and paid seals share the same odds and limits. This demo uses free seals.</p>
+      <p>All 26 beasts are equally likely. Standard rolls range from 0 to 8. Free and paid seals share the same odds and limits. This demo uses free seals.</p>
       <p>Attack and speed trade against health. More copies give you more builds. Each team can bring two prints at most.</p>`)
   }
   function architecture(){
@@ -44,7 +44,7 @@ function Panels({screen,html,top,gold,button,showModal,store,print,query,note}){
     html(top(carry?'Lock your carry':'Collection','home',button('odds','Odds','quiet'))+`<section class="scroll">
       <div class="libraryTitle"><h2>${carry?'Choose up to two':'The Archive'}</h2>
       <p>${carry?'Deploy for gold or shop the shared pool.':'Prints stay yours after battle.'}</p>
-      <small>${records.length} print${records.length===1?'':'s'} · ${new Set(records.map(r=>r.id)).size} / 22 beasts · ${data.archive.seals} seals</small>
+      <small>${records.length} print${records.length===1?'':'s'} · ${new Set(records.map(r=>r.id)).size} / 26 beasts · ${data.archive.seals} seals</small>
       ${history.length||bad?button('legacy','View old saves','quiet'):''}</div>
       ${records.length?`<div class="binder">${records.reverse().map(c=>{
         const x=M.stats(c)
